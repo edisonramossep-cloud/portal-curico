@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal Provincia de Curicó</title>
+<meta name="description" content="Servicios, turismo, eventos y empleos de las nueve comunas de la Provincia de Curicó, en un solo lugar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#inicio" aria-label="Inicio">
+    <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#7a1f3d"/><path d="M6 27 15 15l6 7 5-5 8 10z" fill="#fff"/><circle cx="27" cy="12" r="3" fill="#f2b134"/></svg>
+    <span>Curicó<small>Provincia</small></span>
+  </a>
+  <nav class="nav" aria-label="Secciones">
+    <a href="#directorio">Directorio</a>
+    <a href="#mapa">Mapa</a>
+    <a href="#turismo">Turismo</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#empleos">Empleos</a>
+    <a href="#emergencias" class="sos">Emergencias</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="hero-text">
+    <h1>Todo lo que ofrece la Provincia de Curicó, en un solo lugar</h1>
+    <p>Salud, educación, trámites, comercio, turismo, eventos y empleos de nueve comunas: Curicó, Molina, Teno, Romeral, Rauco, Sagrada Familia, Hualañé, Licantén y Vichuquén.</p>
+    <form class="hero-search" id="heroSearch" role="search">
+      <label for="heroQ" class="sr">Buscar un servicio</label>
+      <input id="heroQ" type="search" placeholder="Busca: hospital, licencia, viña, playa…" autocomplete="off">
+      <button type="submit">Buscar</button>
+    </form>
+    <div class="quick" id="quickCats"></div>
+  </div>
+  <figure class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d9a8"/><stop offset="1" stop-color="#fbeedd"/></linearGradient>
+        <linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a74"/><stop offset="1" stop-color="#5b2a45"/></linearGradient>
+        <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f8f45"/><stop offset="1" stop-color="#3f6b3a"/></linearGradient>
+        <pattern id="rows" width="22" height="420" patternUnits="userSpaceOnUse" patternTransform="skewX(-28)"><rect width="22" height="420" fill="#4d7a3c"/><rect width="8" height="420" fill="#355a2c"/></pattern>
+      </defs>
+      <rect width="600" height="420" fill="url(#sky)"/>
+      <circle cx="455" cy="105" r="46" fill="#f2b134"/>
+      <path d="M0 230 70 150 120 190 190 90 250 170 300 120 370 200 430 130 500 190 560 140 600 175V420H0z" fill="url(#mt)"/>
+      <path d="M190 90 168 122 182 118 190 130 200 116 214 124z M430 130 414 152 428 148 438 158 446 146z" fill="#fff" opacity=".9"/>
+      <path d="M0 270C120 230 210 250 320 235S520 215 600 240V420H0z" fill="url(#hill)"/>
+      <path d="M0 300C140 280 300 300 600 280V420H0z" fill="url(#rows)"/>
+      <path d="M0 300C140 280 300 300 600 280" stroke="#fbeedd" stroke-width="3" fill="none" opacity=".5"/>
+      <g transform="translate(110 318)"><rect x="-3" y="-34" width="6" height="40" fill="#5a3b22"/><circle r="22" cy="-44" fill="#2f5527"/><circle r="15" cx="12" cy="-52" fill="#3d6a31"/></g>
+      <g fill="#7a1f3d"><circle cx="460" cy="356" r="9"/><circle cx="476" cy="356" r="9"/><circle cx="468" cy="370" r="9"/><circle cx="452" cy="370" r="9"/><circle cx="484" cy="370" r="9"/><circle cx="460" cy="384" r="9"/><circle cx="476" cy="384" r="9"/><circle cx="468" cy="398" r="9"/></g>
+      <path d="M468 347c4-12 14-16 24-14-6 6-14 10-24 14z" fill="#5f8f45"/>
+    </svg>
+  </figure>
+</section>
+
+<section class="stats band">
+  <div><b id="stServicios">0</b><span>servicios en el directorio</span></div>
+  <div><b>9</b><span>comunas</span></div>
+  <div><b id="stTurismo">0</b><span>lugares turísticos</span></div>
+  <div><b id="stEventos">0</b><span>próximos eventos</span></div>
+</section>
+
+<section id="directorio" class="band">
+  <h2>Directorio de servicios</h2>
+  <p class="lead">Busca por nombre, servicio o dirección. Filtra por categoría, comuna o tipo.</p>
+  <div class="filters">
+    <input id="q" type="search" placeholder="Buscar en el directorio" aria-label="Buscar en el directorio" autocomplete="off">
+    <select id="fComuna" aria-label="Comuna"><option value="">Todas las comunas</option></select>
+    <select id="fTipo" aria-label="Tipo">
+      <option value="">Público y privado</option>
+      <option>Público</option><option>Privado</option>
+    </select>
+    <label class="chk"><input type="checkbox" id="fFav"> Solo favoritos</label>
+    <label class="chk"><input type="checkbox" id="fVer"> Solo verificados</label>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Categorías"></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="results"></div>
+  <p class="note">Leyenda: <span class="tag ok">Verificado</span> dato contrastado con la fuente enlazada · <span class="tag ref">Referencial</span> confirmar antes de ir · <span class="tag ej">Ejemplo</span> registro de muestra, no es real.</p>
+</section>
+
+<section id="mapa" class="band alt">
+  <h2>Mapa de la provincia</h2>
+  <p class="lead">Los puntos siguen los filtros del directorio. Toca un punto para ver el detalle.</p>
+  <div id="map" class="map" role="region" aria-label="Mapa de servicios"></div>
+  <p class="note" id="mapNote" hidden>El mapa base no se pudo cargar en esta vista; los puntos siguen en su posición. Abre index.html en tu navegador para ver las calles.</p>
+</section>
+
+<section id="turismo" class="band">
+  <h2>Turismo: de la cordillera al mar</h2>
+  <p class="lead">Parques, lagos, playas, pueblos patrimoniales y la ruta del vino.</p>
+  <div class="chips" id="tChips"></div>
+  <div class="grid tgrid" id="tResults"></div>
+</section>
+
+<section id="eventos" class="band alt">
+  <h2>Eventos</h2>
+  <div class="filters">
+    <select id="eWhen" aria-label="Periodo">
+      <option value="prox">Próximos</option>
+      <option value="past">Pasados</option>
+      <option value="all">Todos</option>
+    </select>
+  </div>
+  <ol class="events" id="eResults"></ol>
+</section>
+
+<section id="empleos" class="band">
+  <h2>Empleos en la provincia</h2>
+  <div class="jobs-wrap">
+    <div>
+      <div class="filters">
+        <input id="jq" type="search" placeholder="Cargo o empresa" aria-label="Buscar empleo">
+        <select id="jComuna" aria-label="Comuna"><option value="">Todas las comunas</option></select>
+        <select id="jJornada" aria-label="Jornada"><option value="">Toda jornada</option><option>Completa</option><option>Part-time</option><option>Temporada</option></select>
+      </div>
+      <p class="note">Las ofertas de esta lista son de muestra. Conéctala a la OMIL o a la Bolsa Nacional de Empleo para mostrar avisos reales.</p>
+      <ul class="jobs" id="jResults"></ul>
+    </div>
+    <aside class="portals">
+      <h3>Dónde buscar ofertas reales</h3>
+      <ul id="portals"></ul>
+    </aside>
+  </div>
+</section>
+
+<section id="emergencias" class="band sosband">
+  <h2>Números de emergencia</h2>
+  <ul class="sosgrid" id="sos"></ul>
+</section>
+
+<section id="sugerir" class="band">
+  <h2>¿Falta un servicio?</h2>
+  <p class="lead">Propón un negocio, institución o evento. Se guarda en este navegador hasta que el portal tenga un sistema de envío.</p>
+  <form id="suggest" class="suggest">
+    <label>Nombre<input name="nombre" required></label>
+    <label>Categoría<select name="categoria" id="sCat"></select></label>
+    <label>Comuna<select name="comuna" id="sCom"></select></label>
+    <label>Dirección<input name="direccion"></label>
+    <label>Teléfono<input name="telefono" inputmode="tel"></label>
+    <label class="full">Qué ofrece<textarea name="ofrece" rows="3"></textarea></label>
+    <button type="submit">Guardar sugerencia</button>
+    <p class="note full" id="sMsg" aria-live="polite"></p>
+  </form>
+  <ul class="saved" id="saved"></ul>
+</section>
+</main>
+
+<footer class="foot">
+  <p>Portal Provincia de Curicó · Región del Maule, Chile.</p>
+  <p>Fuentes principales: Superintendencia de Salud (registro de prestadores), SII, chile.travel. Los datos marcados como referenciales o de ejemplo deben confirmarse.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
