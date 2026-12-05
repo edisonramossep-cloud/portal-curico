@@ -1,0 +1,83 @@
+/* Portal Provincia de Curicó: utilidades y diseño común a todas las páginas */
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const norm = v => String(v ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* sin almacenamiento */ } }
+};
+const today = (() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); })();
+const parseDate = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+const mapsLink = (lat, lng) => `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
+const badge = s => s.ejemplo ? `<span class="tag ej">Ejemplo</span>`
+  : s.verificado ? `<span class="tag ok">Verificado</span>` : `<span class="tag ref">Referencial</span>`;
+const comunaOptions = () => COMUNAS.map(c => `<option>${esc(c.nombre)}</option>`).join("");
+
+const PAGINAS = [
+  { href: "index.html", id: "inicio", nombre: "Inicio" },
+  { href: "servicios.html", id: "servicios", nombre: "Servicios" },
+  { href: "turismo.html", id: "turismo", nombre: "Turismo" },
+  { href: "eventos.html", id: "eventos", nombre: "Eventos" },
+  { href: "empleos.html", id: "empleos", nombre: "Empleos" }
+];
+
+/* Mapas base: CARTO y Esri aceptan páginas abiertas con doble clic (file://). Si uno falla se usa el siguiente. */
+function crearMapa(id, centro, zoom) {
+  if (!window.L) return null;
+  const map = L.map(id, { scrollWheelZoom: false }).setView(centro, zoom);
+  const BASES = [
+    { url: "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", opt: { subdomains: "abcd", maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>' } },
+    { url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", opt: { maxZoom: 19, attribution: "Tiles &copy; Esri" } }
+  ];
+  let idx = 0, err = 0, ok = 0, capa = null;
+  const usar = i => {
+    if (capa) map.removeLayer(capa);
+    err = 0; ok = 0;
+    capa = L.tileLayer(BASES[i].url, BASES[i].opt).addTo(map);
+    capa.on("tileload", () => ok++);
+    capa.on("tileerror", () => {
+      if (++err < 4 || ok) return;
+      if (idx < BASES.length - 1) usar(++idx);
+      else { const n = $("#mapNote"); if (n) n.hidden = false; }
+    });
+  };
+  usar(0);
+  return map;
+}
+
+/* Cabecera, pie y botón de emergencias */
+(function layout() {
+  const actual = document.body.dataset.page;
+  const nav = PAGINAS.map(p => `<a href="${p.href}"${p.id === actual ? ' aria-current="page"' : ""}>${p.nombre}</a>`).join("");
+  document.body.insertAdjacentHTML("afterbegin", `
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header class="top">
+      <a class="brand" href="index.html" aria-label="Portal Provincia de Curicó, inicio">
+        <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M6 27 15 15l6 7 5-5 8 10z" fill="#7a1f3d"/><circle cx="27" cy="12" r="3" fill="#f2b134"/></svg>
+        <span>Curicó<small>Provincia</small></span>
+      </a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mainNav">Menú</button>
+      <nav class="nav" id="mainNav" aria-label="Secciones">${nav}</nav>
+    </header>`);
+  document.body.insertAdjacentHTML("beforeend", `
+    <footer class="foot">
+      <nav class="foot-nav" aria-label="Pie">${nav}</nav>
+      <p>Portal Provincia de Curicó · Región del Maule, Chile. Fuentes: Superintendencia de Salud, SII, chile.travel. Los datos referenciales o de ejemplo deben confirmarse.</p>
+    </footer>
+    <button type="button" class="sos-fab" id="sosBtn" aria-haspopup="dialog">Emergencias</button>
+    <dialog id="sosDlg" aria-labelledby="sosTitle">
+      <h2 id="sosTitle">Números de emergencia</h2>
+      <ul class="sosgrid">${EMERGENCIAS.map(e => `<li><b><a href="tel:${esc(e.num.replace(/\s/g, ""))}">${esc(e.num)}</a></b>${esc(e.nombre)}</li>`).join("")}</ul>
+      <form method="dialog"><button>Cerrar</button></form>
+    </dialog>`);
+  const btn = $(".menu-btn"), navEl = $("#mainNav");
+  btn.addEventListener("click", () => {
+    const open = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", String(!open));
+    navEl.classList.toggle("open", !open);
+  });
+  const dlg = $("#sosDlg");
+  $("#sosBtn").addEventListener("click", () => dlg.showModal ? dlg.showModal() : dlg.setAttribute("open", ""));
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+})();

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empleos · Provincia de Curicó</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="empleos">
+<main id="contenido">
+  <section class="page-head empleos-head">
+    <h1>Trabajo en la provincia</h1>
+    <p>Ofertas de empleo y los lugares donde postular a ofertas reales.</p>
+  </section>
+  <section class="band tight">
+    <div class="jobs-wrap">
+      <div>
+        <div class="filters">
+          <input id="jq" type="search" placeholder="Cargo o empresa" aria-label="Buscar empleo">
+          <select id="jComuna" aria-label="Comuna"><option value="">Todas las comunas</option></select>
+          <select id="jJornada" aria-label="Jornada"><option value="">Toda jornada</option><option>Completa</option><option>Part-time</option><option>Temporada</option></select>
+        </div>
+        <p class="note">Estas ofertas son de muestra. Para avisos reales, usa los portales de la derecha.</p>
+        <ul class="jobs" id="jResults"></ul>
+      </div>
+      <aside class="portals">
+        <h2>Dónde postular</h2>
+        <ul id="portals"></ul>
+      </aside>
+    </div>
+  </section>
+</main>
+<script src="js/data.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/common.js"></script>
+<script src="js/secciones.js"></script>
+</body>
+</html>

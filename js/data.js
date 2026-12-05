@@ -196,7 +196,7 @@ const TURISMO = [
     descripcion: "Mirador sobre la ciudad de Curicó y el valle, ideal para caminatas cortas.",
     lat: -34.9785, lng: -71.2275, fuente: "" },
   { nombre: "Laguna de Torca", comuna: "Vichuquén", tipo: "Naturaleza",
-    descripcion: "Humedal costero y área protegida, lugar destacado para la observación de aves.",
+    descripcion: "Humedal costero y área protegida, lugar destacado para la observación de aves.", escena: "lago",
     lat: -34.7750, lng: -72.0450, fuente: "" }
 ];
 
@@ -242,4 +242,16 @@ const EMERGENCIAS = [
   { num: "134", nombre: "PDI" },
   { num: "137", nombre: "Emergencias marítimas (Armada)" },
   { num: "600 360 7777", nombre: "Salud Responde" }
+];
+
+/* Novedades del carrusel de la portada. "pagina" es el enlace del botón. */
+const NOVEDADES = [
+  { titulo: "Se viene la Fiesta de la Vendimia 2027", texto: "Cada marzo Curicó celebra la cosecha con vinos del valle, gastronomía y música. Fecha por confirmar.",
+    escena: "vendimia", boton: "Ver eventos", pagina: "eventos.html", etiqueta: "Eventos" },
+  { titulo: "Verano en la costa curicana", texto: "Iloca, Duao y el lago Vichuquén esperan con playas, caletas y deportes náuticos.",
+    escena: "costa", boton: "Planear mi visita", pagina: "turismo.html", etiqueta: "Turismo" },
+  { titulo: "Radal Siete Tazas, la joya de la cordillera", texto: "Siete pozones de agua turquesa tallados en roca, a pasos de senderos de bosque nativo.",
+    escena: "cascada", boton: "Conocer más", pagina: "turismo.html", etiqueta: "Naturaleza" },
+  { titulo: "Temporada de cosecha: hay trabajo", texto: "Viñas, packings y huertos buscan personas para la temporada. Revisa ofertas y dónde postular.",
+    escena: "cosecha", boton: "Ver empleos", pagina: "empleos.html", etiqueta: "Empleos" }
 ];

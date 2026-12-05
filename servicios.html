@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servicios · Provincia de Curicó</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="servicios">
+<main id="contenido">
+  <section class="page-head">
+    <h1>Servicios de la provincia</h1>
+    <p>Salud, educación, trámites, seguridad, transporte, comercio y más en las nueve comunas.</p>
+  </section>
+
+  <section class="band tight">
+    <div class="filters">
+      <input id="q" type="search" placeholder="Buscar por nombre, servicio o dirección" aria-label="Buscar servicios" autocomplete="off">
+      <select id="fComuna" aria-label="Comuna"><option value="">Todas las comunas</option></select>
+      <select id="fTipo" aria-label="Tipo"><option value="">Público y privado</option><option>Público</option><option>Privado</option></select>
+      <details class="more-f"><summary>Más filtros</summary>
+        <label class="chk"><input type="checkbox" id="fFav"> Solo mis favoritos</label>
+        <label class="chk"><input type="checkbox" id="fVer"> Solo datos verificados</label>
+      </details>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Categorías"></div>
+
+    <div class="view-toggle" role="group" aria-label="Vista">
+      <button type="button" data-view="lista" aria-pressed="true">Lista</button>
+      <button type="button" data-view="mapa" aria-pressed="false">Mapa</button>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+
+    <div class="dir" id="dir" data-view="lista">
+      <div class="dir-list">
+        <div class="list" id="results"></div>
+        <button type="button" class="ghost" id="more" hidden>Ver más resultados</button>
+      </div>
+      <div class="dir-map">
+        <div id="map" class="map" role="region" aria-label="Mapa de servicios"></div>
+        <p class="note" id="mapNote" hidden>El mapa base no se pudo cargar; los puntos siguen en su posición.</p>
+      </div>
+    </div>
+    <p class="note">Etiquetas: <span class="tag ok">Verificado</span> contrastado con la fuente · <span class="tag ref">Referencial</span> confirmar antes de ir · <span class="tag ej">Ejemplo</span> registro de muestra.</p>
+  </section>
+
+  <section class="band alt">
+    <details class="suggest-box">
+      <summary><b>¿Falta un servicio o negocio?</b> Propónlo aquí</summary>
+      <form id="suggest" class="suggest">
+        <label>Nombre<input name="nombre" required></label>
+        <label>Categoría<select name="categoria" id="sCat"></select></label>
+        <label>Comuna<select name="comuna" id="sCom"></select></label>
+        <label>Teléfono<input name="telefono" inputmode="tel"></label>
+        <label class="full">Dirección<input name="direccion"></label>
+        <label class="full">Qué ofrece<textarea name="ofrece" rows="3"></textarea></label>
+        <button type="submit">Guardar sugerencia</button>
+        <p class="note full" id="sMsg" aria-live="polite">Se guarda en este navegador; todavía no se envía a ningún servidor.</p>
+      </form>
+      <ul class="saved" id="saved"></ul>
+    </details>
+  </section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/servicios.js"></script>
+</body>
+</html>

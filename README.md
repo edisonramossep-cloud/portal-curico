@@ -2,11 +2,18 @@
 
 Sitio web estático (HTML, CSS y JavaScript, sin frameworks) que reúne en un solo lugar los servicios públicos y privados, el turismo, los eventos y los empleos de las nueve comunas de la Provincia de Curicó: Curicó, Molina, Teno, Romeral, Rauco, Sagrada Familia, Hualañé, Licantén y Vichuquén.
 
+## Páginas
+
+- `index.html`: portada con carrusel de novedades, buscador y accesos rápidos.
+- `servicios.html`: directorio con filtros, lista y mapa.
+- `turismo.html`, `eventos.html`, `empleos.html`: una página por tema.
+
 ## Funciones
 
 - Directorio de servicios con búsqueda (sin importar tildes) y filtros por categoría, comuna y tipo (público o privado), además de favoritos.
 - Mapa interactivo con [Leaflet](https://leafletjs.com) y mapa base de CARTO/OpenStreetMap (Esri como respaldo).
-- Secciones de turismo, eventos, empleos y números de emergencia.
+- Botón de emergencias visible en todas las páginas.
+- Ilustraciones SVG propias, sin imágenes externas.
 - Formulario para sugerir servicios (se guarda en el navegador).
 
 ## Uso
