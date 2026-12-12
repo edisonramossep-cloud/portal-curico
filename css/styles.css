@@ -479,23 +479,16 @@ a.rubro{border-radius:999px;color:var(--ink)}
 
 /* =====================================================================
    Estilo v3: limpio y luminoso (titulares en dos pesos, botones píldora,
-   franja de color con cifras, íconos de línea). Dos paletas.
+   franja de color con cifras, íconos de línea).
    ===================================================================== */
-:root,:root[data-paleta=valle]{
-  --wine:light-dark(#0b7173,#6fd0cc);      /* acento para texto y enlaces */
-  --wineBg:light-dark(#0e8a8c,#13797b);    /* acento para fondos y botones */
-  --wineHover:light-dark(#0b7173,#18908f);
-  --soft:light-dark(#e3f4f3,#173133);
-  --band:#f6b93b; --bandInk:#2a2208;       /* franja amarilla */
-  --gold:light-dark(#f2d48a,#5d5340); --sand:light-dark(#fff8e6,#26231d); --sandInk:light-dark(#5b4a12,#e2d3b0);
-}
-:root[data-paleta=cordillera]{
-  --wine:light-dark(#22548f,#8db8ec);
-  --wineBg:light-dark(#2a63a6,#2a5d99);
-  --wineHover:light-dark(#22548f,#3570b5);
-  --soft:light-dark(#e6eff9,#1a2636);
-  --band:#ef8f5a; --bandInk:#2b1408;
-  --gold:light-dark(#f5c7a6,#5d4536); --sand:light-dark(#fff4ec,#2a211b); --sandInk:light-dark(#6a3415,#ecc9b0);
+:root{
+  /* Paleta inspirada en la referencia: verde agua + amarillo */
+  --wine:light-dark(#0a7e81,#5fd3d0);      /* acento para texto y enlaces (contraste AA) */
+  --wineBg:light-dark(#0f9a9c,#13898b);    /* acento para fondos y botones */
+  --wineHover:light-dark(#0a7e81,#18a0a0);
+  --soft:light-dark(#e0f5f5,#163234);
+  --band:#f7c331; --bandInk:#2a2006;
+  --gold:light-dark(#f4d987,#5d5340); --sand:light-dark(#fff9e5,#26231d); --sandInk:light-dark(#5b4a0c,#e2d3b0);
 }
 body{font-weight:400}
 h1,h2,h3{font-weight:700;letter-spacing:-.015em}
@@ -574,3 +567,17 @@ button:hover,.btn:hover,.small:hover{background:var(--wineHover)}
 .slide-art{filter:none}
 @media (max-width:760px){.car-btn{display:none}.slide-text{margin:0}.slide{display:grid}}
 input[type=search]{border-radius:999px;padding-inline:18px}select{border-radius:12px}
+
+/* Eventos con foto */
+.events li.ev-card{grid-template-columns:200px 84px minmax(0,1fr);align-items:start}
+.ev-img{margin:0;border-radius:14px;overflow:hidden;background:var(--bg2)}
+.ev-img img{display:block;width:100%;height:130px;object-fit:cover}
+.ev-img figcaption{font-size:11.5px;color:var(--mute);padding:5px 8px;line-height:1.35}
+.ev-img figcaption a{color:inherit}
+.ev-img.ph{display:grid;place-items:center;height:130px;color:var(--mute);font-size:13px;border:1px dashed var(--line)}
+.events.compact li.has-img{grid-template-columns:72px 56px minmax(0,1fr)}
+.ev-thumb{width:72px;height:56px;object-fit:cover;border-radius:10px}
+@media (max-width:700px){
+  .events li.ev-card{grid-template-columns:minmax(0,1fr)}
+  .ev-img img{height:180px}
+}

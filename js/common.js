@@ -13,12 +13,6 @@ const badge = s => s.ejemplo ? `<span class="tag ej">Simulado</span>`
   : s.verificado ? `<span class="tag ok">Verificado</span>` : `<span class="tag ref">Referencial</span>`;
 const comunaOptions = () => COMUNAS.map(c => `<option>${esc(c.nombre)}</option>`).join("");
 
-/* Paleta de colores: "valle" (predeterminada) o "cordillera". Se prueba con ?paleta=cordillera y queda guardada. */
-(() => {
-  const q = new URLSearchParams(location.search).get("paleta");
-  if (q === "valle" || q === "cordillera") store.set("cur-paleta", q);
-  document.documentElement.dataset.paleta = store.get("cur-paleta", "valle");
-})();
 
 const PAGINAS = [
   { href: "index.html", id: "inicio", nombre: "Inicio" },

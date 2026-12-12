@@ -38,7 +38,11 @@
       $("#eResults").innerHTML = list.length ? list.map(ev => {
         const rango = ev.inicio === ev.fin ? "" : ` · hasta el ${ev.d2.toLocaleDateString("es-CL", { day: "numeric", month: "long" })}`;
         const tag = ev.recurrente ? ` <span class="tag ref">Fecha 2027 por confirmar</span>` : "";
-        return `<li class="${ev.d2 < today ? "past" : ""}">
+        const foto = ev.img
+          ? `<figure class="ev-img"><img src="${esc(ev.img.src)}" alt="${esc(ev.img.lugar)}" loading="lazy" width="320" height="200" onerror="this.closest('figure').classList.add('ph');this.remove()">
+              <figcaption>${esc(ev.img.lugar)} · Foto: <a href="${esc(ev.img.url)}" target="_blank" rel="noopener">${esc(ev.img.autor)}</a>, ${esc(ev.img.licencia)}</figcaption></figure>`
+          : `<figure class="ev-img ph" aria-hidden="true"><span>Sin foto disponible</span></figure>`;
+        return `<li class="ev-card ${ev.d2 < today ? "past" : ""}">${foto}
           <div class="date">${ev.d1.getDate()}<small>${esc(ev.d1.toLocaleDateString("es-CL", { month: "short", year: "numeric" }))}</small></div>
           <div><h3>${esc(ev.nombre)}${tag}</h3>
             <p>${esc(ev.lugar)}, ${esc(ev.comuna)}${esc(rango)}${ev.recurrente ? ` (fecha estimada; ${esc(ev.recurrente)})` : ""}</p>

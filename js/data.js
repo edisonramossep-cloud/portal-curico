@@ -155,42 +155,52 @@ const EVENTOS = [
   { nombre: "Maratón del Mataquito (2.ª edición)", inicio: "2026-12-13", fin: "2026-12-13",
     lugar: "Salida: Escuela José Cánepa (42K y 21K) y Escuela Orilla de Navarro (11K)", comuna: "Sagrada Familia, Hualañé y Rauco",
     descripcion: "Carrera por el valle del río Mataquito en 42, 21 y 11 km. Inscripción entre $30.000 y $40.000 según categoría, en maratondelmataquito.cl. Organiza Maule Maratones.",
+    img: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Rio_Mataquito_oeste.jpg/960px-Rio_Mataquito_oeste.jpg", lugar: "Río Mataquito", autor: "Claudio Arenas Vergara", licencia: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Rio_Mataquito_oeste.jpg" },
     fuente: "https://chileestuyo.cl/eventos/maraton-del-mataquito/" },
   { nombre: "Expo Pesebres 2026", inicio: "2026-12-14", fin: "2026-12-26",
     lugar: "Plaza de Armas", comuna: "Curicó",
     descripcion: "Muestra de pesebres de colegios, juntas de vecinos, clubes y empresas. Organizan la Corporación Cultural, DAEM, Centro Pastoral y Municipalidad de Curicó.",
+    img: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kiosko_C%C3%ADvico_de_la_Plaza_de_Armas_de_Curic%C3%B3_%28frente%29.jpg/960px-Kiosko_C%C3%ADvico_de_la_Plaza_de_Armas_de_Curic%C3%B3_%28frente%29.jpg", lugar: "Plaza de Armas de Curicó", autor: "Carolina Olivares Morales", licencia: "CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Kiosko_C%C3%ADvico_de_la_Plaza_de_Armas_de_Curic%C3%B3_(frente).jpg" },
     fuente: "https://musicaynoticias.cl/region-del-maule/provincia-de-curico/curico/conciertos-navidenos-y-tradicional-expo-pesebre-marcaran-la-programacion-cultural-de-diciembre-en-curico/" },
   { nombre: "Concierto lírico coral de Navidad", inicio: "2026-12-16", fin: "2026-12-16",
     lugar: "Iglesia Matriz, 20:00 horas", comuna: "Curicó",
     descripcion: "Cuatro coros locales y dos solistas líricos. Organiza la Corporación Cultural de Curicó.",
+    img: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Curico%2C_iglesia_la_matriz_%2812213148645%29.jpg/960px-Curico%2C_iglesia_la_matriz_%2812213148645%29.jpg", lugar: "Iglesia La Matriz de Curicó", autor: "order_242", licencia: "CC BY-SA 2.0", url: "https://commons.wikimedia.org/wiki/File:Curico,_iglesia_la_matriz_(12213148645).jpg" },
     fuente: "https://musicaynoticias.cl/region-del-maule/provincia-de-curico/curico/conciertos-navidenos-y-tradicional-expo-pesebre-marcaran-la-programacion-cultural-de-diciembre-en-curico/" },
   { nombre: "Concierto navideño de orquesta y coro", inicio: "2026-12-21", fin: "2026-12-21",
     lugar: "Teatro Provincial", comuna: "Curicó",
     descripcion: "Orquesta de adultos y un coro de Talca. Entrada liberada.",
+    img: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Teatro_de_Curico.jpg/960px-Teatro_de_Curico.jpg", lugar: "Teatro de Curicó", autor: "XTSY", licencia: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Teatro_de_Curico.jpg" },
     fuente: "https://musicaynoticias.cl/region-del-maule/provincia-de-curico/curico/conciertos-navidenos-y-tradicional-expo-pesebre-marcaran-la-programacion-cultural-de-diciembre-en-curico/" },
   { nombre: "Festival Folclórico de la Vendimia de Molina", inicio: "2027-03-05", fin: "2027-03-07", recurrente: "Edición 2026: 6 al 8 de marzo",
     lugar: "Estadio Municipal de Molina", comuna: "Molina",
     descripcion: "Competencia folclórica, pisada de uva, carrera de garzones, gastronomía y viñas locales. Organiza la Municipalidad de Molina. La fecha 2027 aún no se publica.",
+    img: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Fuente_de_Plaza_de_Armas_Molina.jpg/960px-Fuente_de_Plaza_de_Armas_Molina.jpg", lugar: "Plaza de Armas de Molina", autor: "Drex C137", licencia: "CC0", url: "https://commons.wikimedia.org/wiki/File:Fuente_de_Plaza_de_Armas_Molina.jpg" },
     fuente: "https://www.enoturismochile.cl/eventos/xlviii-festival-folclorico-de-la-vendimia-de-molina/" },
   { nombre: "Fiesta de la Vendimia de Curicó", inicio: "2027-03-19", fin: "2027-03-21", recurrente: "Edición 2026: 20 al 22 de marzo",
     lugar: "Edición 2026 en Parque La Granja", comuna: "Curicó",
     descripcion: "Música en vivo, gastronomía local y catas guiadas de las viñas del valle. La fecha 2027 aún no se publica; revisar curico.cl.",
+    img: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Vendimia_Curic%C3%B3%2C_2016.jpg/960px-Vendimia_Curic%C3%B3%2C_2016.jpg", lugar: "Vendimia de Curicó, edición 2016", autor: "RL GNZLZ", licencia: "CC BY-SA 2.0", url: "https://commons.wikimedia.org/wiki/File:Vendimia_Curic%C3%B3,_2016.jpg" },
     fuente: "https://chile.travel/eventos/fiesta-de-la-vendimia-curico-2026/" },
   { nombre: "Fiesta de la Cultura e Identidad Curicana 2026", inicio: "2026-12-04", fin: "2026-12-06",
     lugar: "Plaza de Armas", comuna: "Curicó",
     descripcion: "Tres días de circo, teatro, música, artesanía, artes visuales y cine curicano.",
+    img: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Plaza_de_Armas%2C_Curic%C3%B3%2C_fountain.jpg/960px-Plaza_de_Armas%2C_Curic%C3%B3%2C_fountain.jpg", lugar: "Plaza de Armas de Curicó", autor: "Basilicofresco", licencia: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Plaza_de_Armas,_Curic%C3%B3,_fountain.jpg" },
     fuente: "https://www.curico.cl/home/curico-inicio-la-fiesta-de-la-cultura-e-identidad-curicana-2026/" },
   { nombre: "El verano 2027 comienza en Llico", inicio: "2026-12-11", fin: "2026-12-11",
     lugar: "Costanera de Llico", comuna: "Vichuquén",
     descripcion: "Lanzamiento regional de la temporada de verano con música, gastronomía y actividades familiares. Organizan Sernatur Maule y la Municipalidad de Vichuquén.",
+    img: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Playa_de_LLico%2C_sector_Llico%2C_comuna_Vichuqu%C3%A9n%2C_Chile.jpg/960px-Playa_de_LLico%2C_sector_Llico%2C_comuna_Vichuqu%C3%A9n%2C_Chile.jpg", lugar: "Playa de Llico", autor: "Marco Antonio Correa Flores", licencia: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Playa_de_LLico,_sector_Llico,_comuna_Vichuqu%C3%A9n,_Chile.jpg" },
     fuente: "https://chileestuyo.cl/eventos/el-verano-2027-comienza-en-llico/" },
   { nombre: "Costa Viva: entre ostras, botes y flamencos", inicio: "2026-11-28", fin: "2026-11-28",
     lugar: "Sector El Médano, desembocadura del Mataquito", comuna: "Licantén",
     descripcion: "Gastronomía local, paseos en bote, avistamiento de flamencos y feria artesanal.",
+    img: { src: "https://upload.wikimedia.org/wikipedia/commons/b/b7/CAMPING_SUE%C3%91O_DE_VERANO_EN_PLAYAS_DE_ILOCA%2C_AVISTAMIENTO_AVES_RIO_MATAQUITO.jpg", lugar: "Flamencos en el río Mataquito, Iloca", autor: "Campistaivan", licencia: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:CAMPING_SUE%C3%91O_DE_VERANO_EN_PLAYAS_DE_ILOCA,_AVISTAMIENTO_AVES_RIO_MATAQUITO.jpg" },
     fuente: "https://musicaynoticias.cl/region-del-maule/provincia-de-curico/licanten/licanten-adelantara-la-temporada-estival-con-fiesta-gastronomica-paseos-en-bote-y-avistamiento-de-flamencos/" },
   { nombre: "Fiesta Costumbrista de Licantén «A comer me llaman»", inicio: "2026-10-31", fin: "2026-10-31",
     lugar: "Paseo peatonal junto al Estadio Licantén", comuna: "Licantén",
     descripcion: "12.ª edición: comida típica, artesanía, folclor y baile. Entrada liberada.",
+    img: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Puente_Colgante_Licant%C3%A9n_VII_Regi%C3%B3n.JPG/960px-Puente_Colgante_Licant%C3%A9n_VII_Regi%C3%B3n.JPG", lugar: "Puente colgante de Licantén", autor: "Malissette", licencia: "CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Puente_Colgante_Licant%C3%A9n_VII_Regi%C3%B3n.JPG" },
     fuente: "https://chileestuyo.cl/eventos/fiesta-costumbrista-de-licanten/" }
 ];
 
@@ -266,6 +276,6 @@ const LUGARES = [
 ];
 
 /* Contacto del portal para solicitudes de negocios y eventos.
-   PENDIENTE: completar con el WhatsApp (solo números, con 56, ej. "56912345678") o el correo de Somos Curicó.
-   Mientras estén vacíos, el formulario guarda la solicitud solo en este navegador y lo avisa. */
-const CONTACTO = { whatsapp: "", correo: "" };
+   Las solicitudes se envían por correo (se abre el programa de correo de la persona con el mensaje listo).
+   Para usar WhatsApp en su lugar, completar "whatsapp" con solo números, con 56 (ej. "56912345678"). */
+const CONTACTO = { whatsapp: "", correo: "edison.ramossep@gmail.com" };

@@ -82,7 +82,7 @@
   /* ---------- Destacados ---------- */
   const prox = EVENTOS.map(ev => ({ ...ev, d1: parseDate(ev.inicio), d2: parseDate(ev.fin) }))
     .filter(ev => ev.d2 >= today).sort((a, b) => a.d1 - b.d1).slice(0, 3);
-  $("#homeEvents").innerHTML = prox.map(ev => `<li>
+  $("#homeEvents").innerHTML = prox.map(ev => `<li class="${ev.img ? "has-img" : ""}">${ev.img ? `<img class="ev-thumb" src="${esc(ev.img.src)}" alt="" loading="lazy" title="Foto: ${esc(ev.img.autor)}, ${esc(ev.img.licencia)} (Wikimedia Commons)">` : ""}
       <div class="date">${ev.d1.getDate()}<small>${esc(ev.d1.toLocaleDateString("es-CL", { month: "short" }))}</small></div>
       <div><h3>${esc(ev.nombre)}</h3><p>${esc(ev.lugar)}, ${esc(ev.comuna)}${ev.recurrente ? ' · <span class="tag ref">Fecha 2027 por confirmar</span>' : ""}</p></div>
     </li>`).join("") || "<li>No hay eventos próximos.</li>";
