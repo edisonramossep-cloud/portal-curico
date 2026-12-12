@@ -482,12 +482,17 @@ a.rubro{border-radius:999px;color:var(--ink)}
    franja de color con cifras, íconos de línea).
    ===================================================================== */
 :root{
-  /* Paleta inspirada en la referencia: verde agua + amarillo */
+  /* Paleta igual a la presentación: verde agua, amarillo y tinta verde oscura */
+  --bg:light-dark(#fbfaf6,#141819);
+  --bg2:light-dark(#f3f1ea,#1b2022);
+  --ink:light-dark(#123534,#e8ecec);
+  --mute:light-dark(#4a5a5a,#a9b3b6);
+  --line:light-dark(#d6e4e3,#323a3d);
   --wine:light-dark(#0a7e81,#5fd3d0);      /* acento para texto y enlaces (contraste AA) */
-  --wineBg:light-dark(#0f9a9c,#13898b);    /* acento para fondos y botones */
-  --wineHover:light-dark(#0a7e81,#18a0a0);
+  --wineBg:light-dark(#0a7e81,#13898b);    /* acento para fondos y botones */
+  --wineHover:light-dark(#075e61,#18a0a0);
   --soft:light-dark(#e0f5f5,#163234);
-  --band:#f7c331; --bandInk:#2a2006;
+  --band:#f7c331; --bandInk:#123534;
   --gold:light-dark(#f4d987,#5d5340); --sand:light-dark(#fff9e5,#26231d); --sandInk:light-dark(#5b4a0c,#e2d3b0);
 }
 body{font-weight:400}
@@ -581,3 +586,5 @@ input[type=search]{border-radius:999px;padding-inline:18px}select{border-radius:
   .events li.ev-card{grid-template-columns:minmax(0,1fr)}
   .ev-img img{height:180px}
 }
+/* Texto verde sobre fondo verde claro: tono oscuro de la presentación para contraste AA */
+.nav a[aria-current=page],.kicker{color:light-dark(#075e61,#5fd3d0)}
