@@ -1,31 +1,34 @@
 # Portal Provincia de Curicó
 
-Sitio web estático (HTML, CSS y JavaScript, sin frameworks) que reúne en un solo lugar los servicios públicos y privados, el turismo, los eventos y los empleos de las nueve comunas de la Provincia de Curicó: Curicó, Molina, Teno, Romeral, Rauco, Sagrada Familia, Hualañé, Licantén y Vichuquén.
+Prototipo web (HTML, CSS y JavaScript, sin frameworks) que reúne en un solo lugar los servicios, el turismo, los eventos, los empleos, el clima y los indicadores económicos de las nueve comunas de la Provincia de Curicó: Curicó, Molina, Teno, Romeral, Rauco, Sagrada Familia, Hualañé, Licantén y Vichuquén.
+
+**Sitio publicado:** https://edisonramossep-cloud.github.io/portal-curico/
 
 ## Páginas
 
-- `index.html`: portada con carrusel de novedades, buscador y accesos rápidos.
-- `servicios.html`: directorio con filtros, lista y mapa.
+- `index.html`: portada con novedades, clima e indicadores del día, buscador y accesos rápidos.
+- `servicios.html`: directorio con búsqueda, filtros, lista y mapa. Los prestadores de salud vienen del scraping.
+- `clima.html`: pronóstico de 7 días por comuna (Open-Meteo), alertas para faenas, indicadores (mindicador.cl) y conversor UF/dólar/euro/UTM.
 - `turismo.html`, `eventos.html`, `empleos.html`: una página por tema.
 
-## Funciones
+## Fuentes de datos
 
-- Directorio de servicios con búsqueda (sin importar tildes) y filtros por categoría, comuna y tipo (público o privado), además de favoritos.
-- Mapa interactivo con [Leaflet](https://leafletjs.com) y mapa base de CARTO/OpenStreetMap (Esri como respaldo).
-- Botón de emergencias visible en todas las páginas.
-- Ilustraciones SVG propias, sin imágenes externas.
-- Formulario para sugerir servicios (se guarda en el navegador).
+| Fuente | Tipo | Formato | Actualización | Uso en el portal |
+|---|---|---|---|---|
+| [Registro de Prestadores Acreditados](https://www.superdesalud.gob.cl/registro/region-del-maule-2/), Superintendencia de Salud | Web scraping | HTML | Cuando cambia una acreditación | 21 prestadores de salud de la provincia |
+| [Open-Meteo](https://open-meteo.com) | API REST, sin clave | JSON | Cada 15 minutos (actual) y por hora (pronóstico) | Clima actual y pronóstico de 7 días |
+| [mindicador.cl](https://mindicador.cl/api) | API REST, sin clave | JSON | Diaria (UF, dólar, euro), mensual (UTM, IPC) | Indicadores económicos y conversor |
 
-## Uso
+Las APIs se consultan en vivo desde el navegador, con tiempo límite de 10 segundos, mensaje de error con botón "Reintentar" y respaldo con la última consulta guardada (se indica su fecha).
 
-Abre `index.html` en el navegador, o visita la versión publicada en GitHub Pages.
+## Web scraping
 
-## Datos
+Ver [`scraping/README.md`](scraping/README.md): procedimiento, script, muestra comparada con la fuente y archivos resultantes en [`datos/`](datos/).
 
-Todos los datos están en `js/data.js`. Cada registro indica su calidad:
+## Calidad de los datos
 
-- **Verificado**: contrastado con la fuente enlazada (Superintendencia de Salud, SII, chile.travel).
+Cada registro del directorio indica su origen:
+
+- **Verificado**: contrastado con la fuente enlazada.
 - **Referencial**: confirmar antes de usar (direcciones o coordenadas aproximadas).
-- **Ejemplo**: registro de muestra, no es real.
-
-Para agregar o corregir un servicio, edita `js/data.js`.
+- **Simulado**: dato inventado para mostrar el diseño (ofertas de empleo, algunos comercios y eventos). No es real.

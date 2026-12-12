@@ -76,7 +76,7 @@
     .filter(ev => ev.d2 >= today).sort((a, b) => a.d1 - b.d1).slice(0, 3);
   $("#homeEvents").innerHTML = prox.map(ev => `<li>
       <div class="date">${ev.d1.getDate()}<small>${esc(ev.d1.toLocaleDateString("es-CL", { month: "short" }))}</small></div>
-      <div><h3>${esc(ev.nombre)}</h3><p>${esc(ev.lugar)}, ${esc(ev.comuna)}${ev.ejemplo ? ' · <span class="tag ej">Ejemplo</span>' : ev.porConfirmar ? ' · <span class="tag ref">Por confirmar</span>' : ""}</p></div>
+      <div><h3>${esc(ev.nombre)}</h3><p>${esc(ev.lugar)}, ${esc(ev.comuna)}${ev.ejemplo ? ' · <span class="tag ej">Simulado</span>' : ev.porConfirmar ? ' · <span class="tag ref">Por confirmar</span>' : ""}</p></div>
     </li>`).join("") || "<li>No hay eventos próximos.</li>";
 
   $("#homeTur").innerHTML = TURISMO.slice(0, 3).map((t, i) => `
@@ -84,4 +84,24 @@
       <div class="mini-art">${SCENE(t.escena || SCENE_POR_TIPO[t.tipo], "h" + i)}</div>
       <div><b>${esc(t.nombre)}</b><span>${esc(t.comuna)} · ${esc(t.tipo)}</span></div>
     </a>`).join("");
+
+  /* ---------- Hoy en Curicó (APIs en vivo) ---------- */
+  (async () => {
+    const cur = COMUNAS[0];
+    const [cl, ind] = await Promise.allSettled([API.clima([cur.lat], [cur.lng], 1), API.indicadores()]);
+    const partes = [];
+    if (cl.status === "fulfilled") {
+      const c = cl.value.data.current;
+      partes.push(`<div><span>Curicó ahora</span><b>${Math.round(c.temperature_2m)} °C</b><small>${esc(WMO(c.weather_code))}</small></div>`);
+    }
+    if (ind.status === "fulfilled") {
+      const d = ind.value.data;
+      partes.push(`<div><span>UF</span><b>${esc(fmtCLP(d.uf.valor))}</b><small>${esc(new Date(d.uf.fecha).toLocaleDateString("es-CL", { timeZone: "UTC" }))}</small></div>`);
+      partes.push(`<div><span>Dólar</span><b>${esc(fmtCLP(d.dolar.valor))}</b><small>${esc(new Date(d.dolar.fecha).toLocaleDateString("es-CL", { timeZone: "UTC" }))}</small></div>`);
+    }
+    const viejo = [cl, ind].some(r => r.status === "fulfilled" && !r.value.enVivo);
+    $("#today").innerHTML = partes.length
+      ? partes.join("") + `<a class="small" href="clima.html">Pronóstico de 7 días e indicadores</a>${viejo ? '<p class="note">Algunos datos son de la última consulta guardada.</p>' : ""}`
+      : `<p class="note">No se pudo consultar el clima ni los indicadores en este momento. <a href="clima.html">Reintentar en Clima y economía</a></p>`;
+  })();
 }

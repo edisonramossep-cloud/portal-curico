@@ -3,7 +3,8 @@
    ---------------------------------------------------------
    verificado: true  -> dato contrastado con la fuente indicada
    verificado: false -> dato referencial: confirmar antes de usar
-   ejemplo: true     -> registro de muestra (no es real)
+   ejemplo: true     -> dato SIMULADO (no es real; se muestra como "Simulado")
+   Los prestadores de salud vienen de js/prestadores.js (scraping del Registro de Prestadores).
    Para agregar un servicio, copia un objeto y edítalo.
    ========================================================= */
 
@@ -33,43 +34,7 @@ const CATEGORIAS = {
 const FUENTE_SIS = "https://www.superdesalud.gob.cl/registro/";
 
 const SERVICIOS = [
-  /* ---------- SALUD (verificados en Superintendencia de Salud) ---------- */
-  { id: "hosp-curico", nombre: "Hospital San Juan de Dios de Curicó", categoria: "salud", tipo: "Público",
-    comuna: "Curicó", direccion: "Chacabuco 121, Curicó", telefono: "75 228 6059",
-    descripcion: "Hospital base de la provincia. Atención de urgencia, hospitalización y especialidades.",
-    ofrece: ["Urgencia", "Hospitalización", "Especialidades", "Maternidad"],
-    lat: -34.9790, lng: -71.2368, verificado: true,
-    fuente: FUENTE_SIS + "hospital-san-juan-de-dios-de-curico/" },
-  { id: "cesfam-centro", nombre: "CESFAM Curicó Centro", categoria: "salud", tipo: "Público",
-    comuna: "Curicó", direccion: "Avenida Freire 0189, Curicó", telefono: "75 232 0460",
-    descripcion: "Centro de Salud Familiar de atención primaria.",
-    ofrece: ["Medicina general", "Control sano", "Vacunatorio", "Farmacia"],
-    lat: -34.9838, lng: -71.2296, verificado: true,
-    fuente: FUENTE_SIS + "centro-de-salud-familiar-curico-centro/" },
-  { id: "hosp-molina", nombre: "Hospital Santa Rosa de Molina", categoria: "salud", tipo: "Público",
-    comuna: "Molina", direccion: "Luis Cruz Martínez 2780, Molina", telefono: "9 7964 8987",
-    descripcion: "Hospital comunitario de Molina.",
-    ofrece: ["Urgencia", "Hospitalización", "Atención ambulatoria"],
-    lat: -35.1105, lng: -71.2760, verificado: true,
-    fuente: FUENTE_SIS + "hospital-santa-rosa-de-molina/" },
-  { id: "hosp-teno", nombre: "Hospital San Juan de Dios de Teno", categoria: "salud", tipo: "Público",
-    comuna: "Teno", direccion: "Arturo Prat 030, Teno", telefono: "75 256 5511",
-    descripcion: "Hospital comunitario de Teno.",
-    ofrece: ["Urgencia", "Atención ambulatoria"],
-    lat: -34.8715, lng: -71.1640, verificado: true,
-    fuente: FUENTE_SIS + "hospital-san-juan-de-dios-de-teno/" },
-  { id: "hosp-hualane", nombre: "Hospital de Hualañé", categoria: "salud", tipo: "Público",
-    comuna: "Hualañé", direccion: "Avenida Libertad 402, Hualañé", telefono: "75 256 5451",
-    descripcion: "Hospital comunitario del secano interior.",
-    ofrece: ["Urgencia", "Hospitalización", "Atención ambulatoria"],
-    lat: -34.9760, lng: -71.8030, verificado: true,
-    fuente: FUENTE_SIS + "hospital-de-hualane/" },
-  { id: "hosp-licanten", nombre: "Hospital de Licantén", categoria: "salud", tipo: "Público",
-    comuna: "Licantén", direccion: "Avenida Lautaro 685, Licantén", telefono: "75 256 5755",
-    descripcion: "Hospital comunitario que atiende Licantén y el borde costero.",
-    ofrece: ["Urgencia", "Atención ambulatoria"],
-    lat: -34.9858, lng: -72.0080, verificado: true,
-    fuente: FUENTE_SIS + "hospital-de-licanten/" },
+  /* ---------- SALUD: viene del scraping del Registro de Prestadores (js/prestadores.js) ---------- */
 
   /* ---------- TRÁMITES Y MUNICIPIOS ---------- */
   { id: "muni-curico", nombre: "Municipalidad de Curicó", categoria: "municipal", tipo: "Público",
@@ -159,19 +124,19 @@ const SERVICIOS = [
     lat: -35.0100, lng: -71.2550, verificado: false, fuente: "" },
   { id: "ej-ferreteria", nombre: "Ferretería El Roble", categoria: "comercio", tipo: "Privado", ejemplo: true,
     comuna: "Teno", direccion: "Calle principal, Teno", telefono: "9 1234 5678",
-    descripcion: "Registro de muestra para mostrar cómo se ve un comercio local.",
+    descripcion: "Dato simulado para mostrar cómo se vería un comercio local. No es un negocio real.",
     ofrece: ["Materiales de construcción", "Herramientas"],
     lat: -34.8690, lng: -71.1600, verificado: false, fuente: "" },
   { id: "ej-almacen", nombre: "Almacén y Panadería La Costa", categoria: "comercio", tipo: "Privado", ejemplo: true,
     comuna: "Licantén", direccion: "Licantén", telefono: "9 8765 4321",
-    descripcion: "Registro de muestra para mostrar cómo se ve un comercio local.",
+    descripcion: "Dato simulado para mostrar cómo se vería un comercio local. No es un negocio real.",
     ofrece: ["Pan amasado", "Abarrotes"],
     lat: -34.9870, lng: -72.0120, verificado: false, fuente: "" },
 
   /* ---------- CULTURA ---------- */
   { id: "ej-biblioteca", nombre: "Biblioteca Pública de Molina", categoria: "cultura", tipo: "Público", ejemplo: true,
     comuna: "Molina", direccion: "Molina", telefono: "",
-    descripcion: "Registro de muestra: reemplazar con los datos reales de la biblioteca.",
+    descripcion: "Dato simulado: reemplazar con los datos reales de la biblioteca.",
     ofrece: ["Préstamo de libros", "Talleres", "Internet gratuito"],
     lat: -35.1150, lng: -71.2810, verificado: false, fuente: "" }
 ];
@@ -210,11 +175,11 @@ const EVENTOS = [
     descripcion: "Fecha estimada: la Vendimia se realiza cada año en marzo. Revisar el anuncio oficial en curico.cl.",
     fuente: "https://www.curico.cl" },
   { nombre: "Concierto navideño en la plaza", inicio: "2026-12-20", fin: "2026-12-20", ejemplo: true,
-    lugar: "Plaza de Armas", comuna: "Curicó", descripcion: "Evento de muestra." },
+    lugar: "Plaza de Armas", comuna: "Curicó", descripcion: "Evento simulado, no es real." },
   { nombre: "Feria costumbrista de verano", inicio: "2027-01-24", fin: "2027-01-26", ejemplo: true,
-    lugar: "Costanera", comuna: "Licantén", descripcion: "Evento de muestra." },
+    lugar: "Costanera", comuna: "Licantén", descripcion: "Evento simulado, no es real." },
   { nombre: "Campeonato de rodeo", inicio: "2027-02-13", fin: "2027-02-14", ejemplo: true,
-    lugar: "Medialuna", comuna: "Teno", descripcion: "Evento de muestra." },
+    lugar: "Medialuna", comuna: "Teno", descripcion: "Evento simulado, no es real." },
   { nombre: "Fiestas Patrias", inicio: "2027-09-17", fin: "2027-09-19",
     lugar: "Todas las comunas", comuna: "Provincia",
     descripcion: "Fondas, ramadas y desfiles en cada comuna. Programación en cada municipio." }

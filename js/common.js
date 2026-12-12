@@ -9,7 +9,7 @@ const store = {
 const today = (() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); })();
 const parseDate = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
 const mapsLink = (lat, lng) => `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
-const badge = s => s.ejemplo ? `<span class="tag ej">Ejemplo</span>`
+const badge = s => s.ejemplo ? `<span class="tag ej">Simulado</span>`
   : s.verificado ? `<span class="tag ok">Verificado</span>` : `<span class="tag ref">Referencial</span>`;
 const comunaOptions = () => COMUNAS.map(c => `<option>${esc(c.nombre)}</option>`).join("");
 
@@ -18,7 +18,8 @@ const PAGINAS = [
   { href: "servicios.html", id: "servicios", nombre: "Servicios" },
   { href: "turismo.html", id: "turismo", nombre: "Turismo" },
   { href: "eventos.html", id: "eventos", nombre: "Eventos" },
-  { href: "empleos.html", id: "empleos", nombre: "Empleos" }
+  { href: "empleos.html", id: "empleos", nombre: "Empleos" },
+  { href: "clima.html", id: "clima", nombre: "Clima y economía" }
 ];
 
 /* Mapas base: CARTO y Esri aceptan páginas abiertas con doble clic (file://). Si uno falla se usa el siguiente. */
@@ -63,7 +64,7 @@ function crearMapa(id, centro, zoom) {
   document.body.insertAdjacentHTML("beforeend", `
     <footer class="foot">
       <nav class="foot-nav" aria-label="Pie">${nav}</nav>
-      <p>Portal Provincia de Curicó · Región del Maule, Chile. Fuentes: Superintendencia de Salud, SII, chile.travel. Los datos referenciales o de ejemplo deben confirmarse.</p>
+      <p>Portal Provincia de Curicó · Región del Maule, Chile. Fuentes: Registro de Prestadores Acreditados (Superintendencia de Salud), Open-Meteo, mindicador.cl, SII y chile.travel. Los datos referenciales deben confirmarse y los marcados como "Simulado" no son reales.</p>
     </footer>
     <button type="button" class="sos-fab" id="sosBtn" aria-haspopup="dialog">Emergencias</button>
     <dialog id="sosDlg" aria-labelledby="sosTitle">

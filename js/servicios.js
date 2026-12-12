@@ -1,6 +1,18 @@
 /* Página de servicios: directorio con filtros, lista paginada y mapa */
 {
   const POR_PAGINA = 8;
+
+  /* Prestadores de salud obtenidos por scraping del Registro de la Superintendencia de Salud (js/prestadores.js) */
+  const fechaSdS = PRESTADORES_FECHA.split("-").reverse().join("-");
+  const SALUD = PRESTADORES.map((p, i) => ({
+    id: "sds-" + (p.registro || i), nombre: p.nombre, categoria: "salud",
+    tipo: /municipal|servicio de salud|servicio salud/i.test(p.propietario) ? "Público" : "Privado",
+    comuna: p.comuna, direccion: p.direccion.replace(/, Región del Maule$/, ""), telefono: p.telefono, web: p.web,
+    descripcion: `${p.tipo}, ${p.complejidad.toLowerCase()}. Prestador acreditado${p.registro ? ` (registro N° ${p.registro})` : ""}; propietario: ${p.propietario}.`,
+    ofrece: [p.tipo, p.complejidad], lat: p.lat, lng: p.lng, aprox: p.ubicacion_aproximada,
+    verificado: true, origen: `Registro de Prestadores Acreditados, extraído el ${fechaSdS}`, fuente: p.fuente
+  }));
+  const TODOS = [...SALUD, ...SERVICIOS];
   const state = { q: "", cat: "", comuna: "", tipo: "", fav: false, ver: false, limite: POR_PAGINA, favs: new Set(store.get("cur-favs", [])) };
 
   // Búsqueda que llega desde la portada
@@ -18,7 +30,7 @@
 
   const filtrar = () => {
     const q = norm(state.q);
-    return SERVICIOS.filter(s =>
+    return TODOS.filter(s =>
       (!state.cat || s.categoria === state.cat) && (!state.comuna || s.comuna === state.comuna) &&
       (!state.tipo || s.tipo === state.tipo) && (!state.fav || state.favs.has(s.id)) && (!state.ver || s.verificado) &&
       (!q || norm([s.nombre, s.descripcion, s.direccion, s.comuna, (s.ofrece || []).join(" "), CATEGORIAS[s.categoria].nombre].join(" ")).includes(q)));
@@ -32,6 +44,7 @@
       <h3>${esc(s.nombre)}</h3>
       <p class="meta">${esc(s.direccion)} · ${esc(s.comuna)}${s.telefono ? ` · <a href="tel:${esc(s.telefono.replace(/\s/g, ""))}">${esc(s.telefono)}</a>` : ""}</p>
       ${s.horario ? `<p class="meta">Horario: ${esc(s.horario)}</p>` : ""}
+      ${s.origen ? `<p class="meta origin">Fuente: ${esc(s.origen)}${s.aprox ? " · ubicación en el mapa aproximada" : ""}</p>` : ""}
       <details><summary>Más información</summary>
         <p>${esc(s.descripcion)}</p>
         <ul class="pills">${(s.ofrece || []).map(o => `<li>${esc(o)}</li>`).join("")}</ul>
@@ -105,7 +118,7 @@
     }
     const m = e.target.closest("[data-map]");
     if (m && map) {
-      const s = SERVICIOS.find(x => x.id === m.dataset.map);
+      const s = TODOS.find(x => x.id === m.dataset.map);
       if (matchMedia("(max-width: 900px)").matches) setView("mapa");
       $("#map").scrollIntoView({ block: "center" });
       setTimeout(() => { map.invalidateSize(); map.setView([s.lat, s.lng], 15); markers[s.id]?.openPopup(); }, 300);

@@ -202,6 +202,53 @@ dialog::backdrop{background:rgba(20,5,10,.6)}
 .foot-nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 .foot-nav a{font-weight:600}
 
+
+/* ---------- Hoy en Curicó (portada) ---------- */
+.today{background:var(--wineBg);color:#fff;padding:14px max(5vw,16px)}
+.today-in{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center}
+.today-in div{display:grid;line-height:1.2}
+.today-in span{font-size:13px;opacity:.85}
+.today-in b{font:700 24px Fraunces,serif;color:var(--gold);white-space:nowrap}
+.today-in small{font-size:12px;opacity:.8}
+.today-in .small{margin-left:auto;background:#fff;color:var(--wineBg)}
+.today .note{color:#fff;opacity:.85;margin:0}
+.today a{color:#fff}
+
+/* ---------- Clima y economía ---------- */
+.lbl-inline{font-weight:600}
+.mt{margin-top:32px}
+.status{margin:14px 0;padding:10px 14px;border-radius:10px;background:var(--bg2);font-size:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.status:empty{display:none}
+.status.ok{background:light-dark(#e6f3e1,#1d2b1a);color:light-dark(#24501c,#bfe3b0)}
+.status.warn{background:light-dark(#fbecc8,#3a2f12);color:light-dark(#6b4a00,#f4d98c)}
+.status.err{background:light-dark(#f9dcd8,#3d1a17);color:light-dark(#8a1f12,#f5b3a9)}
+.now{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;margin:8px 0 18px}
+.now:empty{display:none}
+.now-main b{display:block;font:700 clamp(44px,6vw,64px)/1 Fraunces,serif;color:var(--wine)}
+.now-main span{color:var(--mute)}
+.now dl{display:flex;flex-wrap:wrap;gap:12px 28px;margin:0}
+.now dt{font-size:13px;color:var(--mute)}.now dd{margin:0;font-weight:700;font-size:18px}
+.scroll{overflow-x:auto}
+.fc{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border-radius:12px;overflow:hidden}
+.fc th,.fc td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.fc th{font-size:13px;color:var(--mute);background:var(--bg2)}
+.fc .n{text-align:right}
+.compare tbody tr{cursor:pointer}
+.compare tbody tr:hover,.compare tbody tr:focus{background:var(--bg2)}
+.al{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px}
+.al.apto{background:#dff0d8;color:#24501c}.al.helada{background:#dbe9f7;color:#1d4c7a}.al.lluvia{background:#d6eef2;color:#145560}
+.al.calor{background:#fde0cf;color:#8a3a0a}.al.viento{background:#ece6f5;color:#4a3478}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:12px;margin:10px 0 20px}
+.kpi{padding:16px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:grid;gap:2px}
+.kpi span{font-size:14px;color:var(--mute)}
+.kpi b{font:700 26px Fraunces,serif;color:var(--wine);white-space:nowrap}
+.kpi small{font-size:12px;color:var(--mute)}
+.conv{padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.conv input{width:140px}
+.conv output{font:700 22px Fraunces,serif;color:var(--wine)}
+.origin{font-size:12.5px!important}
+.note.sim{padding:10px 14px;border-radius:10px;background:#e8e2f3;color:#4a3478}
+
 /* ---------- Responsivo ---------- */
 @media (max-width:1000px){
   .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -213,7 +260,7 @@ dialog::backdrop{background:rgba(20,5,10,.6)}
   .dir[data-view=lista] .dir-map,.dir[data-view=mapa] .dir-list{display:none}
   .dir-map{position:static}
 }
-@media (max-width:720px){
+@media (max-width:980px){
   .menu-btn{display:inline-flex}
   .nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:8px max(5vw,16px) 14px;background:var(--wineBg)}
   .nav.open{display:flex}

@@ -37,7 +37,7 @@
         .sort((a, b) => when === "past" ? b.d1 - a.d1 : a.d1 - b.d1);
       $("#eResults").innerHTML = list.length ? list.map(ev => {
         const rango = ev.inicio === ev.fin ? "" : ` · hasta el ${ev.d2.toLocaleDateString("es-CL", { day: "numeric", month: "long" })}`;
-        const tag = ev.ejemplo ? ` <span class="tag ej">Ejemplo</span>` : ev.porConfirmar ? ` <span class="tag ref">Fecha por confirmar</span>` : "";
+        const tag = ev.ejemplo ? ` <span class="tag ej">Simulado</span>` : ev.porConfirmar ? ` <span class="tag ref">Fecha por confirmar</span>` : "";
         return `<li class="${ev.d2 < today ? "past" : ""}">
           <div class="date">${ev.d1.getDate()}<small>${esc(ev.d1.toLocaleDateString("es-CL", { month: "short", year: "numeric" }))}</small></div>
           <div><h3>${esc(ev.nombre)}${tag}</h3>
@@ -60,7 +60,7 @@
         .sort((a, b) => b.publicado.localeCompare(a.publicado));
       $("#jResults").innerHTML = list.length ? list.map(e => `<li>
           <div><b>${esc(e.cargo)}</b><span>${esc(e.empresa)} · ${esc(e.comuna)}</span></div>
-          <div class="job-meta"><span>${esc(e.jornada)} · ${esc(parseDate(e.publicado).toLocaleDateString("es-CL"))}</span>${e.ejemplo ? ` <span class="tag ej">Ejemplo</span>` : ""}</div>
+          <div class="job-meta"><span>${esc(e.jornada)} · ${esc(parseDate(e.publicado).toLocaleDateString("es-CL"))}</span>${e.ejemplo ? ` <span class="tag ej">Simulado</span>` : ""}</div>
         </li>`).join("") : `<li class="empty">No hay ofertas con estos filtros.</li>`;
     };
     ["#jq", "#jComuna", "#jJornada"].forEach(id => $(id).addEventListener("input", render));
