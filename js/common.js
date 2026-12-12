@@ -1,4 +1,4 @@
-/* Portal Provincia de Curicó: utilidades y diseño común a todas las páginas */
+/* Somos Curicó (portal de la Provincia de Curicó): utilidades y diseño común a todas las páginas */
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const norm = v => String(v ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
@@ -18,8 +18,9 @@ const PAGINAS = [
   { href: "servicios.html", id: "servicios", nombre: "Servicios" },
   { href: "turismo.html", id: "turismo", nombre: "Turismo" },
   { href: "eventos.html", id: "eventos", nombre: "Eventos" },
+  { href: "comercio.html", id: "comercio", nombre: "Comercio" },
   { href: "empleos.html", id: "empleos", nombre: "Empleos" },
-  { href: "clima.html", id: "clima", nombre: "Clima y economía" }
+  { href: "clima.html", id: "clima", nombre: "El tiempo" }
 ];
 
 /* Mapas base: OpenStreetMap cuando el sitio se abre desde internet (GitHub Pages);
@@ -56,9 +57,9 @@ function crearMapa(id, centro, zoom) {
   document.body.insertAdjacentHTML("afterbegin", `
     <a class="skip" href="#contenido">Saltar al contenido</a>
     <header class="top">
-      <a class="brand" href="index.html" aria-label="Portal Provincia de Curicó, inicio">
+      <a class="brand" href="index.html" aria-label="Somos Curicó, inicio">
         <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M6 27 15 15l6 7 5-5 8 10z" fill="#7a1f3d"/><circle cx="27" cy="12" r="3" fill="#f2b134"/></svg>
-        <span>Curicó<small>Provincia</small></span>
+        <span>Somos Curicó<small>Provincia de Curicó</small></span>
       </a>
       <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mainNav">Menú</button>
       <nav class="nav" id="mainNav" aria-label="Secciones">${nav}</nav>
@@ -66,7 +67,7 @@ function crearMapa(id, centro, zoom) {
   document.body.insertAdjacentHTML("beforeend", `
     <footer class="foot">
       <nav class="foot-nav" aria-label="Pie">${nav}</nav>
-      <p>Portal Provincia de Curicó · Región del Maule, Chile. Fuentes: Registro de Prestadores Acreditados (Superintendencia de Salud), Open-Meteo, mindicador.cl, SII y chile.travel. Los datos referenciales deben confirmarse y los marcados como "Simulado" no son reales.</p>
+      <p>Somos Curicó · Provincia de Curicó, Región del Maule, Chile. Fuentes: Registro de Prestadores Acreditados (Superintendencia de Salud), OpenStreetMap (ODbL), Open-Meteo, SII y chile.travel. Los datos referenciales deben confirmarse y los marcados como "Simulado" no son reales.</p>
     </footer>
     <button type="button" class="sos-fab" id="sosBtn" aria-haspopup="dialog">Emergencias</button>
     <dialog id="sosDlg" aria-labelledby="sosTitle">

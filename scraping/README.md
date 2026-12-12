@@ -36,3 +36,11 @@ Observaciones de la revisión:
 - El registro escribe "Hualañe" sin tilde; se normalizó a "Hualañé" para filtrar por comuna.
 - El nombre "Centro de Salud Familiar Familiar Sagrada Familia" viene con la palabra repetida en el origen; se corrigió en la limpieza.
 - Las coordenadas de 15 prestadores son aproximadas (centro de la comuna), porque el registro no entrega ubicación. El portal lo indica en cada ficha.
+
+## Comercio local (OpenStreetMap)
+
+1. Consulta única a la Overpass API (12-12-2026) por los negocios con nombre dentro de la Provincia de Curicó: restaurantes, cafés, comida rápida, bares, pubs, discotecas, heladerías, farmacias, todas las tiendas (`shop`) y oficios (`craft`). La consulta exacta está en `osm_negocios_bruto.json`.
+2. Resultado bruto: 658 registros (`osm_negocios_bruto.json`), con licencia ODbL y atribución "© colaboradores de OpenStreetMap".
+3. `procesar_negocios.py` clasifica cada tipo en un rubro, descarta nombres genéricos y duplicados, asigna la comuna (por `addr:city` o la localidad más cercana) y traduce los horarios. Resultado: 579 negocios en `datos/negocios_curico.csv`, `datos/negocios_curico.json` y `js/datos-negocios.js`.
+4. No se guardan datos personales: solo nombre comercial, dirección, teléfono, web y horario publicados por el propio negocio en OpenStreetMap. Cada registro enlaza a su ficha en openstreetmap.org.
+5. Limitación: es información colaborativa; algunos negocios pueden haber cerrado o faltar. El portal lo indica bajo el listado.

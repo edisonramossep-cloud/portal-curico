@@ -3,58 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clima y economía · Provincia de Curicó</title>
+<title>El tiempo · Somos Curicó</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=20261212b">
+<link rel="stylesheet" href="css/styles.css?v=20261212c">
 </head>
 <body data-page="clima">
 <main id="contenido">
   <section class="page-head">
-    <h1>Clima y economía para planificar</h1>
-    <p>Pronóstico de 7 días por comuna para decidir cuándo hacer faenas agrícolas, cosechas, eventos o viajes, y los indicadores del día para presupuestos en UF o dólares. Datos consultados en vivo.</p>
+    <h1>El tiempo en la provincia</h1>
+    <p>Temperatura en vivo en los lugares más visitados y el pronóstico de 7 días para las nueve comunas, para planificar paseos, cosechas, faenas y eventos.</p>
   </section>
 
   <section class="band tight">
     <div class="sec-head">
-      <h2>Pronóstico por comuna</h2>
+      <h2>Ahora en los lugares de interés</h2>
       <p class="note">Fuente: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> (API gratuita, sin clave)</p>
     </div>
-    <div class="filters">
-      <label for="cComuna" class="lbl-inline">Comuna</label>
-      <select id="cComuna"></select>
-      <button type="button" class="ghost" id="cRefresh">Actualizar</button>
-    </div>
-    <div id="cStatus" class="status" role="status" aria-live="polite"></div>
-    <div id="cNow" class="now"></div>
-    <div class="scroll"><table class="fc" id="cTable"></table></div>
-    <p class="note">Criterios de alerta: helada si la mínima es 2 °C o menos; lluvia si caen 5 mm o más o la probabilidad es 60 % o más; calor si la máxima es 32 °C o más; viento si supera 40 km/h.</p>
-
-    <h3 class="mt">Hoy en las nueve comunas</h3>
-    <p class="note">Toca una fila para ver su pronóstico.</p>
-    <div class="scroll"><table class="fc compare" id="cAll"></table></div>
+    <div id="pStatus" class="status" role="status" aria-live="polite"></div>
+    <div class="places" id="places"></div>
   </section>
 
   <section class="band alt">
     <div class="sec-head">
-      <h2>Indicadores económicos</h2>
-      <p class="note">Fuente: <a href="https://mindicador.cl" target="_blank" rel="noopener">mindicador.cl</a> (datos del Banco Central e INE)</p>
+      <h2>Pronóstico de 7 días por comuna</h2>
+      <button type="button" class="ghost" id="cRefresh">Actualizar</button>
     </div>
-    <div id="iStatus" class="status" role="status" aria-live="polite"></div>
-    <div class="kpis" id="iKpis"></div>
-    <form class="conv" id="conv">
-      <h3>Convertir montos</h3>
-      <div class="filters">
-        <label class="lbl-inline" for="cvMonto">Monto</label>
-        <input id="cvMonto" type="number" min="0" step="any" value="10" inputmode="decimal">
-        <select id="cvDe" aria-label="Unidad"><option value="uf">UF</option><option value="dolar">Dólar</option><option value="euro">Euro</option><option value="utm">UTM</option></select>
-        <output id="cvOut" for="cvMonto cvDe"></output>
-      </div>
-    </form>
+    <div id="cStatus" class="status" role="status" aria-live="polite"></div>
+    <p class="note">Cada casilla muestra mínima y máxima; el color indica alerta. Toca una comuna para ver su detalle.</p>
+    <div class="scroll"><table class="fc matrix" id="cMatrix"></table></div>
+    <p class="legend"><span class="al apto">Sin alerta</span> <span class="al lluvia">Lluvia</span> <span class="al helada">Helada</span> <span class="al calor">Calor</span> <span class="al viento">Viento</span>
+      <span class="note">Lluvia: 5 mm o más o probabilidad de 60 % o más. Helada: mínima de 2 °C o menos. Calor: máxima de 32 °C o más. Viento: más de 40 km/h.</span></p>
+
+    <h3 class="mt" id="detTitle">Detalle</h3>
+    <div class="filters">
+      <label for="cComuna" class="lbl-inline">Comuna</label>
+      <select id="cComuna"></select>
+    </div>
+    <div id="cNow" class="now"></div>
+    <div class="scroll"><table class="fc" id="cTable"></table></div>
   </section>
 </main>
-<script src="js/data.js?v=20261212b"></script>
-<script src="js/common.js?v=20261212b"></script>
-<script src="js/api.js?v=20261212b"></script>
-<script src="js/clima.js?v=20261212b"></script>
+<script src="js/data.js?v=20261212c"></script>
+<script src="js/common.js?v=20261212c"></script>
+<script src="js/api.js?v=20261212c"></script>
+<script src="js/clima.js?v=20261212c"></script>
 </body>
 </html>

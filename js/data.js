@@ -122,16 +122,6 @@ const SERVICIOS = [
     descripcion: "Bodega con restaurante y visitas guiadas. Consultar disponibilidad en su sitio oficial.",
     ofrece: ["Enoturismo", "Restaurante", "Tienda"],
     lat: -35.0100, lng: -71.2550, verificado: false, fuente: "" },
-  { id: "ej-ferreteria", nombre: "Ferretería El Roble", categoria: "comercio", tipo: "Privado", ejemplo: true,
-    comuna: "Teno", direccion: "Calle principal, Teno", telefono: "9 1234 5678",
-    descripcion: "Dato simulado para mostrar cómo se vería un comercio local. No es un negocio real.",
-    ofrece: ["Materiales de construcción", "Herramientas"],
-    lat: -34.8690, lng: -71.1600, verificado: false, fuente: "" },
-  { id: "ej-almacen", nombre: "Almacén y Panadería La Costa", categoria: "comercio", tipo: "Privado", ejemplo: true,
-    comuna: "Licantén", direccion: "Licantén", telefono: "9 8765 4321",
-    descripcion: "Dato simulado para mostrar cómo se vería un comercio local. No es un negocio real.",
-    ofrece: ["Pan amasado", "Abarrotes"],
-    lat: -34.9870, lng: -72.0120, verificado: false, fuente: "" },
 
   /* ---------- CULTURA ---------- */
   { id: "ej-biblioteca", nombre: "Biblioteca Pública de Molina", categoria: "cultura", tipo: "Público", ejemplo: true,
@@ -213,10 +203,37 @@ const EMERGENCIAS = [
 const NOVEDADES = [
   { titulo: "Se viene la Fiesta de la Vendimia 2027", texto: "Cada marzo Curicó celebra la cosecha con vinos del valle, gastronomía y música. Fecha por confirmar.",
     escena: "vendimia", boton: "Ver eventos", pagina: "eventos.html", etiqueta: "Eventos" },
+  { titulo: "Nuevo: el comercio de toda la provincia", texto: "Restaurantes, bares, carnicerías, panaderías, tiendas de ropa y más de 570 negocios de las nueve comunas, con mapa.",
+    escena: "pueblo", boton: "Ver comercio local", pagina: "comercio.html", etiqueta: "Comercio" },
   { titulo: "Verano en la costa curicana", texto: "Iloca, Duao y el lago Vichuquén esperan con playas, caletas y deportes náuticos.",
     escena: "costa", boton: "Planear mi visita", pagina: "turismo.html", etiqueta: "Turismo" },
   { titulo: "Radal Siete Tazas, la joya de la cordillera", texto: "Siete pozones de agua turquesa tallados en roca, a pasos de senderos de bosque nativo.",
     escena: "cascada", boton: "Conocer más", pagina: "turismo.html", etiqueta: "Naturaleza" },
   { titulo: "Temporada de cosecha: hay trabajo", texto: "Viñas, packings y huertos buscan personas para la temporada. Revisa ofertas y dónde postular.",
     escena: "cosecha", boton: "Ver empleos", pagina: "empleos.html", etiqueta: "Empleos" }
+];
+
+/* Rubros del comercio local (página Comercio). Los negocios vienen de js/datos-negocios.js (OpenStreetMap). */
+const RUBROS = {
+  gastronomia: { nombre: "Gastronomía", color: "#b5651d", desc: "Restaurantes, picadas, comida rápida, cafés y heladerías" },
+  bohemia:     { nombre: "Bohemia y vida nocturna", color: "#6c4aa5", desc: "Bares, pubs y discotecas" },
+  vinos:       { nombre: "Vinos y botillerías", color: "#7a1f3d", desc: "Viñas, salas de venta y botillerías" },
+  almacenes:   { nombre: "Supermercados y almacenes", color: "#3f7d3a", desc: "Supermercados, minimarkets, verdulerías y pescaderías" },
+  carnicerias: { nombre: "Carnicerías", color: "#c0392b", desc: "Carnicerías y avícolas" },
+  panaderias:  { nombre: "Panaderías y pastelerías", color: "#c58a1a", desc: "Pan, pasteles y dulces" },
+  ropa:        { nombre: "Ropa, calzado y tiendas", color: "#2c6fb7", desc: "Vestuario, zapaterías, joyerías, bazares y centros comerciales" },
+  farmacias:   { nombre: "Farmacias y bienestar", color: "#1f8a9a", desc: "Farmacias, ópticas, perfumerías y masajes" },
+  hogar:       { nombre: "Ferretería y hogar", color: "#8e6c1f", desc: "Ferreterías, construcción, muebles, pinturas y viveros" },
+  vehiculos:   { nombre: "Vehículos y bicicletas", color: "#34495e", desc: "Talleres, repuestos, neumáticos, automotoras y bicicleterías" },
+  servicios:   { nombre: "Servicios varios", color: "#5e5054", desc: "Fotocopias, peluquerías, lavanderías, telefonía, técnicos y mascotas" }
+};
+
+/* Lugares de interés para la temperatura en vivo (Clima y portada) */
+const LUGARES = [
+  { nombre: "Curicó", detalle: "Centro de la ciudad", lat: -34.9853, lng: -71.2394 },
+  { nombre: "Molina", detalle: "Ciudad", lat: -35.1144, lng: -71.2825 },
+  { nombre: "Iloca", detalle: "Playa, Licantén", lat: -34.9330, lng: -72.1800 },
+  { nombre: "Lago Vichuquén", detalle: "Vichuquén", lat: -34.8250, lng: -72.0650 },
+  { nombre: "Radal Siete Tazas", detalle: "Parque nacional, Molina", lat: -35.4600, lng: -71.0000 },
+  { nombre: "Teno", detalle: "Ciudad", lat: -34.8706, lng: -71.1625 }
 ];

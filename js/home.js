@@ -51,14 +51,15 @@
     municipal: '<path d="M24 4 4 14v4h40v-4z"/><path d="M8 20h5v16H8zm9 0h5v16h-5zm9 0h5v16h-5zm9 0h5v16h-5zM4 38h40v6H4z"/>',
     turismo: '<path d="M4 40 18 16l8 12 6-8 12 20z"/><circle cx="34" cy="10" r="5"/>',
     eventos: '<path d="M8 10h32v32H8z" fill="none" stroke="currentColor" stroke-width="4"/><path d="M8 10h32v8H8zM15 4h4v10h-4zm14 0h4v10h-4z"/><circle cx="24" cy="30" r="5"/>',
+    comercio: '<path d="M6 8h36l-3 12H9z"/><path d="M9 22h30v20H9z" fill="none" stroke="currentColor" stroke-width="4"/><path d="M20 30h8v12h-8z"/>',
     empleos: '<path d="M18 8h12v6H18z" fill="none" stroke="currentColor" stroke-width="4"/><path d="M4 14h40v26H4z"/>'
   };
   const tiles = [
     { k: "salud", t: "Salud", d: "Hospitales y CESFAM", cat: "salud" },
     { k: "educacion", t: "Educación", d: "Universidades e institutos", cat: "educacion" },
     { k: "municipal", t: "Trámites", d: "Municipios y servicios públicos", cat: "municipal" },
+    { k: "comercio", t: "Comercio", d: "Comida, bares y tiendas", href: "comercio.html" },
     { k: "turismo", t: "Turismo", d: "Cordillera, valle y costa", href: "turismo.html" },
-    { k: "eventos", t: "Eventos", d: "Fiestas y actividades", href: "eventos.html" },
     { k: "empleos", t: "Empleos", d: "Ofertas y bolsas de trabajo", href: "empleos.html" }
   ];
   $("#tiles").innerHTML = tiles.map(x => `
@@ -85,23 +86,16 @@
       <div><b>${esc(t.nombre)}</b><span>${esc(t.comuna)} · ${esc(t.tipo)}</span></div>
     </a>`).join("");
 
-  /* ---------- Hoy en Curicó (APIs en vivo) ---------- */
+  /* ---------- Hoy en la provincia: temperatura en vivo (Open-Meteo) ---------- */
   (async () => {
-    const cur = COMUNAS[0];
-    const [cl, ind] = await Promise.allSettled([API.clima([cur.lat], [cur.lng], 1), API.indicadores()]);
-    const partes = [];
-    if (cl.status === "fulfilled") {
-      const c = cl.value.data.current;
-      partes.push(`<div><span>Curicó ahora</span><b>${Math.round(c.temperature_2m)} °C</b><small>${esc(WMO(c.weather_code))}</small></div>`);
+    const L = LUGARES.filter(l => ["Curicó", "Molina", "Iloca"].includes(l.nombre));
+    try {
+      const r = await API.clima(L.map(l => l.lat), L.map(l => l.lng), 1);
+      const arr = Array.isArray(r.data) ? r.data : [r.data];
+      $("#today").innerHTML = arr.map((d, i) => `<div><span>${esc(L[i].nombre)} ahora</span><b>${Math.round(d.current.temperature_2m)} °C</b><small>${esc(WMO(d.current.weather_code))}</small></div>`).join("")
+        + `<a class="small" href="clima.html">El tiempo en toda la provincia</a>${r.enVivo ? "" : '<p class="note">Datos de la última consulta guardada.</p>'}`;
+    } catch {
+      $("#today").innerHTML = `<p class="note">No se pudo consultar el clima en este momento. <a href="clima.html">Reintentar en El tiempo</a></p>`;
     }
-    if (ind.status === "fulfilled") {
-      const d = ind.value.data;
-      partes.push(`<div><span>UF</span><b>${esc(fmtCLP(d.uf.valor))}</b><small>${esc(new Date(d.uf.fecha).toLocaleDateString("es-CL", { timeZone: "UTC" }))}</small></div>`);
-      partes.push(`<div><span>Dólar</span><b>${esc(fmtCLP(d.dolar.valor))}</b><small>${esc(new Date(d.dolar.fecha).toLocaleDateString("es-CL", { timeZone: "UTC" }))}</small></div>`);
-    }
-    const viejo = [cl, ind].some(r => r.status === "fulfilled" && !r.value.enVivo);
-    $("#today").innerHTML = partes.length
-      ? partes.join("") + `<a class="small" href="clima.html">Pronóstico de 7 días e indicadores</a>${viejo ? '<p class="note">Algunos datos son de la última consulta guardada.</p>' : ""}`
-      : `<p class="note">No se pudo consultar el clima ni los indicadores en este momento. <a href="clima.html">Reintentar en Clima y economía</a></p>`;
   })();
 }

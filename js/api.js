@@ -1,6 +1,5 @@
-/* Consultas a APIs externas, con tiempo límite, manejo de errores y copia de respaldo.
-   - Open-Meteo (https://open-meteo.com): pronóstico del tiempo, sin clave.
-   - mindicador.cl (https://mindicador.cl/api): UF, dólar, euro, UTM e IPC, sin clave. */
+/* Consulta a la API de Open-Meteo (https://open-meteo.com, sin clave), con tiempo límite,
+   manejo de errores y copia de respaldo de la última respuesta. */
 const API = {
   async json(url, clave, ms = 10000) {
     const ctrl = new AbortController();
@@ -26,9 +25,8 @@ const API = {
       "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max" +
       `&timezone=America%2FSantiago&forecast_days=${dias}`;
     return API.json(url, "clima-" + lats.join(",") + "-" + dias);
-  },
+  }
 
-  indicadores() { return API.json("https://mindicador.cl/api", "mindicador"); }
 };
 
 /* Códigos meteorológicos WMO que entrega Open-Meteo */
@@ -36,7 +34,6 @@ const WMO = c => c === 0 ? "Despejado" : c <= 2 ? "Parcialmente nublado" : c ===
   : c <= 57 ? "Llovizna" : c <= 67 ? "Lluvia" : c <= 77 ? "Nieve" : c <= 82 ? "Chubascos" : c <= 86 ? "Chubascos de nieve" : "Tormenta";
 
 const fmtHora = d => d.toLocaleString("es-CL", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
-const fmtCLP = v => "$" + v.toLocaleString("es-CL", { minimumFractionDigits: Number.isInteger(v) ? 0 : 2, maximumFractionDigits: 2 });
 
 /* Mensaje de estado: en vivo, copia guardada o error con botón para reintentar */
 function estadoAPI(el, res, fuente, reintentar) {

@@ -1,0 +1,580 @@
+﻿id,nombre,rubro,tipo,comuna,direccion,telefono,web,horario,lat,lng,fuente
+n4959293821,1837,almacenes,Pescadería,Curicó,,,,,-34.97212,-71.221,https://www.openstreetmap.org/node/4959293821
+w157099347,Acuenta,almacenes,Supermercado,Curicó,Avenida Camilo Henríquez 469,,,,-34.981,-71.24154,https://www.openstreetmap.org/way/157099347
+w255488550,ACuenta,almacenes,Supermercado,Curicó,Maipú 798,,,,-34.98299,-71.24639,https://www.openstreetmap.org/way/255488550
+n6177470985,Almacén Angélica,almacenes,Supermercado,Curicó,,,,,-34.95832,-70.97342,https://www.openstreetmap.org/node/6177470985
+n14020826187,aStop,almacenes,Almacén / minimarket,Curicó,,,,,-34.98633,-71.23465,https://www.openstreetmap.org/node/14020826187
+n12103137651,Balyk,almacenes,Congelados,Curicó,,,,,-34.9861,-71.2281,https://www.openstreetmap.org/node/12103137651
+w562929570,Carnicería y Supermercado,almacenes,Supermercado,Curicó,Mataquito,,,,-34.99725,-71.2538,https://www.openstreetmap.org/way/562929570
+n2524443192,Complejo Turistico El Yacal,almacenes,Almacén / minimarket,Curicó,,,,,-35.17727,-71.13621,https://www.openstreetmap.org/node/2524443192
+n4413585992,Copefrut S.A.,almacenes,Verdulería,Curicó,,,,,-34.96936,-71.19606,https://www.openstreetmap.org/node/4413585992
+w564441866,Del Pedregal,almacenes,Congelados,Curicó,Yungay 603,,,,-34.98478,-71.24032,https://www.openstreetmap.org/way/564441866
+n12766189041,Dolce e Salato,almacenes,Almacén / minimarket,Curicó,Pasaje San Sofía 769,+56965658185,,,-34.9819,-71.26049,https://www.openstreetmap.org/node/12766189041
+n10065698981,Doña Chela,almacenes,Almacén / minimarket,Curicó,,,,,-34.94505,-71.26015,https://www.openstreetmap.org/node/10065698981
+n2521180648,Donde Luchín,almacenes,Almacén / minimarket,Curicó,,,,,-34.94693,-71.25896,https://www.openstreetmap.org/node/2521180648
+w697040711,El Bosque,almacenes,Verdulería,Curicó,Camino Los Niches,,,,-35.05948,-71.17179,https://www.openstreetmap.org/way/697040711
+n1665971494,El Cholo,almacenes,Verdulería,Curicó,,,,,-34.99567,-71.25692,https://www.openstreetmap.org/node/1665971494
+w563529139,El Estuerzo Minimarket,almacenes,Almacén / minimarket,Curicó,Isla Diego Ramírez,,,,-34.96632,-71.24097,https://www.openstreetmap.org/way/563529139
+w563170073,El Gordo Minimercado,almacenes,Comercio,Curicó,Avenida Circunvalación,,,,-34.97679,-71.26189,https://www.openstreetmap.org/way/563170073
+n10079224251,El Progreso,almacenes,Almacén / minimarket,Curicó,,,,,-34.96925,-71.02355,https://www.openstreetmap.org/node/10079224251
+n1682769810,Even-Ezer,almacenes,Almacén / minimarket,Curicó,,,,,-34.96187,-71.20211,https://www.openstreetmap.org/node/1682769810
+n1468829904,Genesis,almacenes,Almacén / minimarket,Curicó,,,,,-34.97227,-71.2365,https://www.openstreetmap.org/node/1468829904
+n2267864262,Javiera,almacenes,Almacén / minimarket,Curicó,Montaña Azul 1912,,,"Lu-Sá 09:00-13:00,14:00-23:00",-34.95735,-71.19624,https://www.openstreetmap.org/node/2267864262
+n1603045822,Juan Carlos,almacenes,Almacén / minimarket,Curicó,Membrillar,,,,-34.99649,-71.23671,https://www.openstreetmap.org/node/1603045822
+n1872181919,Jumbo,almacenes,Supermercado,Curicó,Avenida Bernardo O'Higgins 201,,,Lu-Do 09:00-22:00,-34.99258,-71.24463,https://www.openstreetmap.org/node/1872181919
+n13147757315,Kenita,almacenes,Almacén / minimarket,Curicó,,,,,-34.94483,-71.19434,https://www.openstreetmap.org/node/13147757315
+n1126711822,La Esquina,almacenes,Almacén / minimarket,Curicó,,,,,-34.96193,-71.22816,https://www.openstreetmap.org/node/1126711822
+n7803293887,La Fama,almacenes,Supermercado,Curicó,Arturo Prat,,,,-34.98415,-71.24378,https://www.openstreetmap.org/node/7803293887
+w147106231,La Feria de la Portales,almacenes,Verdulería,Curicó,,,,,-34.99553,-71.23616,https://www.openstreetmap.org/way/147106231
+n4234780655,Leandrus,almacenes,Almacén / minimarket,Curicó,Calle 3,,,,-34.96616,-71.23672,https://www.openstreetmap.org/node/4234780655
+w176733056,Lider,almacenes,Supermercado,Curicó,Carmen 1090,,,,-34.97776,-71.23896,https://www.openstreetmap.org/way/176733056
+w1102986520,Lider,almacenes,Supermercado,Curicó,Avenida Balmaceda 950,,,,-34.98083,-71.2473,https://www.openstreetmap.org/way/1102986520
+w204494667,Lider Express,almacenes,Supermercado,Curicó,Avenida Arturo Alessandri 1203,,,,-34.97425,-71.22039,https://www.openstreetmap.org/way/204494667
+w691344419,LyJ,almacenes,Supermercado,Curicó,Avenida Balmaceda,,,,-34.99677,-71.24794,https://www.openstreetmap.org/way/691344419
+n1137930018,Mayorista 10,almacenes,Supermercado,Curicó,Avenida Camilo Henríquez 898,,,,-34.98212,-71.2474,https://www.openstreetmap.org/node/1137930018
+n2146990003,Minimarket Anita,almacenes,Almacén / minimarket,Curicó,,,,,-34.96741,-71.23645,https://www.openstreetmap.org/node/2146990003
+n10079224267,Minimarket Nina,almacenes,Almacén / minimarket,Curicó,,,,,-34.96484,-71.05263,https://www.openstreetmap.org/node/10079224267
+w1099481504,Minimarket TyR,almacenes,Almacén / minimarket,Curicó,,,,,-34.97614,-70.99773,https://www.openstreetmap.org/way/1099481504
+n5635974449,Minimercado Buena Paz,almacenes,Almacén / minimarket,Curicó,,,,,-35.16356,-71.16959,https://www.openstreetmap.org/node/5635974449
+w564510468,Minimercado Diego & Francy,almacenes,Almacén / minimarket,Curicó,Pasaje 8,,,,-34.97049,-71.24224,https://www.openstreetmap.org/way/564510468
+w567230209,New Holland,almacenes,Productos agrícolas,Curicó,Avenida Arturo Alessandri Palma,,,,-34.97673,-71.21068,https://www.openstreetmap.org/way/567230209
+w564510476,Noventa y Ocho,almacenes,Almacén / minimarket,Curicó,Isla Quemada,,,,-34.96537,-71.23658,https://www.openstreetmap.org/way/564510476
+w562929572,Panaderia Y Carnicería,almacenes,Rotisería,Curicó,Avenida Circunvalación Doctor Osorio,,,,-34.99414,-71.2463,https://www.openstreetmap.org/way/562929572
+n1318039580,Pival,almacenes,Almacén / minimarket,Curicó,,,,,-34.9713,-71.23638,https://www.openstreetmap.org/node/1318039580
+w564510464,PreUtil,almacenes,Almacén / minimarket,Curicó,Avenida Manso de Velasco 1499,,,Lu-Do 10:00-23:59,-34.9725,-71.23501,https://www.openstreetmap.org/way/564510464
+n3035343682,Puesto Varios Calin,almacenes,Almacén / minimarket,Curicó,Avenida Trapiche,,,,-34.99606,-71.25748,https://www.openstreetmap.org/node/3035343682
+n10079224259,Puestos Varios JP,almacenes,Almacén / minimarket,Curicó,,,,,-34.96528,-71.04492,https://www.openstreetmap.org/node/10079224259
+n10292674550,Puestos Varios Mary,almacenes,Almacén / minimarket,Curicó,,,,,-35.15085,-71.05299,https://www.openstreetmap.org/node/10292674550
+n10079224253,Puestos Varios San Sebastián,almacenes,Almacén / minimarket,Curicó,,,,,-34.96669,-71.03458,https://www.openstreetmap.org/node/10079224253
+n889685265,Punto,almacenes,Almacén / minimarket,Curicó,Carmen 880,,,,-34.98136,-71.23864,https://www.openstreetmap.org/node/889685265
+n14020826189,Punto,almacenes,Almacén / minimarket,Curicó,,,,,-34.98873,-71.23443,https://www.openstreetmap.org/node/14020826189
+w1458858287,Punto,almacenes,Almacén / minimarket,Curicó,,,,,-34.97085,-71.21421,https://www.openstreetmap.org/way/1458858287
+w697047526,Quenita,almacenes,Supermercado,Curicó,Camino Los Niches,,,,-35.06419,-71.16848,https://www.openstreetmap.org/way/697047526
+n1690938651,Santa Isabel,almacenes,Supermercado,Curicó,Avenida Camilo Henríquez,,,,-34.9812,-71.24359,https://www.openstreetmap.org/node/1690938651
+n7804997485,Santa Isabel,almacenes,Supermercado,Curicó,,,,,-34.98481,-71.24133,https://www.openstreetmap.org/node/7804997485
+w199424091,Santa Isabel,almacenes,Supermercado,Curicó,Avenida Arturo Alessandri 1210,,,,-34.97598,-71.22111,https://www.openstreetmap.org/way/199424091
+w435631740,Santa Isabel,almacenes,Supermercado,Curicó,Avenida Juan Luis Diez 1900,,,,-34.97023,-71.22909,https://www.openstreetmap.org/way/435631740
+n1603045820,Señora Elena,almacenes,Almacén / minimarket,Curicó,,,,,-34.99743,-71.23623,https://www.openstreetmap.org/node/1603045820
+w563510125,Stop Supermercado,almacenes,Comercio,Curicó,Tierra de Fuego,,,,-34.96719,-71.24235,https://www.openstreetmap.org/way/563510125
+n1665971498,Super 7,almacenes,Almacén / minimarket,Curicó,,,,,-34.99151,-71.25599,https://www.openstreetmap.org/node/1665971498
+w563181108,Supermercado Cataluña,almacenes,Comercio,Curicó,Avenida Balmaceda,,,,-34.97473,-71.24805,https://www.openstreetmap.org/way/563181108
+n10079224234,Supermercado Clarita,almacenes,Almacén / minimarket,Curicó,,,,,-34.9697,-71.00894,https://www.openstreetmap.org/node/10079224234
+w564510484,Supermercado El Ahorro,almacenes,Supermercado,Curicó,Avenida Circunvalación Paul Harris 729,,,,-34.96935,-71.24518,https://www.openstreetmap.org/way/564510484
+w563189555,Supermercado Manolo,almacenes,Supermercado,Curicó,Camino a Licantén,,,,-34.97798,-71.2527,https://www.openstreetmap.org/way/563189555
+w563170074,Supermercado Margarita,almacenes,Comercio,Curicó,Santa Sofía,,,,-34.97659,-71.26028,https://www.openstreetmap.org/way/563170074
+w564510469,Supermercado Monica,almacenes,Almacén / minimarket,Curicó,Avenida Circunvalación Paul Harris,,,,-34.96988,-71.24287,https://www.openstreetmap.org/way/564510469
+n10079224268,Supermercado Quebrada de Agua,almacenes,Almacén / minimarket,Curicó,,,,,-34.96476,-71.05361,https://www.openstreetmap.org/node/10079224268
+w563170072,Supermercado Santa Sofia,almacenes,Comercio,Curicó,Avenida Circunvalación,,,,-34.97666,-71.26187,https://www.openstreetmap.org/way/563170072
+n1603045880,Tahos,almacenes,Almacén / minimarket,Curicó,,,,,-34.9931,-71.2364,https://www.openstreetmap.org/node/1603045880
+n1543685039,Tortas Montero,almacenes,Almacén / minimarket,Curicó,,,,,-34.96306,-71.1926,https://www.openstreetmap.org/node/1543685039
+w667321866,Tottus,almacenes,Supermercado,Curicó,Carmen 1220,,https://www.tottus.cl/,"Lu-Sá 08:30-22:00, Do 09:00-22:00",-34.9762,-71.23924,https://www.openstreetmap.org/way/667321866
+n925952905,Unimarc,almacenes,Supermercado,Curicó,,,,"Lu-Ju 08:30-22:00; Vi,Sá 08:30-22:30; Festivos,Do 09:00-22:00",-34.98519,-71.23494,https://www.openstreetmap.org/node/925952905
+n1778833970,Unimarc,almacenes,Supermercado,Curicó,,,,Lu-Sá 08:30-21:00; Do 09:00-14:00,-34.98541,-71.22622,https://www.openstreetmap.org/node/1778833970
+w154656238,Unimarc,almacenes,Supermercado,Curicó,,,,,-34.98361,-71.245,https://www.openstreetmap.org/way/154656238
+w155939307,Unimarc,almacenes,Supermercado,Curicó,,,https://www.unimarc.cl/,,-34.98074,-71.24134,https://www.openstreetmap.org/way/155939307
+w157099351,Unimarc,almacenes,Supermercado,Curicó,,,https://www.unimarc.cl/,,-34.98105,-71.24404,https://www.openstreetmap.org/way/157099351
+w101018170,Upita,almacenes,Almacén / minimarket,Curicó,,,,,-34.97573,-71.22015,https://www.openstreetmap.org/way/101018170
+n2521142630,Fábrica de Tortas Paola,almacenes,Almacén / minimarket,Hualañé,,,,,-35.09031,-71.65675,https://www.openstreetmap.org/node/2521142630
+w705791333,Ingrid,almacenes,Almacén / minimarket,Hualañé,,,,,-34.98506,-71.77931,https://www.openstreetmap.org/way/705791333
+w705790458,Juan Luis,almacenes,Almacén / minimarket,Hualañé,,,,,-34.98717,-71.77958,https://www.openstreetmap.org/way/705790458
+n2521152994,Santa Teresita,almacenes,Almacén / minimarket,Hualañé,,,,,-35.09002,-71.65821,https://www.openstreetmap.org/node/2521152994
+w705790457,Sra. Irene,almacenes,Almacén / minimarket,Hualañé,,,,,-34.98729,-71.77842,https://www.openstreetmap.org/way/705790457
+w1012793704,Supermercado el 9,almacenes,Supermercado,Hualañé,,,,,-34.97378,-71.8097,https://www.openstreetmap.org/way/1012793704
+n2521143092,Supermercado Laurita,almacenes,Almacén / minimarket,Hualañé,,,,,-35.09011,-71.656,https://www.openstreetmap.org/node/2521143092
+n12550125813,De mi costa,almacenes,Almacén / minimarket,Licantén,,,,,-34.92822,-72.17946,https://www.openstreetmap.org/node/12550125813
+n12551440723,Delicias del campo,almacenes,Almacén / minimarket,Licantén,,,,,-34.84251,-72.14268,https://www.openstreetmap.org/node/12551440723
+n5261908321,El buzo,almacenes,Supermercado,Licantén,,,,,-34.95209,-72.18435,https://www.openstreetmap.org/node/5261908321
+n5261908322,Iloca,almacenes,Supermercado,Licantén,,,,,-34.93765,-72.18199,https://www.openstreetmap.org/node/5261908322
+n12551462004,Las brisas,almacenes,Supermercado,Licantén,,,,,-34.8834,-72.15844,https://www.openstreetmap.org/node/12551462004
+n12550141790,Marta Elena,almacenes,Almacén / minimarket,Licantén,,,,,-34.92497,-72.17953,https://www.openstreetmap.org/node/12550141790
+n3933064138,Supermecado Quidi,almacenes,Supermercado,Licantén,,,,,-34.98618,-71.98271,https://www.openstreetmap.org/node/3933064138
+n3933064115,"Supermercado ""Don Pablo",almacenes,Supermercado,Licantén,,,,,-34.98593,-71.98521,https://www.openstreetmap.org/node/3933064115
+n6332745157,Villa Mar,almacenes,Almacén / minimarket,Licantén,,,,,-34.95198,-72.18382,https://www.openstreetmap.org/node/6332745157
+n1636014949,A Cuenta,almacenes,Supermercado,Molina,Maipú 2083,,,,-35.11634,-71.28144,https://www.openstreetmap.org/node/1636014949
+n2521402836,Botilleria El Huascar,almacenes,Almacén / minimarket,Molina,,,,,-35.05573,-71.27199,https://www.openstreetmap.org/node/2521402836
+n6797167238,Congelados Nevada,almacenes,Comercio,Molina,Avenida 7 de Abril,,,,-35.05506,-71.27319,https://www.openstreetmap.org/node/6797167238
+n2519314161,El Buen Chileno,almacenes,Almacén / minimarket,Molina,,,,,-35.04171,-71.30794,https://www.openstreetmap.org/node/2519314161
+n10683704576,Hacienda cordillera,almacenes,Quesería,Molina,,,,,-35.11452,-71.28051,https://www.openstreetmap.org/node/10683704576
+n6797159091,Jerlvel,almacenes,Verdulería,Molina,Avenida 7 de Abril,,,,-35.05633,-71.27101,https://www.openstreetmap.org/node/6797159091
+n10683738014,Plaza Centro,almacenes,Comercio,Molina,Quechereguas,,,,-35.11379,-71.28079,https://www.openstreetmap.org/node/10683738014
+n4958586824,Puestos varios El Labra,almacenes,Almacén / minimarket,Molina,Buena Union 666,,,Lu-Do 09:00-22:00,-35.13,-71.26376,https://www.openstreetmap.org/node/4958586824
+n10602907182,Puestos Varios Morita,almacenes,Comercio,Molina,,,,,-35.06431,-71.25183,https://www.openstreetmap.org/node/10602907182
+n10683748539,Trinidad,almacenes,Verdulería,Molina,,,,,-35.11454,-71.28045,https://www.openstreetmap.org/node/10683748539
+w262312179,Tuna,almacenes,Mayorista,Molina,,,,,-35.03519,-71.30006,https://www.openstreetmap.org/way/262312179
+n1631476436,Unimarc,almacenes,Supermercado,Molina,,,,,-35.11156,-71.28827,https://www.openstreetmap.org/node/1631476436
+n2521391510,Unimarc,almacenes,Supermercado,Molina,Avenida 7 de Abril 2069,,,,-35.05603,-71.27097,https://www.openstreetmap.org/node/2521391510
+w426418822,Unimarc,almacenes,Supermercado,Molina,Avenida Luis Cruz Martínez,,,,-35.11514,-71.28005,https://www.openstreetmap.org/way/426418822
+n1344109255,Berris,almacenes,Almacén / minimarket,Rauco,,,,Lu-Do 07:00-22:00,-34.92704,-71.31953,https://www.openstreetmap.org/node/1344109255
+n10075858588,Carnicería y Minimarket El Plumero,almacenes,Almacén / minimarket,Rauco,,,,,-34.87358,-71.26666,https://www.openstreetmap.org/node/10075858588
+n10107147784,El Plumero,almacenes,Verdulería,Rauco,,,,,-34.88765,-71.27278,https://www.openstreetmap.org/node/10107147784
+n10078117784,Minimarket y Botillería El Arriero,almacenes,Almacén / minimarket,Rauco,,,,,-34.92637,-71.31247,https://www.openstreetmap.org/node/10078117784
+n10075858589,Minimarket y Botillería Tío Orlando,almacenes,Almacén / minimarket,Rauco,,,,,-34.8727,-71.26623,https://www.openstreetmap.org/node/10075858589
+n11582074014,Puestos Varios D&V,almacenes,Comercio,Rauco,,,,,-34.91949,-71.24116,https://www.openstreetmap.org/node/11582074014
+n10078963846,Almacén y Disstribuidora San Esteban,almacenes,Almacén / minimarket,Romeral,,,,,-34.96176,-71.08665,https://www.openstreetmap.org/node/10078963846
+n1755685341,Kiosko de la señora,almacenes,Kiosco,Romeral,,,,,-34.95963,-71.12564,https://www.openstreetmap.org/node/1755685341
+n10078968377,La Araucana,almacenes,Almacén / minimarket,Romeral,,,,,-34.96411,-71.18355,https://www.openstreetmap.org/node/10078968377
+n10078963869,Minimarket San Ignacio,almacenes,Almacén / minimarket,Romeral,,,,,-34.9619,-71.08887,https://www.openstreetmap.org/node/10078963869
+n10776712497,Pamela,almacenes,Almacén / minimarket,Romeral,,,,,-35.00097,-70.81186,https://www.openstreetmap.org/node/10776712497
+n10078968350,Pato Miza,almacenes,Almacén / minimarket,Romeral,,,,,-34.96265,-71.14511,https://www.openstreetmap.org/node/10078968350
+n6677440141,Puestos Varios Yayo,almacenes,Supermercado,Romeral,Pasaje 2,,,Lu-Do 08:00-22:00,-34.95243,-71.12611,https://www.openstreetmap.org/node/6677440141
+n1755681980,Ricos Pollos,almacenes,Supermercado,Romeral,,,,,-34.9591,-71.1259,https://www.openstreetmap.org/node/1755681980
+n10776712498,Supermercado Claudia,almacenes,Almacén / minimarket,Romeral,,,,,-34.99943,-70.80989,https://www.openstreetmap.org/node/10776712498
+n10078968376,Supermercado de la Leña,almacenes,Almacén / minimarket,Romeral,,,,,-34.96258,-71.17344,https://www.openstreetmap.org/node/10078968376
+n1650868678,Unimarc Romeral,almacenes,Supermercado,Romeral,,,,,-34.95934,-71.12681,https://www.openstreetmap.org/node/1650868678
+n10057227358,Almacén Herrera Hermanos,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.09507,-71.61441,https://www.openstreetmap.org/node/10057227358
+n10056915877,Casa Acevedo,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.09887,-71.61707,https://www.openstreetmap.org/node/10056915877
+n11200461876,Donde Marco,almacenes,Comercio,Sagrada Familia,Camino La Cruz,,,,-35.01122,-71.31366,https://www.openstreetmap.org/node/11200461876
+n10057804861,Florencia,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.01818,-71.42588,https://www.openstreetmap.org/node/10057804861
+n10057227404,"Frutas y Verduras ""Esperanza",almacenes,Verdulería,Sagrada Familia,,,,,-35.0966,-71.61568,https://www.openstreetmap.org/node/10057227404
+n10057804752,Mi Casita,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.00832,-71.41042,https://www.openstreetmap.org/node/10057804752
+n10057804965,Minimarket Gladysmar,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.04134,-71.45596,https://www.openstreetmap.org/node/10057804965
+n10057227314,Minimarket Hiper Yovi,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.08906,-71.60884,https://www.openstreetmap.org/node/10057227314
+n10057804891,Minimarket y Botillería Andes,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.02148,-71.42945,https://www.openstreetmap.org/node/10057804891
+n10056915879,Panadería y Supermercado Villa Prat,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.09935,-71.61755,https://www.openstreetmap.org/node/10056915879
+n10057227316,Póngale Pariente,almacenes,Comercio,Sagrada Familia,,,,,-35.08961,-71.60958,https://www.openstreetmap.org/node/10057227316
+n10057374372,Puestos Varios y Rotisería M & S,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.05557,-71.4863,https://www.openstreetmap.org/node/10057374372
+n10057804942,Supermercado de Licores La Cava,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.03418,-71.44583,https://www.openstreetmap.org/node/10057804942
+n2521142627,Supermercado San Sebastián,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.08795,-71.60806,https://www.openstreetmap.org/node/2521142627
+n10063139926,Supermercado Suecia,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-34.99984,-71.38955,https://www.openstreetmap.org/node/10063139926
+n10057227304,Supermercado Vitoco,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.08166,-71.60081,https://www.openstreetmap.org/node/10057227304
+n10056910819,Supermercado y Licores San Antonio,almacenes,Almacén / minimarket,Sagrada Familia,,,,,-35.10398,-71.62354,https://www.openstreetmap.org/node/10056910819
+n2521129811,Unimarc,almacenes,Supermercado,Sagrada Familia,,,,"Lu-Do,Festivos 09:00-21:00",-34.99985,-71.37884,https://www.openstreetmap.org/node/2521129811
+n10062701566,Verdulería El Chino,almacenes,Verdulería,Sagrada Familia,,,,,-35.00016,-71.37893,https://www.openstreetmap.org/node/10062701566
+n11469950736,CasaOrff,almacenes,Comercio,Teno,,,,,-34.87059,-71.16102,https://www.openstreetmap.org/node/11469950736
+n10294434856,Don Rena,almacenes,Almacén / minimarket,Teno,,,,,-34.79884,-71.04474,https://www.openstreetmap.org/node/10294434856
+n11469986737,El casero,almacenes,Comercio,Teno,,,,,-34.87055,-71.16117,https://www.openstreetmap.org/node/11469986737
+n11469925959,La esquina,almacenes,Verdulería,Teno,,,,,-34.86961,-71.16253,https://www.openstreetmap.org/node/11469925959
+n8510649934,Minimarket Los Almendros,almacenes,Almacén / minimarket,Teno,,,,,-34.82101,-71.02101,https://www.openstreetmap.org/node/8510649934
+n9923627381,Peyo,almacenes,Kiosco,Teno,Avenida Comalle,,,,-34.87099,-71.15981,https://www.openstreetmap.org/node/9923627381
+n10294434867,Puesto Varios y Botillería Morza,almacenes,Almacén / minimarket,Teno,,,,,-34.82065,-71.02152,https://www.openstreetmap.org/node/10294434867
+n10294434866,Puestos Varios Critux,almacenes,Almacén / minimarket,Teno,,,,,-34.81987,-71.02172,https://www.openstreetmap.org/node/10294434866
+n11469963274,Regina,almacenes,Comercio,Teno,,,,,-34.8703,-71.1617,https://www.openstreetmap.org/node/11469963274
+n4736590222,San Pedro,almacenes,Almacén / minimarket,Teno,,,,,-34.86932,-71.16309,https://www.openstreetmap.org/node/4736590222
+n4751510121,Supermercado El 9,almacenes,Supermercado,Teno,,,,,-34.86925,-71.16423,https://www.openstreetmap.org/node/4751510121
+n10065818232,Supermercado El Campito,almacenes,Almacén / minimarket,Teno,,,,,-34.86044,-71.19501,https://www.openstreetmap.org/node/10065818232
+n10107147796,Supermercado La Hacienda,almacenes,Almacén / minimarket,Teno,,,,,-34.87631,-71.22558,https://www.openstreetmap.org/node/10107147796
+w385456895,Unimarc,almacenes,Supermercado,Teno,Avenida Comalle 50,,,,-34.8711,-71.16051,https://www.openstreetmap.org/way/385456895
+w1537368502,Upa!,almacenes,Almacén / minimarket,Teno,,,,,-34.87615,-71.14435,https://www.openstreetmap.org/way/1537368502
+n3237435863,El Rolo,almacenes,Supermercado,Vichuquén,,,,,-34.84474,-72.05503,https://www.openstreetmap.org/node/3237435863
+n3237446373,Loreto,almacenes,Supermercado,Vichuquén,,,,,-34.84484,-72.04958,https://www.openstreetmap.org/node/3237446373
+n1483521129,Minimarket Vichuquén,almacenes,Almacén / minimarket,Vichuquén,,,,,-34.84896,-72.04133,https://www.openstreetmap.org/node/1483521129
+n5129905767,Pescadería Rebeca,almacenes,Pescadería,Vichuquén,,,,,-34.75463,-72.0843,https://www.openstreetmap.org/node/5129905767
+w318667938,"Puestos varios ""Mary",almacenes,Almacén / minimarket,Vichuquén,,,,,-34.84466,-72.06186,https://www.openstreetmap.org/way/318667938
+n1607694523,"Supermercado ""EL Mambo",almacenes,Almacén / minimarket,Vichuquén,,,,,-34.76894,-72.07135,https://www.openstreetmap.org/node/1607694523
+n7837398988,Supermercado El Cisne,almacenes,Supermercado,Vichuquén,Quesería,+752400326,,Lu-Do 11:00-20:00,-34.81791,-72.07422,https://www.openstreetmap.org/node/7837398988
+n7837463685,Supermercado Gamboa,almacenes,Supermercado,Vichuquén,Quesería,+56752400382,,Lu-Do 09:00-19:00,-34.81804,-72.07334,https://www.openstreetmap.org/node/7837463685
+w167141547,Balmaceda bar,bohemia,Bar,Curicó,,,,,-34.98139,-71.23974,https://www.openstreetmap.org/way/167141547
+n9005253628,Bar Almíbar,bohemia,Bar,Curicó,Francisco Moreno,,,,-34.98593,-71.22972,https://www.openstreetmap.org/node/9005253628
+n6459291765,Bar Iguana,bohemia,Bar,Curicó,Francisco Moreno 410,,,Ma-Ju 18:00-03:00; Vi 18:00-04:00; Sá 19:00-04:00,-34.986,-71.22972,https://www.openstreetmap.org/node/6459291765
+n5015621621,Bar Restaurant Dublín,bohemia,Bar,Curicó,,,,,-34.98366,-71.23961,https://www.openstreetmap.org/node/5015621621
+n1469588058,Bototo Shop,bohemia,Bar,Curicó,Avenida España 5,,https://www.facebook.com/pg/bototoschop,Ma-Sá 00:00-24:00; Do 00:00-18:00; Lu 18:00-00:00,-34.9861,-71.22973,https://www.openstreetmap.org/node/1469588058
+n4539271090,Calabazas,bohemia,Bar,Curicó,Arturo Prat 21,,,,-34.98319,-71.23482,https://www.openstreetmap.org/node/4539271090
+w147106233,El Bajo,bohemia,Bar,Curicó,,,,,-34.99695,-71.23723,https://www.openstreetmap.org/way/147106233
+n1784292816,Open Bar,bohemia,Pub,Curicó,,,,,-34.98618,-71.22977,https://www.openstreetmap.org/node/1784292816
+w157099350,Praga,bohemia,Pub,Curicó,,,https://www.facebook.com/pragabarcurico,,-34.98178,-71.24037,https://www.openstreetmap.org/way/157099350
+n6459468465,San Pancho Bar,bohemia,Bar,Curicó,Francisco Moreno 456,,,Lu-Sá 12:00-03:00,-34.98547,-71.22958,https://www.openstreetmap.org/node/6459468465
+n6459468466,Trovador Resto-Bar,bohemia,Bar,Curicó,Francisco Moreno 470,,,Lu-Ju 19:00-02:00; Vi-Sá 19:00-05:00,-34.98536,-71.22956,https://www.openstreetmap.org/node/6459468466
+n4770096722,Waikato,bohemia,Bar,Curicó,Avenida España 125,,,,-34.98614,-71.22899,https://www.openstreetmap.org/node/4770096722
+n1631478757,Aleros de Molina,bohemia,Bar,Molina,,,,,-35.11133,-71.28716,https://www.openstreetmap.org/node/1631478757
+n2776606980,Bar de Moe,bohemia,Bar,Molina,,,,,-35.05495,-71.27337,https://www.openstreetmap.org/node/2776606980
+n7038286185,HAVANA DANCE,bohemia,Discoteca,Molina,"callejón san Luis, sitio H",,,,-35.14375,-71.25164,https://www.openstreetmap.org/node/7038286185
+n10683715931,The Chivos,bohemia,Bar,Molina,,,,,-35.11453,-71.27937,https://www.openstreetmap.org/node/10683715931
+w559955569,herradura,bohemia,Discoteca,Rauco,,,,,-34.93239,-71.28634,https://www.openstreetmap.org/way/559955569
+n2521178889,Herradura Discoteque,bohemia,Discoteca,Rauco,,,,,-34.93172,-71.28648,https://www.openstreetmap.org/node/2521178889
+w559955565,reinas,bohemia,Discoteca,Rauco,,,,,-34.93302,-71.28331,https://www.openstreetmap.org/way/559955565
+n1755682832,La K-zona,bohemia,Pub,Romeral,,,,,-34.95966,-71.12645,https://www.openstreetmap.org/node/1755682832
+n9923627399,Panchos Otto Shop,bohemia,Pub,Teno,Avenida Comalle,,,,-34.87086,-71.16025,https://www.openstreetmap.org/node/9923627399
+w317523393,La Loca,bohemia,Discoteca,Vichuquén,,,,,-34.84527,-72.05099,https://www.openstreetmap.org/way/317523393
+n1469588120,Carniceria Guerra,carnicerias,Carnicería,Curicó,Monica Donoso,,,,-34.98215,-71.24287,https://www.openstreetmap.org/node/1469588120
+n1469588080,Carniceria guerrra,carnicerias,Carnicería,Curicó,,,,,-34.98166,-71.24203,https://www.openstreetmap.org/node/1469588080
+w564510485,Carnicería La Josefa,carnicerias,Carnicería,Curicó,Avenida Circunvalación Paul Harris,,,,-34.96974,-71.2448,https://www.openstreetmap.org/way/564510485
+n1459461957,La Despensa,carnicerias,Carnicería,Curicó,,,,,-34.98262,-71.24137,https://www.openstreetmap.org/node/1459461957
+n7139683998,Los Pollos Hermanos,carnicerias,Carnicería,Curicó,Apóstol Andrés 2002,,,"Lu-Sá 09:30-14:30, 17:00-21:30",-34.97805,-71.26232,https://www.openstreetmap.org/node/7139683998
+w562922545,Manolito carniceria y rotiseria,carnicerias,Carnicería,Curicó,Avenida Lautaro,,,,-34.98754,-71.25092,https://www.openstreetmap.org/way/562922545
+n1469588111,Santa Ana,carnicerias,Carnicería,Curicó,,,,,-34.98142,-71.24205,https://www.openstreetmap.org/node/1469588111
+n1603045911,Viejo Cochino,carnicerias,Carnicería,Curicó,,,,,-34.99453,-71.23683,https://www.openstreetmap.org/node/1603045911
+n6797168726,La Chepita,carnicerias,Carnicería,Molina,Avenida 7 de Abril,,,,-35.05622,-71.2712,https://www.openstreetmap.org/node/6797168726
+n10683744534,San Luis,carnicerias,Carnicería,Molina,Quechereguas,,,,-35.1131,-71.28032,https://www.openstreetmap.org/node/10683744534
+n5274744941,Carnicería Rauco,carnicerias,Carnicería,Rauco,,,,Lu-Do 09:00-21:00,-34.92637,-71.31918,https://www.openstreetmap.org/node/5274744941
+n1650976056,Carnicería Don Benito,carnicerias,Carnicería,Romeral,,,,,-34.95931,-71.1272,https://www.openstreetmap.org/node/1650976056
+n10062701591,Carnes El Novillo,carnicerias,Carnicería,Sagrada Familia,,,,,-35.00019,-71.38067,https://www.openstreetmap.org/node/10062701591
+n11469960914,Curicer Teno,carnicerias,Carnicería,Teno,,,,,-34.87025,-71.16186,https://www.openstreetmap.org/node/11469960914
+n6463653385,Centro de Salud y Meditación Kayros,farmacias,Masajes y bienestar,Curicó,Pasaje Mario Bahamonde Poniente 0789,936492505,https://www.facebook.com/Kayros.Masoterapia,Lu-Vi 10:00-20:00,-34.9697,-71.22444,https://www.openstreetmap.org/node/6463653385
+n11943191747,Condell,farmacias,Farmacia,Curicó,Membrillar,,,,-34.98896,-71.23695,https://www.openstreetmap.org/node/11943191747
+n1459461993,Cruz de Oro,farmacias,Farmacia,Curicó,,,,,-34.98202,-71.24201,https://www.openstreetmap.org/node/1459461993
+n925374438,Cruz Verde,farmacias,Farmacia,Curicó,,,,,-34.98441,-71.2456,https://www.openstreetmap.org/node/925374438
+n1469588039,Cruz Verde,farmacias,Farmacia,Curicó,,,,,-34.98365,-71.2415,https://www.openstreetmap.org/node/1469588039
+n5148874436,Cruz Verde,farmacias,Farmacia,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99189,-71.24459,https://www.openstreetmap.org/node/5148874436
+n12616250546,Cruz Verde,farmacias,Farmacia,Curicó,Avenida Juan Luis Diez 1900,,,,-34.97021,-71.22954,https://www.openstreetmap.org/node/12616250546
+n2159141145,Enoc,farmacias,Farmacia,Curicó,,,,,-34.98328,-71.24437,https://www.openstreetmap.org/node/2159141145
+n1778833964,Farmacias Ahumada,farmacias,Farmacia,Curicó,,,,,-34.9856,-71.22663,https://www.openstreetmap.org/node/1778833964
+n14020826168,Farmacias Ahumada,farmacias,Farmacia,Curicó,,,,,-34.97741,-71.23903,https://www.openstreetmap.org/node/14020826168
+n5440393471,Farmacias del Dr. Simi,farmacias,Farmacia,Curicó,Manuel Rodríguez,,,,-34.98384,-71.24302,https://www.openstreetmap.org/node/5440393471
+w564754051,Farmacias del Dr. Simi,farmacias,Farmacia,Curicó,Avenida Camilo Henríquez,,,,-34.98175,-71.24447,https://www.openstreetmap.org/way/564754051
+n12046074718,Liquimax,farmacias,Perfumería y aseo,Curicó,,+56 2 2826 9147,https://liquimax.cl,Lu-Vi 09:00-19:00; Sá 10:00-17:00,-34.98417,-71.24171,https://www.openstreetmap.org/node/12046074718
+n12046074728,Liquimax,farmacias,Perfumería y aseo,Curicó,,+56 2 2826 9142,https://liquimax.cl,Lu-Vi 09:00-19:00; Sá 10:00-17:00,-34.98172,-71.24331,https://www.openstreetmap.org/node/12046074728
+n867951702,SalcoBrand,farmacias,Farmacia,Curicó,Arturo Prat 500,+56 75 329692,,,-34.98399,-71.24176,https://www.openstreetmap.org/node/867951702
+n867952637,SalcoBrand,farmacias,Farmacia,Curicó,Avenida España 703,+56 75 324015,,,-34.98541,-71.22598,https://www.openstreetmap.org/node/867952637
+n867953563,SalcoBrand,farmacias,Farmacia,Curicó,Peña 856,+56 75 320223,,,-34.98184,-71.24178,https://www.openstreetmap.org/node/867953563
+n14020826167,SalcoBrand,farmacias,Farmacia,Curicó,,,,,-34.97607,-71.23971,https://www.openstreetmap.org/node/14020826167
+n12551435405,Condell,farmacias,Farmacia,Licantén,,,,,-34.88671,-72.16853,https://www.openstreetmap.org/node/12551435405
+n5129905730,Farmacia Humana,farmacias,Farmacia,Licantén,,,,,-34.98563,-71.98511,https://www.openstreetmap.org/node/5129905730
+w391266308,Farmacia Iloca,farmacias,Farmacia,Licantén,,,,,-34.93726,-72.18232,https://www.openstreetmap.org/way/391266308
+n10683731847,Farmacia popular,farmacias,Farmacia,Molina,,,,,-35.11439,-71.27928,https://www.openstreetmap.org/node/10683731847
+n10683707509,Martín Galeno,farmacias,Farmacia,Molina,,,,,-35.11453,-71.28049,https://www.openstreetmap.org/node/10683707509
+n10683734445,OpticaBrissa,farmacias,Óptica,Molina,Quechereguas 1795,,,,-35.11315,-71.28035,https://www.openstreetmap.org/node/10683734445
+n10683723243,Redfarma,farmacias,Farmacia,Molina,,,,,-35.11318,-71.28038,https://www.openstreetmap.org/node/10683723243
+n10683707974,Salcobrand,farmacias,Farmacia,Molina,Quechereguas,,,,-35.11409,-71.28099,https://www.openstreetmap.org/node/10683707974
+n1755682833,Farmacia Pumaitén,farmacias,Farmacia,Romeral,,,,,-34.96019,-71.12602,https://www.openstreetmap.org/node/1755682833
+n4742241222,Donde Patito,farmacias,Farmacia,Teno,,,,,-34.86991,-71.16187,https://www.openstreetmap.org/node/4742241222
+n11469989042,Farmacias del Dr. Simi,farmacias,Farmacia,Teno,,,,,-34.86978,-71.1628,https://www.openstreetmap.org/node/11469989042
+n1651676880,Santa María,farmacias,Farmacia,Teno,,,,,-34.87013,-71.16141,https://www.openstreetmap.org/node/1651676880
+n2340443812,190,gastronomia,Restaurante,Curicó,,,,,-34.99169,-71.22895,https://www.openstreetmap.org/node/2340443812
+n6828780186,Bordes pizza,gastronomia,Comida rápida,Curicó,Camino Zapallar 350,,,,-34.987,-71.21374,https://www.openstreetmap.org/node/6828780186
+n2519305936,Bravissimo,gastronomia,Restaurante,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99108,-71.24463,https://www.openstreetmap.org/node/2519305936
+n13147714695,Buda Sushi,gastronomia,Restaurante,Curicó,,,,,-34.94414,-71.20113,https://www.openstreetmap.org/node/13147714695
+w1539856630,Burger King,gastronomia,Comida rápida,Curicó,,,,,-34.99174,-71.24396,https://www.openstreetmap.org/way/1539856630
+n12103144513,Bushido,gastronomia,Restaurante,Curicó,Manolo Aranz,,,,-34.97912,-71.25562,https://www.openstreetmap.org/node/12103144513
+n4962386824,Carmen #278,gastronomia,Café,Curicó,Carmen 278,,,,-34.98864,-71.2381,https://www.openstreetmap.org/node/4962386824
+n4804885472,Casa de la Empanada,gastronomia,Comida rápida,Curicó,,,,,-34.98093,-71.2406,https://www.openstreetmap.org/node/4804885472
+w992967895,Casino de Bomberos,gastronomia,Restaurante,Curicó,Membrillar,,,,-34.98387,-71.23728,https://www.openstreetmap.org/way/992967895
+n567486683,Cecinas Soler,gastronomia,Restaurante,Curicó,,,,,-34.97804,-71.20674,https://www.openstreetmap.org/node/567486683
+n12588636431,Che Carlitos,gastronomia,Restaurante,Curicó,,,,,-34.97859,-71.20753,https://www.openstreetmap.org/node/12588636431
+w157099339,Chiken House,gastronomia,Comida rápida,Curicó,,,,,-34.98175,-71.24172,https://www.openstreetmap.org/way/157099339
+w1027497763,Club de la Unión,gastronomia,Restaurante,Curicó,,,,,-34.98304,-71.21382,https://www.openstreetmap.org/way/1027497763
+n6952591985,Con sabor a Colombia,gastronomia,Restaurante,Curicó,Yungay,,,,-34.98539,-71.24018,https://www.openstreetmap.org/node/6952591985
+n9757726181,cruzando linea ferrea,gastronomia,Comida rápida,Curicó,,,,,-34.93745,-71.2022,https://www.openstreetmap.org/node/9757726181
+n2138168000,Da Orestino,gastronomia,Restaurante,Curicó,,,,,-34.99295,-71.22948,https://www.openstreetmap.org/node/2138168000
+n1978249789,Diaz de Café,gastronomia,Café,Curicó,Carrera 318,,,,-34.98538,-71.22804,https://www.openstreetmap.org/node/1978249789
+n1267181045,Doggis,gastronomia,Comida rápida,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99101,-71.24508,https://www.openstreetmap.org/node/1267181045
+n12103148501,Domino's Pizza,gastronomia,Comida rápida,Curicó,,,,,-34.98614,-71.22844,https://www.openstreetmap.org/node/12103148501
+n5230211221,Donde Ivan,gastronomia,Restaurante,Curicó,Membrillar 189,,,Lu-Vi 11:00-19:00; Sá 00:00-17:00,-34.98339,-71.2375,https://www.openstreetmap.org/node/5230211221
+n14020826120,Dunkin',gastronomia,Comida rápida,Curicó,,,,,-34.99093,-71.24456,https://www.openstreetmap.org/node/14020826120
+n11897384157,El Aromo,gastronomia,Restaurante,Curicó,,,,,-34.99226,-71.23268,https://www.openstreetmap.org/node/11897384157
+n2144943042,El Bajon,gastronomia,Comida rápida,Curicó,,,,,-34.97834,-71.21651,https://www.openstreetmap.org/node/2144943042
+n1469590254,El Completito,gastronomia,Comida rápida,Curicó,,,,,-34.985,-71.23367,https://www.openstreetmap.org/node/1469590254
+n4270950894,El Perro Sandwich,gastronomia,Comida rápida,Curicó,,,,Lu-Do 19:00-01:00,-34.97165,-71.22129,https://www.openstreetmap.org/node/4270950894
+n5332262624,El Ranchito,gastronomia,Comida rápida,Curicó,,,,,-34.97574,-71.26097,https://www.openstreetmap.org/node/5332262624
+n6952591885,El Rico Chuquillanqui,gastronomia,Restaurante,Curicó,Carmen 1007,56591348,,,-34.97969,-71.23956,https://www.openstreetmap.org/node/6952591885
+w562922551,El Rincon Che Carnes Parrilladas,gastronomia,Restaurante,Curicó,Argomedo,,,,-34.98681,-71.23788,https://www.openstreetmap.org/way/562922551
+n1581898194,Emporio,gastronomia,Restaurante,Curicó,,,,,-34.98505,-71.23076,https://www.openstreetmap.org/node/1581898194
+n1459462003,Frescolina,gastronomia,Restaurante,Curicó,,,,,-34.98221,-71.24225,https://www.openstreetmap.org/node/1459462003
+n4675367989,Fuente de soda El Soto,gastronomia,Comida rápida,Curicó,Avenida Arturo Alessandri 133,752385668,,Lu-Sá 11:00-23:00,-34.97644,-71.21505,https://www.openstreetmap.org/node/4675367989
+w432690916,Fuente de soda Rayen,gastronomia,Comida rápida,Curicó,Avenida San Martín,,,,-34.98907,-71.23671,https://www.openstreetmap.org/way/432690916
+n1784927896,Guerra Express,gastronomia,Comida rápida,Curicó,Yungay,,,,-34.98268,-71.24062,https://www.openstreetmap.org/node/1784927896
+w167089201,Imaky sushi,gastronomia,Restaurante,Curicó,,,,,-34.98713,-71.23722,https://www.openstreetmap.org/way/167089201
+n1603047429,Invita Paga,gastronomia,Comida rápida,Curicó,,,,,-34.98932,-71.2353,https://www.openstreetmap.org/node/1603047429
+n2165491265,Jhoao,gastronomia,Comida rápida,Curicó,,,,,-34.97126,-71.25744,https://www.openstreetmap.org/node/2165491265
+w562922550,Jiréh,gastronomia,Restaurante,Curicó,Argomedo,,,,-34.98682,-71.23806,https://www.openstreetmap.org/way/562922550
+n1267181020,Juan Maestro,gastronomia,Restaurante,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99141,-71.24497,https://www.openstreetmap.org/node/1267181020
+w564875192,Kardamomo,gastronomia,Restaurante,Curicó,Avenida Juan Luis Diez,,,,-34.96712,-71.23016,https://www.openstreetmap.org/way/564875192
+n1267181041,KFC,gastronomia,Comida rápida,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99108,-71.24509,https://www.openstreetmap.org/node/1267181041
+w402928809,Kiosco Verde,gastronomia,Café,Curicó,,,,,-35.00228,-71.229,https://www.openstreetmap.org/way/402928809
+n1665944502,La Herradura,gastronomia,Restaurante,Curicó,,,,,-35.02307,-71.21574,https://www.openstreetmap.org/node/1665944502
+n6631792297,La Obra,gastronomia,Comida rápida,Curicó,Camino Zapallar 350,,,,-34.98686,-71.21399,https://www.openstreetmap.org/node/6631792297
+n2159133964,La pica de Paty,gastronomia,Restaurante,Curicó,,,,,-34.98223,-71.24238,https://www.openstreetmap.org/node/2159133964
+n1469588062,La pica del Loro,gastronomia,Comida rápida,Curicó,,,,,-34.97917,-71.23982,https://www.openstreetmap.org/node/1469588062
+n4804888301,La picada del panchi panchi,gastronomia,Comida rápida,Curicó,,,,,-34.98108,-71.23989,https://www.openstreetmap.org/node/4804888301
+w563510105,La Playa,gastronomia,Restaurante,Curicó,Avenida Balmaceda,,,,-34.971,-71.2478,https://www.openstreetmap.org/way/563510105
+w167141549,Las delicias,gastronomia,Café,Curicó,,,,,-34.98609,-71.22834,https://www.openstreetmap.org/way/167141549
+n3035346560,Lomar,gastronomia,Café,Curicó,,,,,-35.20778,-71.07336,https://www.openstreetmap.org/node/3035346560
+n1543681889,Los Guindos,gastronomia,Restaurante,Curicó,,,,,-34.96098,-71.19118,https://www.openstreetmap.org/node/1543681889
+n9877441717,Los Ricos Pobres,gastronomia,Restaurante,Curicó,,,,,-34.98337,-71.24303,https://www.openstreetmap.org/node/9877441717
+n1267181005,Mammut,gastronomia,Restaurante,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99142,-71.24459,https://www.openstreetmap.org/node/1267181005
+n12580473866,Mi Toro,gastronomia,Comida rápida,Curicó,Carmen 0375,,,,-34.99689,-71.23779,https://www.openstreetmap.org/node/12580473866
+n5440508766,Panda Sushi,gastronomia,Restaurante,Curicó,Merced,,,,-34.98523,-71.24329,https://www.openstreetmap.org/node/5440508766
+n3035343681,Papa John's,gastronomia,Comida rápida,Curicó,Avenida Juan Luis Diez 1900,,,,-34.97013,-71.23015,https://www.openstreetmap.org/node/3035343681
+n1784904993,Parrillada de la gorda,gastronomia,Restaurante,Curicó,,,,,-34.98588,-71.2312,https://www.openstreetmap.org/node/1784904993
+n2138163735,Parrillada de la Gorda,gastronomia,Restaurante,Curicó,,,,,-34.96186,-71.19158,https://www.openstreetmap.org/node/2138163735
+n4804886497,Perro Bravo,gastronomia,Comida rápida,Curicó,,,,,-34.98098,-71.24059,https://www.openstreetmap.org/node/4804886497
+w564875196,Pialón,gastronomia,Comida rápida,Curicó,Avenida Juan Luis Diez,,,,-34.96932,-71.23076,https://www.openstreetmap.org/way/564875196
+n6459291766,Pizzería Real,gastronomia,Restaurante,Curicó,Francisco Moreno 434,,,Lu-Sá 12:00-02:30; Do 19:00-24:00,-34.98561,-71.22962,https://www.openstreetmap.org/node/6459291766
+n1166149041,Punto y Coma,gastronomia,Café,Curicó,,,,,-35.00112,-71.22984,https://www.openstreetmap.org/node/1166149041
+n6481371192,Q'Chevere,gastronomia,Restaurante,Curicó,Villota 496,,,Lu-Vi 10:00-19:00; Sá 10:00-17:00,-34.98844,-71.241,https://www.openstreetmap.org/node/6481371192
+n6459600186,Restaurant Fuego Bendito,gastronomia,Restaurante,Curicó,Avenida España 280,,,Lu-Vi 12:00-23:00; Sá 12:00-23:45; Do 12:00-16:00,-34.98634,-71.23021,https://www.openstreetmap.org/node/6459600186
+n10079224250,"Restaurant y Sanguchería ""Baure",gastronomia,Restaurante,Curicó,,,,,-34.96934,-71.0195,https://www.openstreetmap.org/node/10079224250
+n1671577269,Ricaton,gastronomia,Comida rápida,Curicó,,,,,-34.98218,-71.24194,https://www.openstreetmap.org/node/1671577269
+n5148874437,Rincón Jumbo,gastronomia,Restaurante,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99296,-71.24459,https://www.openstreetmap.org/node/5148874437
+n1604410706,Rincón Marino,gastronomia,Restaurante,Curicó,Yungay,,,,-34.99309,-71.23924,https://www.openstreetmap.org/node/1604410706
+n4336270889,Rooster Sushi Curicó,gastronomia,Comida rápida,Curicó,Peña 988,752223370,http://Roostercurico.cl,"Lu-Sá 17:30-00:00, Do 17:30-23:00",-34.98046,-71.24189,https://www.openstreetmap.org/node/4336270889
+n1469588096,Salchipap,gastronomia,Restaurante,Curicó,,,,,-34.98257,-71.24284,https://www.openstreetmap.org/node/1469588096
+n6800848885,Starbucks,gastronomia,Café,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99149,-71.24456,https://www.openstreetmap.org/node/6800848885
+n14020826165,Subway,gastronomia,Comida rápida,Curicó,,,,,-34.97647,-71.23946,https://www.openstreetmap.org/node/14020826165
+n6129362442,Subway Curicó,gastronomia,Comida rápida,Curicó,Manuel Montt 432,,,Abierto 24 horas,-34.98267,-71.24092,https://www.openstreetmap.org/node/6129362442
+n5438559812,Sushi Calle Calle,gastronomia,Restaurante,Curicó,Yungay 940,,,,-34.98068,-71.24064,https://www.openstreetmap.org/node/5438559812
+w563510107,Sushi Pandita Express,gastronomia,Restaurante,Curicó,Avenida Balmaceda,,,,-34.97143,-71.24786,https://www.openstreetmap.org/way/563510107
+n6899348703,Sushi Planet,gastronomia,Comida rápida,Curicó,Mataquito 1278,,,Lu-Do 17:00-24:00,-34.99636,-71.25724,https://www.openstreetmap.org/node/6899348703
+n1267181046,Telepizza,gastronomia,Comida rápida,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99121,-71.24507,https://www.openstreetmap.org/node/1267181046
+w564875195,Tempura Roll Sushi Delivery,gastronomia,Comida rápida,Curicó,Avenida Juan Luis Diez,,,,-34.9678,-71.23036,https://www.openstreetmap.org/way/564875195
+n613270002,Teno Sandwich,gastronomia,Comida rápida,Curicó,Caletera Ruta 5 km 175,+56 0752 412159,https://www.tenosandwich.cl/,,-34.96043,-71.19088,https://www.openstreetmap.org/node/613270002
+w564875191,Tio George,gastronomia,Comida rápida,Curicó,Avenida Juan Luis Diez,,,,-34.96701,-71.23013,https://www.openstreetmap.org/way/564875191
+n13147714696,Tokai Sushi,gastronomia,Restaurante,Curicó,,,,,-34.94422,-71.20035,https://www.openstreetmap.org/node/13147714696
+n1267181024,Tommy Beans,gastronomia,Comida rápida,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99129,-71.24507,https://www.openstreetmap.org/node/1267181024
+n1451011003,Top Dog,gastronomia,Comida rápida,Curicó,Merced 480,,http://www.top-dog.cl/,,-34.98508,-71.24093,https://www.openstreetmap.org/node/1451011003
+n1318039584,Top-Dog,gastronomia,Comida rápida,Curicó,,,,,-34.98147,-71.24233,https://www.openstreetmap.org/node/1318039584
+n13525911102,Under Pizza,gastronomia,Comida rápida,Curicó,,+56 2 2595 0700,https://www.underpizza.com/pedir,"Vi-Sá 10:00-01:00; Lu-Ju,Do 10:00-24:00",-34.98386,-71.24052,https://www.openstreetmap.org/node/13525911102
+n12103119788,Vegan K,gastronomia,Comida rápida,Curicó,,,,,-34.98607,-71.228,https://www.openstreetmap.org/node/12103119788
+n14020826159,Work Café,gastronomia,Café,Curicó,,,,,-34.98599,-71.23914,https://www.openstreetmap.org/node/14020826159
+n889680431,Zhong Yi,gastronomia,Restaurante,Curicó,Avenida Camilo Henríquez 380,,,,-34.98148,-71.24045,https://www.openstreetmap.org/node/889680431
+n2521142629,Hostería La Huerta,gastronomia,Restaurante,Hualañé,,,,,-35.09036,-71.65603,https://www.openstreetmap.org/node/2521142629
+n2521153012,Panorama Discoteque,gastronomia,Restaurante,Hualañé,,,,,-35.08904,-71.64676,https://www.openstreetmap.org/node/2521153012
+w705641190,Sabor Ok,gastronomia,Restaurante,Hualañé,,,,,-34.98333,-71.78832,https://www.openstreetmap.org/way/705641190
+n4476080092,Sangucheria Don Carlos,gastronomia,Restaurante,Hualañé,Ruta J-60,,,,-35.04198,-71.71425,https://www.openstreetmap.org/node/4476080092
+n9505811237,Sebago,gastronomia,Restaurante,Hualañé,Arturo Prat 290,,https://queresto.com/Sebago,,-34.97542,-71.80426,https://www.openstreetmap.org/node/9505811237
+n10251277424,Brisas del Mar,gastronomia,Restaurante,Licantén,,,,,-34.84956,-72.14111,https://www.openstreetmap.org/node/10251277424
+n13205355989,Bruno´s,gastronomia,Restaurante,Licantén,,(75) 246054,,,-34.98338,-71.99046,https://www.openstreetmap.org/node/13205355989
+n4418242890,Café Dulce Diseño,gastronomia,Café,Licantén,,,,,-34.93839,-72.18311,https://www.openstreetmap.org/node/4418242890
+n12550138376,Chef Marin delicias,gastronomia,Comida rápida,Licantén,,,,,-34.92721,-72.17958,https://www.openstreetmap.org/node/12550138376
+n12543009466,Chelita,gastronomia,Comida rápida,Licantén,,,,,-34.93381,-72.18043,https://www.openstreetmap.org/node/12543009466
+n635940915,Cocinería María Ester,gastronomia,Restaurante,Licantén,,,,,-34.88997,-72.17336,https://www.openstreetmap.org/node/635940915
+n12542994126,Cordovés,gastronomia,Restaurante,Licantén,,,,,-34.93398,-72.1804,https://www.openstreetmap.org/node/12542994126
+n12550132880,Delimar,gastronomia,Comida rápida,Licantén,,,,,-34.9296,-72.18004,https://www.openstreetmap.org/node/12550132880
+w1007381857,Donde Checho,gastronomia,Restaurante,Licantén,,,,,-34.93292,-72.18024,https://www.openstreetmap.org/way/1007381857
+n1307133014,Donde El Chef,gastronomia,Restaurante,Licantén,Alejandro Rojas,,,,-34.986,-71.98403,https://www.openstreetmap.org/node/1307133014
+n2327767857,Donde Gilberto,gastronomia,Restaurante,Licantén,Ruta J-60 3150,,,,-34.88685,-72.16943,https://www.openstreetmap.org/node/2327767857
+n12550131158,Donde la Flopi,gastronomia,Comida rápida,Licantén,,,,,-34.9282,-72.17972,https://www.openstreetmap.org/node/12550131158
+n13446472248,Dulce diseño,gastronomia,Café,Licantén,,,,,-34.93783,-72.18238,https://www.openstreetmap.org/node/13446472248
+n12550122005,Entre Reyes,gastronomia,Restaurante,Licantén,J-60,,,,-34.93121,-72.17998,https://www.openstreetmap.org/node/12550122005
+n5261906922,Espigon,gastronomia,Restaurante,Licantén,,+56997417849,,,-34.97198,-72.1842,https://www.openstreetmap.org/node/5261906922
+n9293554187,Fundo Lora,gastronomia,Restaurante,Licantén,,,,,-35.02854,-72.07728,https://www.openstreetmap.org/node/9293554187
+n13421270898,Hostería Iloca,gastronomia,Restaurante,Licantén,Agustín Besoaín 260,,,,-34.9401,-72.18424,https://www.openstreetmap.org/node/13421270898
+n12542998421,Las Palmas,gastronomia,Restaurante,Licantén,,,,,-34.93386,-72.18044,https://www.openstreetmap.org/node/12542998421
+n2327771120,Las Rocas,gastronomia,Restaurante,Licantén,,,,,-34.89506,-72.17892,https://www.openstreetmap.org/node/2327771120
+n13421270897,Lomas del Mar,gastronomia,Restaurante,Licantén,Agustín Besoaín 201,,,,-34.94299,-72.18635,https://www.openstreetmap.org/node/13421270897
+n12630597801,Nena's,gastronomia,Restaurante,Licantén,,,,,-34.89091,-72.17428,https://www.openstreetmap.org/node/12630597801
+n635940920,Restaurant La Caleta,gastronomia,Restaurante,Licantén,,,,,-34.88562,-72.16509,https://www.openstreetmap.org/node/635940920
+n13421270899,Restorán Amar Iloca,gastronomia,Restaurante,Licantén,Agustín Besoaín 221,,,,-34.94232,-72.18629,https://www.openstreetmap.org/node/13421270899
+n4418246189,Restorant Duao,gastronomia,Restaurante,Licantén,,,,,-34.88599,-72.16832,https://www.openstreetmap.org/node/4418246189
+n6797156237,Calle Calle,gastronomia,Restaurante,Molina,Avenida 7 de Abril 2120,+56966316524,,,-35.05603,-71.27157,https://www.openstreetmap.org/node/6797156237
+n10292297728,Condi Sushi,gastronomia,Restaurante,Molina,Calle San Fuente 2016,+56945533377,,,-35.05636,-71.27135,https://www.openstreetmap.org/node/10292297728
+n3307802867,Dinocompletos,gastronomia,Comida rápida,Molina,,,,,-35.11225,-71.2827,https://www.openstreetmap.org/node/3307802867
+n8615503221,Donde Italo,gastronomia,Comida rápida,Molina,Avenida Siete de Abril 2130,,,,-35.05602,-71.27155,https://www.openstreetmap.org/node/8615503221
+n11330915495,Donde Italo,gastronomia,Comida rápida,Molina,,,,,-35.07383,-71.25727,https://www.openstreetmap.org/node/11330915495
+n10602908721,Germania,gastronomia,Restaurante,Molina,,,https://mybakarta.com/GERMANIA,,-35.1157,-71.28005,https://www.openstreetmap.org/node/10602908721
+n1262158148,Hostería Itahue,gastronomia,Restaurante,Molina,,,,,-35.14953,-71.37423,https://www.openstreetmap.org/node/1262158148
+n2630497487,Hostería Río Claro,gastronomia,Comida rápida,Molina,,,,,-35.15464,-71.37753,https://www.openstreetmap.org/node/2630497487
+n2519311228,La Cabaña,gastronomia,Restaurante,Molina,,,,,-35.06619,-71.29866,https://www.openstreetmap.org/node/2519311228
+n6179953167,La Cabaña Valverde,gastronomia,Restaurante,Molina,,,,,-35.47624,-70.9933,https://www.openstreetmap.org/node/6179953167
+n2863405475,La Flor de la Canela,gastronomia,Restaurante,Molina,,,,,-35.47514,-70.99431,https://www.openstreetmap.org/node/2863405475
+n10683744851,La Plaza,gastronomia,Heladería,Molina,Quechereguas,,,,-35.11355,-71.28063,https://www.openstreetmap.org/node/10683744851
+n10683720507,La tetera de Molina,gastronomia,Café,Molina,Quechereguas,,,,-35.11313,-71.28033,https://www.openstreetmap.org/node/10683720507
+n2521375419,Los Rigos,gastronomia,Restaurante,Molina,,,,,-35.11234,-71.27899,https://www.openstreetmap.org/node/2521375419
+n10683707973,Milanos,gastronomia,Heladería,Molina,Quechereguas,,,,-35.11396,-71.28089,https://www.openstreetmap.org/node/10683707973
+n6179952518,Minuto y Medio,gastronomia,Restaurante,Molina,,,,,-35.13083,-71.26291,https://www.openstreetmap.org/node/6179952518
+n1627559525,Papa Frito,gastronomia,Comida rápida,Molina,,,,,-35.11102,-71.2879,https://www.openstreetmap.org/node/1627559525
+n9469329809,Pronto Copec,gastronomia,Comida rápida,Molina,,,,,-35.03023,-71.25189,https://www.openstreetmap.org/node/9469329809
+n4638835690,Puestos varios San Sebastián,gastronomia,Comida rápida,Molina,,,,,-35.47493,-70.99442,https://www.openstreetmap.org/node/4638835690
+n10683748707,Rikos,gastronomia,Comida rápida,Molina,Yerbas Buenas 1230,,,,-35.11404,-71.27844,https://www.openstreetmap.org/node/10683748707
+n10683707972,Romar,gastronomia,Heladería,Molina,Quechereguas,,,,-35.11363,-71.28068,https://www.openstreetmap.org/node/10683707972
+n1428487023,Terpel,gastronomia,Comida rápida,Molina,,,,,-35.03327,-71.25403,https://www.openstreetmap.org/node/1428487023
+n2521391515,Tu y Yo,gastronomia,Restaurante,Molina,,,,,-35.05591,-71.27118,https://www.openstreetmap.org/node/2521391515
+n10075588807,Cocinería Margartia,gastronomia,Restaurante,Rauco,,,,,-34.86975,-71.26498,https://www.openstreetmap.org/node/10075588807
+w557138238,El Chiquito,gastronomia,Restaurante,Rauco,,,,,-34.92612,-71.31884,https://www.openstreetmap.org/way/557138238
+w1447736067,La Mejor Plateada,gastronomia,Restaurante,Rauco,Ruta J-60,,,,-34.96101,-71.35248,https://www.openstreetmap.org/way/1447736067
+n1344109244,La Pachita,gastronomia,Restaurante,Rauco,,,,,-34.92479,-71.31599,https://www.openstreetmap.org/node/1344109244
+n10078117782,La Terraza,gastronomia,Restaurante,Rauco,,,,,-34.92602,-71.31394,https://www.openstreetmap.org/node/10078117782
+n5274744953,Rapanui,gastronomia,Restaurante,Rauco,,,,Lu-Sá 08:00-18:00,-34.92801,-71.32112,https://www.openstreetmap.org/node/5274744953
+n1650976507,Colo Colo,gastronomia,Restaurante,Romeral,Avenida Chile 1332,,,,-34.95826,-71.12335,https://www.openstreetmap.org/node/1650976507
+n1990616010,Morrones Romeral,gastronomia,Restaurante,Romeral,,,,,-34.9639,-71.18488,https://www.openstreetmap.org/node/1990616010
+n10776712496,Oasis,gastronomia,Restaurante,Romeral,,,,,-35.00059,-70.81183,https://www.openstreetmap.org/node/10776712496
+n10057374373,Almacén y Restaurant Mi Casa,gastronomia,Restaurante,Sagrada Familia,,,,,-35.05575,-71.48614,https://www.openstreetmap.org/node/10057374373
+n10063139924,El Churrasquito 77,gastronomia,Restaurante,Sagrada Familia,,,,,-35.00009,-71.38627,https://www.openstreetmap.org/node/10063139924
+n2521129817,La Rueda,gastronomia,Restaurante,Sagrada Familia,,,,,-35.00016,-71.38524,https://www.openstreetmap.org/node/2521129817
+n10062701592,Restorán La Picá de los Amigos,gastronomia,Restaurante,Sagrada Familia,,,,,-35.0002,-71.38077,https://www.openstreetmap.org/node/10062701592
+n10056915878,Rincón Campesino,gastronomia,Restaurante,Sagrada Familia,,,,,-35.09917,-71.61763,https://www.openstreetmap.org/node/10056915878
+n9923627402,Central,gastronomia,Restaurante,Teno,Avenida Comalle,,,,-34.87094,-71.16009,https://www.openstreetmap.org/node/9923627402
+n2147734971,El Mesón de Quilvo,gastronomia,Restaurante,Teno,Ruta 5 Sur,,,,-34.91576,-71.16094,https://www.openstreetmap.org/node/2147734971
+w1082790950,El Tin Blan - Casa Melendez,gastronomia,Restaurante,Teno,Avenida Comalle,,,,-34.87064,-71.15994,https://www.openstreetmap.org/way/1082790950
+n1424807362,La Fama,gastronomia,Restaurante,Teno,,,,,-34.89694,-71.15727,https://www.openstreetmap.org/node/1424807362
+n11469912996,La Mayu'k,gastronomia,Comida rápida,Teno,Avenida Comalle 390,,,,-34.86883,-71.16518,https://www.openstreetmap.org/node/11469912996
+n1297898067,Teno Sandwich,gastronomia,Restaurante,Teno,,,,Abierto 24 horas,-34.87691,-71.14452,https://www.openstreetmap.org/node/1297898067
+n2850548467,Boyeruca,gastronomia,Restaurante,Vichuquén,,,,,-34.68882,-72.05474,https://www.openstreetmap.org/node/2850548467
+n2850569202,Clementina,gastronomia,Restaurante,Vichuquén,,,,,-34.68917,-72.05943,https://www.openstreetmap.org/node/2850569202
+n4448251878,Don Matico,gastronomia,Restaurante,Vichuquén,,,,,-34.75403,-72.08524,https://www.openstreetmap.org/node/4448251878
+n4448251879,Donde Teresina,gastronomia,Restaurante,Vichuquén,,,,,-34.7558,-72.0836,https://www.openstreetmap.org/node/4448251879
+n2850592601,Donde Venancio,gastronomia,Restaurante,Vichuquén,,,,,-34.68769,-72.05844,https://www.openstreetmap.org/node/2850592601
+n2850583802,El Buzo,gastronomia,Restaurante,Vichuquén,,,,,-34.68817,-72.05904,https://www.openstreetmap.org/node/2850583802
+n13758821901,El Encanto,gastronomia,Restaurante,Vichuquén,,,,,-34.88498,-71.99397,https://www.openstreetmap.org/node/13758821901
+n2850573802,El Mirador Boyeruca,gastronomia,Restaurante,Vichuquén,,,,,-34.68932,-72.05954,https://www.openstreetmap.org/node/2850573802
+n8262246718,La casona,gastronomia,Restaurante,Vichuquén,,,,,-34.75406,-72.08566,https://www.openstreetmap.org/node/8262246718
+n2850601301,La Choza Del Yuco,gastronomia,Restaurante,Vichuquén,,,,,-34.68749,-72.05776,https://www.openstreetmap.org/node/2850601301
+n2850583801,La Doña,gastronomia,Comida rápida,Vichuquén,,,,,-34.68879,-72.05926,https://www.openstreetmap.org/node/2850583801
+n2850566101,Mery,gastronomia,Comida rápida,Vichuquén,,,,,-34.68887,-72.05933,https://www.openstreetmap.org/node/2850566101
+n3353092903,Parador Vichuquén,gastronomia,Restaurante,Vichuquén,Comercio 329,,,,-34.8839,-71.99404,https://www.openstreetmap.org/node/3353092903
+n2850569201,Puesta de Sol,gastronomia,Restaurante,Vichuquén,,,,,-34.68904,-72.05933,https://www.openstreetmap.org/node/2850569201
+n1631430920,Restaurant Boyeruca,gastronomia,Restaurante,Vichuquén,,,,,-34.68749,-72.05797,https://www.openstreetmap.org/node/1631430920
+n2850594701,Rompe Olas,gastronomia,Restaurante,Vichuquén,,,,,-34.68775,-72.05817,https://www.openstreetmap.org/node/2850594701
+n4713344989,Abcdin,hogar,Muebles,Curicó,Arturo Prat 452,,https://www.abcdin.cl/,Lu-Do 10:00-20:30,-34.98382,-71.24107,https://www.openstreetmap.org/node/4713344989
+n1690938658,Casa Franco,hogar,Construcción y hogar,Curicó,,,,,-34.98116,-71.24246,https://www.openstreetmap.org/node/1690938658
+n2340449786,Easy,hogar,Construcción y hogar,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.98929,-71.24532,https://www.openstreetmap.org/node/2340449786
+n10079224252,Ferretería Castro,hogar,Ferretería,Curicó,,,,,-34.96687,-71.03389,https://www.openstreetmap.org/node/10079224252
+w155939304,Ferretería Corona de Aragón,hogar,Ferretería,Curicó,Avenida Camilo Henríquez 425,,,,-34.98078,-71.24105,https://www.openstreetmap.org/way/155939304
+n11158259226,Ferreteria Diaz,hogar,Ferretería,Curicó,,,,,-34.97903,-71.24772,https://www.openstreetmap.org/node/11158259226
+n8191635817,Gasco curico,hogar,Gas,Curicó,Ruta j 60 - 6,752224868,http://www.gascocurico.cl,,-34.96282,-71.24945,https://www.openstreetmap.org/node/8191635817
+w1027484064,M&V,hogar,Ferretería,Curicó,Caletera Ruta 5 186,,,,-34.97221,-71.2014,https://www.openstreetmap.org/way/1027484064
+w166437160,Maderas Valvidia,hogar,Ferretería,Curicó,,,,Lu-Vi 08:30-20:00,-34.97622,-71.2138,https://www.openstreetmap.org/way/166437160
+w564740541,Pinturas Javiera,hogar,Pinturas,Curicó,Manuel Rodríguez 979,,,,-34.98041,-71.24346,https://www.openstreetmap.org/way/564740541
+w697047525,San Cristóbal,hogar,Ferretería,Curicó,Camino Los Niches,,,,-35.06462,-71.16923,https://www.openstreetmap.org/way/697047525
+w199424088,Sodimac,hogar,Construcción y hogar,Curicó,Avenida Carlos Condell 1192,,,,-34.97737,-71.22129,https://www.openstreetmap.org/way/199424088
+n11897362368,Termopaneles Curicó,hogar,Vidriería,Curicó,Manso de Velasco,,,,-34.99247,-71.23268,https://www.openstreetmap.org/node/11897362368
+n1603045834,TORNO,hogar,Construcción y hogar,Curicó,,,,,-34.99397,-71.23688,https://www.openstreetmap.org/node/1603045834
+w1217227510,Ferreteria Mataquito,hogar,Ferretería,Hualañé,,,,,-34.97282,-71.80874,https://www.openstreetmap.org/way/1217227510
+n5129905731,Maderas Galarce,hogar,Aserradero,Licantén,,,,,-34.99775,-71.95791,https://www.openstreetmap.org/node/5129905731
+n3241681280,MASEFOR,hogar,Aserradero,Licantén,,,,,-34.99569,-71.96896,https://www.openstreetmap.org/node/3241681280
+n11330910123,Donde Pancho,hogar,Ferretería,Molina,,,,,-35.07356,-71.25707,https://www.openstreetmap.org/node/11330910123
+w1203845035,Rigoberto,hogar,Ventanas,Molina,,,,,-35.03698,-71.30241,https://www.openstreetmap.org/way/1203845035
+w527155314,Toral - Construmart,hogar,Ferretería,Molina,,,,,-35.1125,-71.27966,https://www.openstreetmap.org/way/527155314
+n10129676274,Vivero Río Claro,hogar,Vivero,Molina,,,,,-35.14916,-71.28193,https://www.openstreetmap.org/node/10129676274
+w673271085,Duarte,hogar,Ferretería,Rauco,,,,,-34.92611,-71.31808,https://www.openstreetmap.org/way/673271085
+w561286762,rauco,hogar,Ferretería,Rauco,,,,,-34.9231,-71.31399,https://www.openstreetmap.org/way/561286762
+n5716055853,viveroscomalle,hogar,Vivero,Rauco,,,,,-34.83968,-71.28492,https://www.openstreetmap.org/node/5716055853
+n10079224283,Ferretería y Construcción Eloi,hogar,Ferretería,Romeral,,,,,-34.96275,-71.0783,https://www.openstreetmap.org/node/10079224283
+n1990615790,Quilvomás,hogar,Construcción y hogar,Romeral,,,,,-34.95761,-71.12591,https://www.openstreetmap.org/node/1990615790
+n13205707628,Vivero Cuenca Andina,hogar,Vivero,Romeral,,,,,-34.99858,-70.76284,https://www.openstreetmap.org/node/13205707628
+n10063139925,Centro Ferretero El 77,hogar,Ferretería,Sagrada Familia,,,,,-35.00007,-71.38646,https://www.openstreetmap.org/node/10063139925
+n10062701577,Ferretería San Cristóbal,hogar,Ferretería,Sagrada Familia,,,,,-35.00002,-71.37972,https://www.openstreetmap.org/node/10062701577
+n10057804753,Muebles Mi Casita,hogar,Muebles,Sagrada Familia,,,,,-35.00838,-71.4106,https://www.openstreetmap.org/node/10057804753
+n11469943747,Don Fermin,hogar,Ferretería,Teno,,,,,-34.86946,-71.1636,https://www.openstreetmap.org/node/11469943747
+n10294339838,Ferretería San Cristóbal,hogar,Ferretería,Teno,,+56 9 8241 9487,,,-34.82226,-71.02039,https://www.openstreetmap.org/node/10294339838
+n925374532,Dulce Tentación,panaderias,Panadería,Curicó,,,,,-34.98397,-71.24563,https://www.openstreetmap.org/node/925374532
+w562929562,El Vasco,panaderias,Panadería,Curicó,Avenida Lautaro,,,,-34.98801,-71.24905,https://www.openstreetmap.org/way/562929562
+n5866386794,Empanadas masas y pasteles curico,panaderias,Panadería,Curicó,,,,,-34.96888,-71.26169,https://www.openstreetmap.org/node/5866386794
+n4676785291,Lonquimay,panaderias,Panadería,Curicó,,,,,-34.98007,-71.25224,https://www.openstreetmap.org/node/4676785291
+w696583225,Mais Massas,panaderias,Pastelería,Curicó,Villota,,,,-34.98827,-71.23819,https://www.openstreetmap.org/way/696583225
+n1469588128,Modelo,panaderias,Panadería,Curicó,,,,,-34.98157,-71.24202,https://www.openstreetmap.org/node/1469588128
+w563170071,Panadería Alonso,panaderias,Panadería,Curicó,Avenida Circunvalación,,,,-34.97091,-71.25689,https://www.openstreetmap.org/way/563170071
+w564510465,Panaderia Alonso,panaderias,Panadería,Curicó,Avenida Manso de Velasco,,,,-34.97376,-71.23522,https://www.openstreetmap.org/way/564510465
+n1869240315,Panadería C & L,panaderias,Panadería,Curicó,,,,,-34.99523,-71.25344,https://www.openstreetmap.org/node/1869240315
+n889688856,panaderia freire,panaderias,Panadería,Curicó,,,,,-34.97646,-71.24431,https://www.openstreetmap.org/node/889688856
+n5440393470,Panadería Sabores de Colombia,panaderias,Panadería,Curicó,Manuel Rodríguez,,,,-34.98379,-71.24303,https://www.openstreetmap.org/node/5440393470
+w562929563,Panaderia San Patricio,panaderias,Panadería,Curicó,Pasaje Mimosas,,,,-34.99227,-71.24866,https://www.openstreetmap.org/way/562929563
+w563170077,Panadería Tutuquén,panaderias,Panadería,Curicó,Cruce J-60 (Curicó) - Tutuquén,,,,-34.97537,-71.25894,https://www.openstreetmap.org/way/563170077
+n1468875322,Panadería Villota,panaderias,Panadería,Curicó,,,,,-34.98489,-71.23284,https://www.openstreetmap.org/node/1468875322
+w636016827,Panadería Villota,panaderias,Panadería,Curicó,,,,,-34.9711,-71.20481,https://www.openstreetmap.org/way/636016827
+n1997411065,Trigal,panaderias,Panadería,Curicó,Villota,,,,-34.98826,-71.23925,https://www.openstreetmap.org/node/1997411065
+n12551453340,Karina,panaderias,Pastelería,Licantén,,,,,-34.84246,-72.14269,https://www.openstreetmap.org/node/12551453340
+n12550115599,Marea con dulzura,panaderias,Pastelería,Licantén,,,,,-34.92601,-72.17918,https://www.openstreetmap.org/node/12550115599
+n6797165637,Esperanza,panaderias,Panadería,Molina,Avenida 7 de Abril 2116,,,,-35.05604,-71.27154,https://www.openstreetmap.org/node/6797165637
+n6797135581,Linares,panaderias,Pastelería,Molina,Avenida 7 de Abril,,,,-35.05555,-71.2723,https://www.openstreetmap.org/node/6797135581
+w1203837664,Punto Gourmet,panaderias,Pastelería,Molina,,,,,-35.03385,-71.30042,https://www.openstreetmap.org/way/1203837664
+n10292307971,Tío Emilio,panaderias,Panadería,Molina,Alejandro Rollan,,,,-35.0567,-71.27156,https://www.openstreetmap.org/node/10292307971
+n2521176013,El Rancho,panaderias,Panadería,Rauco,,,,,-34.9277,-71.30913,https://www.openstreetmap.org/node/2521176013
+n10078968373,Los Hornitos,panaderias,Panadería,Romeral,,,,,-34.9621,-71.17124,https://www.openstreetmap.org/node/10078968373
+n1755683903,Panadería Romeral,panaderias,Panadería,Romeral,,,,,-34.95937,-71.12652,https://www.openstreetmap.org/node/1755683903
+w1027714370,Amasandería Super Pablo,panaderias,Panadería,Sagrada Familia,Ruta K-16,,,,-35.08845,-71.60807,https://www.openstreetmap.org/way/1027714370
+n2521129808,Panadería Flor de Asturias,panaderias,Panadería,Sagrada Familia,,,,,-35.00063,-71.38164,https://www.openstreetmap.org/node/2521129808
+n11469985146,La Francesa,panaderias,Panadería,Teno,,,,,-34.87016,-71.16215,https://www.openstreetmap.org/node/11469985146
+n11469848928,Liroliro,panaderias,Dulcería,Teno,,,,,-34.87064,-71.16095,https://www.openstreetmap.org/node/11469848928
+n11469985928,Sonia,panaderias,Panadería,Teno,Avenida Comalle 384,,,,-34.86898,-71.16511,https://www.openstreetmap.org/node/11469985928
+w724722431,Alistore,ropa,Bazar,Curicó,,,,,-34.97582,-71.22148,https://www.openstreetmap.org/way/724722431
+n1318039582,Artesam Plata FIna,ropa,Joyería,Curicó,Manuel Montt,,,,-34.9825,-71.24246,https://www.openstreetmap.org/node/1318039582
+n1318039583,Artesam Plata Fina,ropa,Joyería,Curicó,Monica Donoso 510,,,,-34.98219,-71.24205,https://www.openstreetmap.org/node/1318039583
+n4804903572,Boutique Betty,ropa,Ropa,Curicó,,,,,-34.98038,-71.23962,https://www.openstreetmap.org/node/4804903572
+n12513341997,CAT,ropa,Ropa,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99213,-71.24461,https://www.openstreetmap.org/node/12513341997
+n12513342000,Columbia,ropa,Ropa,Curicó,,,,,-34.99103,-71.24491,https://www.openstreetmap.org/node/12513342000
+n6546245464,Comercial Aguilera,ropa,Bazar,Curicó,,,,,-35.06095,-71.1716,https://www.openstreetmap.org/node/6546245464
+n6632737586,Dijon,ropa,Ropa,Curicó,,,,,-34.98388,-71.24114,https://www.openstreetmap.org/node/6632737586
+n12821148391,Falabella,ropa,Tienda por departamentos,Curicó,,,,,-34.98475,-71.24183,https://www.openstreetmap.org/node/12821148391
+n12513341998,H&M,ropa,Ropa,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99157,-71.24457,https://www.openstreetmap.org/node/12513341998
+n12343853152,Head,ropa,Deportes,Curicó,Avenida Bernardo O'Higgins 201,+56 9 6120 4064,https://www.headchile.com/,Lu-Do 10:00-20:30,-34.99087,-71.24497,https://www.openstreetmap.org/node/12343853152
+w167025598,La Polar,ropa,Tienda por departamentos,Curicó,,,,,-34.9846,-71.24134,https://www.openstreetmap.org/way/167025598
+n1459461997,La Popular,ropa,Ropa,Curicó,,,,,-34.98252,-71.24201,https://www.openstreetmap.org/node/1459461997
+w225236258,Mall Curicó,ropa,Centro comercial,Curicó,Avenida Bernardo O'Higgins 201,,https://www.mallcurico.cl/,,-34.99114,-71.24499,https://www.openstreetmap.org/way/225236258
+w132685869,Mall Valle Curicó,ropa,Centro comercial,Curicó,Manuel Montt 455,,https://mallvalle.cl/,Lu-Do 10:00-20:00,-34.98223,-71.24117,https://www.openstreetmap.org/way/132685869
+n12513341999,Merrell,ropa,Calzado,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99155,-71.24488,https://www.openstreetmap.org/node/12513341999
+n1459461969,Multihogar,ropa,Ropa,Curicó,,,,,-34.9823,-71.24158,https://www.openstreetmap.org/node/1459461969
+n5612463029,New York (Distribuidora Mayorista),ropa,Tienda por departamentos,Curicó,Manuel Montt 720,,,Lu-Vi 09:00-19:00,-34.98295,-71.24485,https://www.openstreetmap.org/node/5612463029
+n2090466960,París,ropa,Tienda por departamentos,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99214,-71.24486,https://www.openstreetmap.org/node/2090466960
+w131900666,Paseo Yungay,ropa,Centro comercial,Curicó,,,,,-34.98425,-71.23997,https://www.openstreetmap.org/way/131900666
+n6627073987,Petit París,ropa,Ropa,Curicó,,,,,-34.98275,-71.24165,https://www.openstreetmap.org/node/6627073987
+n11778239723,Pillin,ropa,Ropa,Curicó,,+56 2 2674 2343,https://www.pillin.com,Lu-Sá 09:00-19:30; Do 10:00-17:30,-34.9821,-71.2416,https://www.openstreetmap.org/node/11778239723
+n2340449771,Ripley,ropa,Tienda por departamentos,Curicó,Avenida Bernardo O'Higgins 201,,,,-34.99067,-71.24493,https://www.openstreetmap.org/node/2340449771
+w557163971,Strip Center Puerta Oriente,ropa,Centro comercial,Curicó,Camino Zapallar 350,,,,-34.98668,-71.21384,https://www.openstreetmap.org/way/557163971
+n14020826166,Todomoda,ropa,Ropa,Curicó,,,,,-34.97626,-71.23973,https://www.openstreetmap.org/node/14020826166
+n6627067287,"Zapatería ""El Negro",ropa,Calzado,Curicó,,,,,-34.9838,-71.2404,https://www.openstreetmap.org/node/6627067287
+n10683683292,Comercial oveja negra,ropa,Telas,Molina,,,,,-35.11314,-71.28049,https://www.openstreetmap.org/node/10683683292
+n10292307972,El Maestro,ropa,Reparación de calzado,Molina,San Fuentes,,,,-35.05661,-71.2715,https://www.openstreetmap.org/node/10292307972
+n10683746187,Topissima,ropa,Ropa,Molina,,,,,-35.11404,-71.28122,https://www.openstreetmap.org/node/10683746187
+n5625911790,Señora Lila,ropa,Regalos,Rauco,,,,,-34.9256,-71.31579,https://www.openstreetmap.org/node/5625911790
+n1755684084,Nove Cris,ropa,Regalos,Romeral,,,,,-34.96035,-71.12605,https://www.openstreetmap.org/node/1755684084
+n11158257008,Leona Store,ropa,Ropa,Sagrada Familia,,,,,-35.0231,-71.32309,https://www.openstreetmap.org/node/11158257008
+w1037136155,Primero Mall,ropa,Bazar,Sagrada Familia,,,,,-35.00016,-71.38445,https://www.openstreetmap.org/way/1037136155
+n11469992899,Tienda china,ropa,Tienda por departamentos,Teno,,,,,-34.86932,-71.16392,https://www.openstreetmap.org/node/11469992899
+n4804879107,Casa de la Publicidad,servicios,Publicidad e imprenta,Curicó,,,,,-34.97986,-71.24043,https://www.openstreetmap.org/node/4804879107
+n5440303498,Comercial Tio Lelo,servicios,Mascotas,Curicó,Avenida Freire,075-2747055,https://www.comercialtioleto.cf,,-34.97701,-71.2415,https://www.openstreetmap.org/node/5440303498
+w564754050,Dog Mania,servicios,Mascotas,Curicó,Avenida Bernardo O'Higgins,,,,-34.9842,-71.24423,https://www.openstreetmap.org/way/564754050
+n6627067288,Entel,servicios,Telefonía,Curicó,,,,,-34.9811,-71.23921,https://www.openstreetmap.org/node/6627067288
+n4402678992,konica Minolta,servicios,Fotocopias e impresión,Curicó,,,,,-34.98397,-71.2403,https://www.openstreetmap.org/node/4402678992
+n1468829903,Limpiabien,servicios,Lavandería,Curicó,,,,,-34.97369,-71.23493,https://www.openstreetmap.org/node/1468829903
+w331138496,Movistar,servicios,Telefonía,Curicó,,,,,-34.98522,-71.24164,https://www.openstreetmap.org/way/331138496
+n4872659221,PC Factory,servicios,Computación,Curicó,Yungay 633,+5625600035,https://www.pcfactory.cl/,Lu-Vi 10:00-19:30; Sá 10:00-14:00,-34.98464,-71.24032,https://www.openstreetmap.org/node/4872659221
+n4433559389,Radio taxis Apumanque,servicios,Radio taxi / viajes,Curicó,balmaceda 1696,+56752318080,,Abierto 24 horas,-34.97116,-71.24797,https://www.openstreetmap.org/node/4433559389
+n5284946545,Rentokil Initial Chile,servicios,Servicios,Curicó,Peña 1134,,,,-34.97804,-71.24207,https://www.openstreetmap.org/node/5284946545
+n5438301242,Salon de Belleza Marisol,servicios,Peluquería,Curicó,Yungay,,,,-34.98835,-71.23981,https://www.openstreetmap.org/node/5438301242
+n4962378222,Servicio técnico integral,servicios,Servicio técnico,Curicó,Vidal 419,,,,-34.97831,-71.24116,https://www.openstreetmap.org/node/4962378222
+n889679615,Superzoo,servicios,Mascotas,Curicó,,,,,-34.97737,-71.23872,https://www.openstreetmap.org/node/889679615
+n1459462011,TNK,servicios,Electrónica,Curicó,,,,,-34.98284,-71.24414,https://www.openstreetmap.org/node/1459462011
+n314223698,Casa de Empeños Sertec Licantén,servicios,Electrónica,Licantén,Avenida Lautaro 0258,,,,-34.99069,-71.98031,https://www.openstreetmap.org/node/314223698
+n10683731846,Be happy,servicios,Peluquería,Molina,,,,,-35.11406,-71.28114,https://www.openstreetmap.org/node/10683731846
+n6797158927,Comercial San Jose,servicios,Mascotas,Molina,Avenida 7 de Abril 2050,,,,-35.05637,-71.27089,https://www.openstreetmap.org/node/6797158927
+n10683732371,Ivan Baeza Limitada,servicios,Mascotas,Molina,,,,,-35.11409,-71.28106,https://www.openstreetmap.org/node/10683732371
+n10057227355,Florería Esperanza,servicios,Florería,Sagrada Familia,,,,,-35.09412,-71.61383,https://www.openstreetmap.org/node/10057227355
+n11469959856,Charly,servicios,Mascotas,Teno,,,,,-34.87021,-71.16202,https://www.openstreetmap.org/node/11469959856
+n11469957659,Don Gato,servicios,Mascotas,Teno,,,,,-34.87074,-71.16067,https://www.openstreetmap.org/node/11469957659
+n1651678956,Peluquería Marcia,servicios,Peluquería,Teno,,,,,-34.86944,-71.16346,https://www.openstreetmap.org/node/1651678956
+w432690919,Automotriz Los Nogales,vehiculos,Automotora,Curicó,Membrillar,,,,-34.9887,-71.23713,https://www.openstreetmap.org/way/432690919
+n2613400439,Bicicletería Aliaga,vehiculos,Bicicletería,Curicó,,312138,,,-34.9814,-71.2448,https://www.openstreetmap.org/node/2613400439
+n2613401737,Bicicletería Aliaga,vehiculos,Bicicletería,Curicó,,,,,-34.98224,-71.24473,https://www.openstreetmap.org/node/2613401737
+n2162748641,Bicicletería Avendaño,vehiculos,Bicicletería,Curicó,,,,,-34.98287,-71.24367,https://www.openstreetmap.org/node/2162748641
+n2613405818,Bicicletería Bicali,vehiculos,Bicicletería,Curicó,,,,,-34.9806,-71.24331,https://www.openstreetmap.org/node/2613405818
+n2162748626,Bicicletería Maino,vehiculos,Bicicletería,Curicó,,,,,-34.98392,-71.24411,https://www.openstreetmap.org/node/2162748626
+n2162748629,"Bicicletería O""Higgins",vehiculos,Bicicletería,Curicó,,,,,-34.98115,-71.24483,https://www.openstreetmap.org/node/2162748629
+n2162748637,Bicicleteria Reynols,vehiculos,Bicicletería,Curicó,,,,,-34.98128,-71.24481,https://www.openstreetmap.org/node/2162748637
+n2613411968,Bicicletería Ruka Cycles,vehiculos,Bicicletería,Curicó,,,,,-34.97662,-71.23999,https://www.openstreetmap.org/node/2613411968
+n11065015538,Coseche,vehiculos,Automotora,Curicó,,+56 600 490 3000,https://www.coseche.com,Lu-Vi 09:00-19:00; Sá 10:00-16:00,-34.98251,-71.23495,https://www.openstreetmap.org/node/11065015538
+w197218487,DercoCenter Jesús Pons,vehiculos,Automotora,Curicó,,,,,-35.00186,-71.23779,https://www.openstreetmap.org/way/197218487
+n5306781321,Emasa,vehiculos,Automotora,Curicó,Peña 935,,,,-34.98091,-71.24203,https://www.openstreetmap.org/node/5306781321
+n6081131986,Estrumec,vehiculos,Taller mecánico,Curicó,,,,,-34.99197,-71.22812,https://www.openstreetmap.org/node/6081131986
+n2165491264,Fullcar,vehiculos,Taller mecánico,Curicó,,,,,-34.97692,-71.23732,https://www.openstreetmap.org/node/2165491264
+w1027495119,Goodyear,vehiculos,Taller mecánico,Curicó,,,,,-35.00297,-71.23868,https://www.openstreetmap.org/way/1027495119
+n1604404909,Huachipato,vehiculos,Taller mecánico,Curicó,,,,,-34.99755,-71.23564,https://www.openstreetmap.org/node/1604404909
+n11923839211,Kilometro Cero,vehiculos,Bicicletería,Curicó,,+56 75 255 9417,https://bicicleteriakilometrocero.com/,,-34.98579,-71.23499,https://www.openstreetmap.org/node/11923839211
+w166437158,Lavado de Autos Rauquen,vehiculos,Taller mecánico,Curicó,,,,09:00+,-34.97295,-71.21041,https://www.openstreetmap.org/way/166437158
+n11897392023,Lino Diesel Curico,vehiculos,Taller mecánico,Curicó,,,,,-34.99235,-71.23268,https://www.openstreetmap.org/node/11897392023
+n2165491268,Lubricentro Freire,vehiculos,Taller mecánico,Curicó,,,,,-34.97658,-71.24331,https://www.openstreetmap.org/node/2165491268
+w562929571,Lubricentro Makewa,vehiculos,Automotora,Curicó,Avenida Balmaceda,,,,-34.98754,-71.24857,https://www.openstreetmap.org/way/562929571
+n2165491266,Lubricentro Zenteno,vehiculos,Taller mecánico,Curicó,,,,,-34.97658,-71.24295,https://www.openstreetmap.org/node/2165491266
+n2162745308,Motorbike Repair,vehiculos,Motos,Curicó,,,,,-34.97738,-71.233,https://www.openstreetmap.org/node/2162745308
+n5163481521,Servicio Técnico #1108,vehiculos,Repuestos,Curicó,,,,,-34.97842,-71.24325,https://www.openstreetmap.org/node/5163481521
+n2613427980,Taller Bicicletas Aravena,vehiculos,Bicicletería,Curicó,,,,,-34.99082,-71.23307,https://www.openstreetmap.org/node/2613427980
+w166437165,Triggs,vehiculos,Taller mecánico,Curicó,Avenida Arturo Alessandri 2000,,,09:00+,-34.97757,-71.21074,https://www.openstreetmap.org/way/166437165
+n4476080091,PARRONAL,vehiculos,Neumáticos,Hualañé,Cruce J-620 (Curicó) - Hualañé - Iloca - Infiernillo,,,,-35.04215,-71.71369,https://www.openstreetmap.org/node/4476080091
+w1050302090,Bridgestone,vehiculos,Neumáticos,Molina,,,,,-35.13761,-71.28407,https://www.openstreetmap.org/way/1050302090
+n11158257011,Vulcanización La Isla,vehiculos,Neumáticos,Molina,,,,,-35.02852,-71.29637,https://www.openstreetmap.org/node/11158257011
+n10078968351,León,vehiculos,Taller mecánico,Romeral,,,,,-34.9627,-71.14477,https://www.openstreetmap.org/node/10078968351
+n10078963864,Lubricentro Uno,vehiculos,Repuestos,Romeral,,,,,-34.96169,-71.08798,https://www.openstreetmap.org/node/10078963864
+n5454294123,Bicicletería Fuentes,vehiculos,Bicicletería,Teno,Avenida Bellavista 215,,,,-34.88136,-71.15745,https://www.openstreetmap.org/node/5454294123
+n5454311621,Charro Bike,vehiculos,Bicicletería,Teno,Avenida Comalle,,,,-34.86971,-71.16223,https://www.openstreetmap.org/node/5454311621
+n4390346090,Lubricentro Santa Rosa,vehiculos,Taller mecánico,Teno,Esmeralda 31,752412362,,Lu-Vi 09:00-19:30; Sá 09:00-15:00,-34.86954,-71.15936,https://www.openstreetmap.org/node/4390346090
+n13342221225,Bicicleteria Gallegos,vehiculos,Bicicletería,Vichuquén,,+56 9 7388 6626,,Lu-Sá 08:00-19:00,-34.76619,-72.07468,https://www.openstreetmap.org/node/13342221225
+n4631107196,Balikay,vinos,Botillería,Curicó,,,,,-34.99651,-71.25666,https://www.openstreetmap.org/node/4631107196
+n6459600185,Botillería El Ruiseñor,vinos,Botillería,Curicó,Avenida España 5b,,,Lu-Mi 15:00-00:00; Ju 15:00-01:00; Vi-Sá 15:00-03:00,-34.98615,-71.22961,https://www.openstreetmap.org/node/6459600185
+n6800844285,Botillería el Vecino,vinos,Botillería,Curicó,Presbítero Samuel Pérez 1041,,,Do-Ju 11:00-01:00; Vi-Sá 11:00-03:00,-34.97902,-71.25751,https://www.openstreetmap.org/node/6800844285
+n13147714697,Botillería Tussi Tomas,vinos,Botillería,Curicó,,,,,-34.9442,-71.20047,https://www.openstreetmap.org/node/13147714697
+n1468867103,El Buen Chileno,vinos,Botillería,Curicó,,,,,-34.9909,-71.23388,https://www.openstreetmap.org/node/1468867103
+n1468748424,El Dolar,vinos,Botillería,Curicó,,,,,-34.97737,-71.23289,https://www.openstreetmap.org/node/1468748424
+n2519304462,Viña Miguel Torres,vinos,Vinos,Curicó,,,,,-35.01213,-71.24895,https://www.openstreetmap.org/node/2519304462
+n1469588094,Vorin,vinos,Botillería,Curicó,,,,,-34.98168,-71.24482,https://www.openstreetmap.org/node/1469588094
+n1312336766,El Huáscar,vinos,Botillería,Molina,,,,,-35.05291,-71.27691,https://www.openstreetmap.org/node/1312336766
+n11330897120,Record,vinos,Botillería,Molina,,,,,-35.07398,-71.25737,https://www.openstreetmap.org/node/11330897120
+n2519313814,Sala de Ventas Viña Alta Cima,vinos,Vinos,Molina,,,,,-35.05637,-71.30456,https://www.openstreetmap.org/node/2519313814
+n1172468371,Sala de Ventas Viña San Pedro,vinos,Vinos,Molina,,,,,-35.09543,-71.3207,https://www.openstreetmap.org/node/1172468371
+n6790545678,Viña EL Cóndor,vinos,Viña,Molina,,,,,-35.13443,-71.29171,https://www.openstreetmap.org/node/6790545678
+n2516212588,Viña La Fortuna,vinos,Vinos,Molina,,,,,-35.0432,-71.2888,https://www.openstreetmap.org/node/2516212588
+n4222319294,Viña Las Pitras,vinos,Viña,Rauco,,,,,-34.92703,-71.28444,https://www.openstreetmap.org/node/4222319294
+n10078963870,Botillería El Escondi'o,vinos,Botillería,Romeral,,,,,-34.96179,-71.0903,https://www.openstreetmap.org/node/10078963870
+n10057227350,Botillería Mi Viejo,vinos,Botillería,Sagrada Familia,,,,,-35.09279,-71.61222,https://www.openstreetmap.org/node/10057227350
+n2521162010,Venta Vinos Viña Raíces,vinos,Vinos,Sagrada Familia,,,,,-35.0015,-71.4605,https://www.openstreetmap.org/node/2521162010
+w1203840139,Viña Requingua,vinos,Viña,Sagrada Familia,,,https://requingua.com/,Abierto 24 horas,-35.02972,-71.34476,https://www.openstreetmap.org/way/1203840139
+n11469950737,El Vikingo,vinos,Botillería,Teno,,,,,-34.86981,-71.16269,https://www.openstreetmap.org/node/11469950737
+n10065812755,Expendio de Cervezas San Martín,vinos,Botillería,Teno,,,,,-34.86827,-71.24468,https://www.openstreetmap.org/node/10065812755
