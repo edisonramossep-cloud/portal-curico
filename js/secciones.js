@@ -37,13 +37,13 @@
         .sort((a, b) => when === "past" ? b.d1 - a.d1 : a.d1 - b.d1);
       $("#eResults").innerHTML = list.length ? list.map(ev => {
         const rango = ev.inicio === ev.fin ? "" : ` · hasta el ${ev.d2.toLocaleDateString("es-CL", { day: "numeric", month: "long" })}`;
-        const tag = ev.ejemplo ? ` <span class="tag ej">Simulado</span>` : ev.porConfirmar ? ` <span class="tag ref">Fecha por confirmar</span>` : "";
+        const tag = ev.recurrente ? ` <span class="tag ref">Fecha 2027 por confirmar</span>` : "";
         return `<li class="${ev.d2 < today ? "past" : ""}">
           <div class="date">${ev.d1.getDate()}<small>${esc(ev.d1.toLocaleDateString("es-CL", { month: "short", year: "numeric" }))}</small></div>
           <div><h3>${esc(ev.nombre)}${tag}</h3>
-            <p>${esc(ev.lugar)}, ${esc(ev.comuna)}${esc(rango)}</p>
+            <p>${esc(ev.lugar)}, ${esc(ev.comuna)}${esc(rango)}${ev.recurrente ? ` (fecha estimada; ${esc(ev.recurrente)})` : ""}</p>
             <p>${esc(ev.descripcion)}</p>
-            ${ev.fuente ? `<p><a href="${esc(ev.fuente)}" target="_blank" rel="noopener">Fuente</a></p>` : ""}
+            ${ev.fuente ? `<p><a href="${esc(ev.fuente)}" target="_blank" rel="noopener">Fuente: ${esc(new URL(ev.fuente).hostname.replace("www.", ""))}</a></p>` : ""}
           </div></li>`;
       }).join("") : `<li class="empty">No hay eventos en este periodo.</li>`;
     };
@@ -57,10 +57,10 @@
     const render = () => {
       const q = norm($("#jq").value), c = $("#jComuna").value, j = $("#jJornada").value;
       const list = EMPLEOS.filter(e => (!c || e.comuna === c) && (!j || e.jornada === j) && (!q || norm(e.cargo + " " + e.empresa).includes(q)))
-        .sort((a, b) => b.publicado.localeCompare(a.publicado));
+        ;
       $("#jResults").innerHTML = list.length ? list.map(e => `<li>
           <div><b>${esc(e.cargo)}</b><span>${esc(e.empresa)} · ${esc(e.comuna)}</span></div>
-          <div class="job-meta"><span>${esc(e.jornada)} · ${esc(parseDate(e.publicado).toLocaleDateString("es-CL"))}</span>${e.ejemplo ? ` <span class="tag ej">Simulado</span>` : ""}</div>
+          <div class="job-meta"><a class="small ghost" href="${esc(e.url)}" target="_blank" rel="noopener">Ver bases y plazo</a></div>
         </li>`).join("") : `<li class="empty">No hay ofertas con estos filtros.</li>`;
     };
     ["#jq", "#jComuna", "#jJornada"].forEach(id => $(id).addEventListener("input", render));

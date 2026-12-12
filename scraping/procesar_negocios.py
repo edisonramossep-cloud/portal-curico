@@ -1,7 +1,8 @@
-"""Convierte los negocios de OpenStreetMap (scraping/osm_negocios_bruto.json) en datos para el portal.
+"""Convierte los negocios (scraping/osm_negocios_bruto.json) y el alojamiento (scraping/osm_alojamiento_bruto.json)
+de OpenStreetMap en datos para el portal.
 
 Uso:  python scraping/procesar_negocios.py
-Salida: datos/negocios_curico.csv, datos/negocios_curico.json y js/negocios.js
+Salida: datos/negocios_curico.csv, datos/negocios_curico.json y js/datos-negocios.js
 """
 import csv, json, math, pathlib, re, unicodedata
 
@@ -79,6 +80,28 @@ for oid, nombre, tipo, lat, lng, dire, ciudad, fono, web, hor, cocina in raw["re
         "horario": horario(hor) if hor else "", "lat": lat, "lng": lng,
         "fuente": f"https://www.openstreetmap.org/{ {'n':'node','w':'way','r':'relation'}[oid[0]] }/{oid[1:]}".replace(" ", ""),
     })
+# Alojamiento (consulta aparte a Overpass, tourism=*)
+ALOJ = {"hotel": "Hotel / hostería", "motel": "Motel / cabañas", "hostel": "Hostal", "guest_house": "Residencial / hospedaje",
+        "apartment": "Departamento", "chalet": "Cabañas", "camp_site": "Camping", "caravan_site": "Camping", "alpine_hut": "Refugio"}
+aloj = json.loads((BASE / "scraping" / "osm_alojamiento_bruto.json").read_text(encoding="utf-8"))
+for e in aloj["elements"]:
+    t = e.get("tags", {})
+    nombre = re.sub(r"\s+", " ", t.get("name") or t.get("name:es") or "").strip().strip('"')
+    if len(nombre) < 3 or t.get("tourism") not in ALOJ: continue
+    lat, lng = e["lat"], e["lon"]
+    clave = (norm(nombre), round(lat, 2), round(lng, 2))
+    if clave in vistos: continue
+    vistos.add(clave)
+    dire = " ".join(x for x in [t.get("addr:street", ""), t.get("addr:housenumber", "")] if x)
+    web = t.get("website", "")
+    salida.append({
+        "id": e["type"][0] + str(e["id"]), "nombre": nombre, "rubro": "alojamiento", "tipo": ALOJ[t["tourism"]],
+        "comuna": comuna(lat, lng, t.get("addr:city", "")), "direccion": dire, "telefono": tel(t.get("phone", "")),
+        "web": web if web.startswith("http") else (("https://" + web) if web else ""),
+        "horario": horario(t["opening_hours"]) if t.get("opening_hours") else "", "lat": round(lat, 5), "lng": round(lng, 5),
+        "fuente": f"https://www.openstreetmap.org/{e['type']}/{e['id']}",
+    })
+
 salida.sort(key=lambda x: (x["rubro"], x["comuna"], norm(x["nombre"])))
 
 (BASE / "datos" / "negocios_curico.json").write_text(json.dumps(salida, ensure_ascii=False, indent=0), encoding="utf-8")

@@ -1,0 +1,1189 @@
+{
+ "consulta": "[out:json][timeout:60];area[\"name\"~\"Curicó\"][\"admin_level\"=\"6\"]->.a;(nwr[\"tourism\"~\"^(hotel|motel|hostel|guest_house|apartment|chalet|camp_site|caravan_site|alpine_hut)$\"](area.a););out center tags;",
+ "fecha": "2026-12-12T16:20:06Z",
+ "elements": [
+  {
+   "type": "node",
+   "id": 299800305,
+   "lat": -35.2114933,
+   "lon": -71.0022526,
+   "tags": {
+    "name": "Balneario Las Buitreras",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 635940903,
+   "lat": -34.9422113,
+   "lon": -72.1861683,
+   "tags": {
+    "addr:housenumber": "221",
+    "addr:street": "Agustín Besoaín",
+    "name": "Hotel Iloca",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 635940910,
+   "lat": -34.8896667,
+   "lon": -72.1725846,
+   "tags": {
+    "name": "Hosteria Turismo \"Donde Nino\"",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 635940917,
+   "lat": -34.8868726,
+   "lon": -72.1695354,
+   "tags": {
+    "addr:housenumber": "3150",
+    "addr:street": "Ruta J-60",
+    "name": "Hosteria \"Don Gilberto\"",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1427506822,
+   "lat": -34.8692196,
+   "lon": -72.1484428,
+   "tags": {
+    "name": "cabañas del chuico",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1483501332,
+   "lat": -34.8492984,
+   "lon": -72.0420959,
+   "tags": {
+    "name": "Hotel Marina Vichuquen",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1573037698,
+   "lat": -34.9810219,
+   "lon": -71.2360798,
+   "tags": {
+    "name": "84",
+    "tourism": "motel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1607694525,
+   "lat": -34.7539447,
+   "lon": -72.0853254,
+   "tags": {
+    "name": "Residencial Miramar",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2092917978,
+   "lat": -35.1572013,
+   "lon": -71.3794001,
+   "tags": {
+    "name": "Cabañas Los Pinos",
+    "tourism": "motel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2180368489,
+   "lat": -34.9887804,
+   "lon": -71.2468195,
+   "tags": {
+    "name": "Lautaro",
+    "tourism": "motel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2295982809,
+   "lat": -34.8850211,
+   "lon": -71.993837,
+   "tags": {
+    "name": "Hostal Vichuquen",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2510424578,
+   "lat": -34.9997173,
+   "lon": -70.816952,
+   "tags": {
+    "addr:housenumber": "Km. 36",
+    "addr:street": "Ramón Freire",
+    "name": "Hostería Los Queñes",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2519311227,
+   "lat": -35.0664209,
+   "lon": -71.2986062,
+   "tags": {
+    "name": "La Cabaña",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2521142628,
+   "lat": -35.0904447,
+   "lon": -71.6560323,
+   "tags": {
+    "name": "Hostería La Huerta",
+    "tourism": "motel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2524442045,
+   "lat": -35.1779808,
+   "lon": -71.1362968,
+   "tags": {
+    "name": "Complejo Turistico El Yacal",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2850548468,
+   "lat": -34.6878939,
+   "lon": -72.055922,
+   "tags": {
+    "name": "Laguna Azul",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2850548469,
+   "lat": -34.687828,
+   "lon": -72.0560989,
+   "tags": {
+    "name": "El Chino",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3237441056,
+   "lat": -34.8448688,
+   "lon": -72.0611024,
+   "tags": {
+    "name": "Cabañas Rapa Nui",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3237441353,
+   "lat": -34.8456819,
+   "lon": -72.0571843,
+   "tags": {
+    "name": "Cabañas Lago Vichuquen",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3238612566,
+   "lat": -34.8449468,
+   "lon": -72.0543623,
+   "tags": {
+    "name": "Camping Paula",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3238981488,
+   "lat": -34.8449396,
+   "lon": -72.0593433,
+   "tags": {
+    "name": "Rincón Suizo",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3353092904,
+   "lat": -34.8838317,
+   "lon": -71.9940126,
+   "tags": {
+    "addr:housenumber": "329",
+    "addr:street": "Comercio",
+    "name": "Parador Vichuquén",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3618660302,
+   "lat": -35.4970611,
+   "lon": -70.9037425,
+   "tags": {
+    "access": "permissive",
+    "capacity": "80",
+    "email": "ehernandez@valdokko.com",
+    "fee": "yes",
+    "internet_access": "no",
+    "name": "El Bolsón",
+    "operator": "Valdokko",
+    "payment:cash": "yes",
+    "power_supply": "no",
+    "sanitary_dump_station": "yes",
+    "tourism": "camp_site",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3933141305,
+   "lat": -34.8770075,
+   "lon": -72.1548293,
+   "tags": {
+    "name": "Las Papayas",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4131363495,
+   "lat": -34.9849337,
+   "lon": -71.2422104,
+   "tags": {
+    "addr:street": "Merced",
+    "internet_access": "wlan",
+    "name": "Residencia Vichuquén",
+    "phone": "+752316648",
+    "tourism": "hostel",
+    "website": "www.residenciavichuquen.cl"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4472208998,
+   "lat": -35.2440243,
+   "lon": -71.1734858,
+   "tags": {
+    "name": "Don Mauri",
+    "name:es": "Don Mauri",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4481740993,
+   "lat": -35.0839395,
+   "lon": -71.6639617,
+   "tags": {
+    "addr:postcode": "3400000",
+    "addr:street": "la Huerta de Mataquito",
+    "name": "Chiripilco",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4633517793,
+   "lat": -34.9798959,
+   "lon": -72.1809911,
+   "tags": {
+    "name": "Cabañas El Peñón",
+    "name:es": "Cabañas El Peñón",
+    "phone": "+56 9 4272 2896",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4677493455,
+   "lat": -34.7662714,
+   "lon": -72.0750998,
+   "tags": {
+    "name": "Posada Camino Real",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4684552136,
+   "lat": -35.4138483,
+   "lon": -71.0551342,
+   "tags": {
+    "addr:street": "K-275",
+    "name": "Camping Radal Siete Tazas",
+    "name:es": "Camping El Bosque",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4772116021,
+   "lat": -34.9858105,
+   "lon": -71.244092,
+   "tags": {
+    "addr:street": "Avenida Bernardo O'Higgins",
+    "internet_access": "wlan",
+    "name": "Los Queñes",
+    "name:es": "Los Queñes",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4806749221,
+   "lat": -35.4162303,
+   "lon": -71.0547016,
+   "tags": {
+    "name": "Cabaña Rincón de Nachito",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4806752021,
+   "lat": -35.415016,
+   "lon": -71.0540206,
+   "tags": {
+    "name": "Cabañas y camping Santa Camila",
+    "name:es": "Cabañas y camping Santa Camila",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4806778221,
+   "lat": -35.4161403,
+   "lon": -71.054295,
+   "tags": {
+    "name": "Cabañas Don Nacho",
+    "name:es": "Cabañas Don Nacho",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4962378221,
+   "lat": -34.9853434,
+   "lon": -71.2211434,
+   "tags": {
+    "addr:housenumber": "353",
+    "addr:street": "Pasaje Villa Pucará",
+    "internet_access": "wlan",
+    "name": "Villa Pucará",
+    "name:es": "Villa Pucará",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5129787823,
+   "lat": -34.8679173,
+   "lon": -71.1591625,
+   "tags": {
+    "addr:housenumber": "309",
+    "addr:street": "Serrano",
+    "name": "Hostal Teno",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5130934721,
+   "lat": -35.066426,
+   "lon": -71.2973873,
+   "tags": {
+    "name": "Motel Laguna Verde",
+    "tourism": "motel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5298086223,
+   "lat": -35.4753753,
+   "lon": -70.994557,
+   "tags": {
+    "name": "Rocas Basálticas",
+    "operator": "CONAF",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5298086224,
+   "lat": -35.4746756,
+   "lon": -70.9943428,
+   "tags": {
+    "name": "Parque Inglés",
+    "name:en": "English Park",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5298090521,
+   "lat": -35.4700429,
+   "lon": -70.9905174,
+   "tags": {
+    "name": "Los Robles",
+    "operator": "CONAF",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5325835621,
+   "lat": -35.088592,
+   "lon": -71.072855,
+   "tags": {
+    "name": "Manzanares camping",
+    "opening_hours": "Tu-Su 10:00-20:00",
+    "phone": "+56982686157",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5355690925,
+   "lat": -34.8690107,
+   "lon": -71.1642035,
+   "tags": {
+    "name": "Tio Pello",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5625911791,
+   "lat": -34.9255604,
+   "lon": -71.3156737,
+   "tags": {
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5938951276,
+   "lat": -34.985647,
+   "lon": -71.9853183,
+   "tags": {
+    "name": "Hostal Caffenen",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5938951277,
+   "lat": -34.985903,
+   "lon": -71.9840161,
+   "tags": {
+    "name": "Residencial Veloz",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5938951278,
+   "lat": -34.9849959,
+   "lon": -71.9850745,
+   "tags": {
+    "name": "Residencial Las Camelias",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6179953146,
+   "lat": -35.4755813,
+   "lon": -70.9939528,
+   "tags": {
+    "name": "Asociación de Funcionarios Municipales",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6179953147,
+   "lat": -35.4752122,
+   "lon": -70.9936336,
+   "tags": {
+    "name": "Club Rotario Cordillerano",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6179953226,
+   "lat": -35.4750975,
+   "lon": -70.9942277,
+   "tags": {
+    "name": "La Flor de la Canela",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6233151633,
+   "lat": -35.5344239,
+   "lon": -70.7538203,
+   "tags": {
+    "backcountry": "yes",
+    "camp_site": "basic",
+    "capacity": "10",
+    "description": "A good campsite at the end of January. A lot of grass, 2 dry places, more places around but with a bit of water.",
+    "ele": "2577",
+    "fee": "no",
+    "informal": "yes",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6233344285,
+   "lat": -35.4616736,
+   "lon": -71.0206524,
+   "tags": {
+    "name": "Camping Valle de las Catas",
+    "tourism": "camp_site",
+    "website": "https://www.sietetazas.cl/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6279134785,
+   "lat": -35.4148312,
+   "lon": -71.0538075,
+   "tags": {
+    "addr:street": "K-275",
+    "name": "Camping Radal Siete Tazas",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6315172685,
+   "lat": -34.9740586,
+   "lon": -72.1828283,
+   "tags": {
+    "addr:city": "Licantén",
+    "addr:street": "Ruta J-60",
+    "email": "elisa.braf@gmail.com",
+    "name": "Cabañas Villa Marina",
+    "name:en": "Cabañas Villa Marina",
+    "name:es": "Cabañas Villa Marina",
+    "phone": "+56997773504",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6332745144,
+   "lat": -34.9499783,
+   "lon": -72.1836042,
+   "tags": {
+    "name": "Camping Iloca",
+    "phone": "+56 9 5733 1322",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6332745151,
+   "lat": -34.9797842,
+   "lon": -72.1810376,
+   "tags": {
+    "name": "Camping El Peñon",
+    "phone": "+56 9 4272 2896",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6332745152,
+   "lat": -34.8806785,
+   "lon": -72.1558923,
+   "tags": {
+    "name": "El Totoral",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6332745155,
+   "lat": -34.8543917,
+   "lon": -72.1434939,
+   "tags": {
+    "name": "Camping El Caleuche",
+    "phone": "+56 9 8825 5008",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6332745158,
+   "lat": -34.9559429,
+   "lon": -72.1850131,
+   "tags": {
+    "name": "Camping Rancura",
+    "phone": "+56 9 9999 3076",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6400893653,
+   "lat": -34.9903021,
+   "lon": -71.2285895,
+   "tags": {
+    "addr:city": "Curicó",
+    "addr:housenumber": "446",
+    "addr:postcode": "3340000",
+    "addr:street": "Los Sauces",
+    "description": "Ven a disfrutar del campo en la ciudad. Mas de 3200 m2 de terreno, con arboles y gran cantidad de areas verdes. Piscina y desayuno incluido.",
+    "email": "contacto@casonaelsauce.cl",
+    "internet_access": "wlan",
+    "name": "Casona el Sauce",
+    "phone": "+569 93266343",
+    "rooms": "6",
+    "stars": "5",
+    "tourism": "hotel",
+    "wikidata": "Q112023422"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7113292607,
+   "lat": -34.9241253,
+   "lon": -72.1789574,
+   "tags": {
+    "name": "Cabañas Delita",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7168458685,
+   "lat": -34.7540775,
+   "lon": -72.0867978,
+   "tags": {
+    "name": "Hotel Puerto Viejo",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8725492249,
+   "lat": -34.8929883,
+   "lon": -71.9068484,
+   "tags": {
+    "addr:city": "Curicó",
+    "addr:housenumber": "32",
+    "addr:street": "Cruce J-80 - Variante Quilico - Cruce J-80",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "Casa Los Guerrero",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10065709733,
+   "lat": -34.9327905,
+   "lon": -71.2824109,
+   "tags": {
+    "name": "Cabañas El Puente",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10078968352,
+   "lat": -34.9626225,
+   "lon": -71.1570579,
+   "tags": {
+    "name": "Hotelera Romeral",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10224797217,
+   "lat": -35.3676253,
+   "lon": -71.1120427,
+   "tags": {
+    "addr:milestone": "9.4",
+    "addr:street": "Ruta K-275",
+    "email": "complejoelbagual@gmail.com",
+    "name:es": "Complejo Turístico El Bagual",
+    "phone": "984528329",
+    "tourism": "motel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11350702597,
+   "lat": -35.2253586,
+   "lon": -70.583548,
+   "tags": {
+    "backcountry": "yes",
+    "camp_site": "basic",
+    "capacity:tents": "1",
+    "informal": "yes",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11365024635,
+   "lat": -35.4973039,
+   "lon": -70.7637528,
+   "tags": {
+    "backcountry": "yes",
+    "camp_site": "basic",
+    "fee": "no",
+    "informal": "yes",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11461247778,
+   "lat": -35.1375764,
+   "lon": -70.4760718,
+   "tags": {
+    "name": "Termas San Pedro",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11467701708,
+   "lat": -34.9993254,
+   "lon": -70.8098727,
+   "tags": {
+    "name": "Cabañas Claudia",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12550105868,
+   "lat": -34.9278752,
+   "lon": -72.1798693,
+   "tags": {
+    "name": "Nueva Esperanza",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12550122869,
+   "lat": -34.9269018,
+   "lon": -72.1797141,
+   "tags": {
+    "name": "Sol Naciente",
+    "phone": "+56982899220",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12550137202,
+   "lat": -34.9271753,
+   "lon": -72.179127,
+   "tags": {
+    "name": "Continental",
+    "phone": "+56956156793",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13108910481,
+   "lat": -34.9525588,
+   "lon": -71.1905574,
+   "tags": {
+    "name": "Motel Dunga Dunga",
+    "tourism": "motel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13205707630,
+   "lat": -34.9976913,
+   "lon": -70.7624086,
+   "tags": {
+    "name": "Camping El Bosque",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13205707634,
+   "lat": -34.9984394,
+   "lon": -70.7614834,
+   "tags": {
+    "addr:city": "Romeral",
+    "name": "Camping Las Pircas",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13341541970,
+   "lat": -34.8849373,
+   "lon": -72.161438,
+   "tags": {
+    "name": "Camping Las Trupas",
+    "phone": "+56 9 8283 7766",
+    "tourism": "camp_site",
+    "website": "https://www.lastrupas.cl/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13421270900,
+   "lat": -34.940227,
+   "lon": -72.184293,
+   "tags": {
+    "addr:housenumber": "260",
+    "addr:street": "Agustín Besoaín",
+    "name": "Hostería Iloca",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 135031638,
+   "lat": -34.8492239,
+   "lon": -72.0415026,
+   "tags": {
+    "name": "Hotel Marina Vichuquén",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 149945860,
+   "lat": -34.926653,
+   "lon": -71.3130008,
+   "tags": {
+    "name": "Cabañas Buca Ruca",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "way",
+   "id": 166437166,
+   "lat": -34.9740605,
+   "lon": -71.2001992,
+   "tags": {
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Villa El Descanso",
+    "phone": "+56 75 382238",
+    "smoking": "separated",
+    "stars": "3",
+    "tourism": "hotel",
+    "website": "http://www.villaeldescanso.com/",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 216242428,
+   "lat": -34.7687188,
+   "lon": -72.0647556,
+   "tags": {
+    "caravans": "yes",
+    "drinking_water": "yes",
+    "email": "reserva.lagunatorca@conaf.cl",
+    "fee": "yes",
+    "name": "Camping Reserva Nacional Laguna Torca",
+    "operator": "CONAF",
+    "phone": "+56 7 5240 0269;+56 9 7432 6727",
+    "power_supply": "yes",
+    "sanitary_dump_station": "no",
+    "shower": "yes",
+    "tents": "yes",
+    "toilets": "yes",
+    "tourism": "camp_site",
+    "website": "https://www.conaf.cl/parque_nacionales/reserva-nacional-laguna-torca"
+   }
+  },
+  {
+   "type": "way",
+   "id": 216247549,
+   "lat": -34.8186595,
+   "lon": -72.0306155,
+   "tags": {
+    "name": "Camping Vichuquén",
+    "phone": "+56 9 3025 1948",
+    "tourism": "camp_site",
+    "website": "http://www.campingvichuquen.cl"
+   }
+  },
+  {
+   "type": "way",
+   "id": 523914268,
+   "lat": -34.8470862,
+   "lon": -72.0419491,
+   "tags": {
+    "building": "yes",
+    "name": "La Hostería",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 562641299,
+   "lat": -34.9875435,
+   "lon": -71.243106,
+   "tags": {
+    "addr:street": "Argomedo",
+    "building": "yes",
+    "name": "Hostal Argomedo",
+    "source": "Kaart Ground Survey 2018",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 562641301,
+   "lat": -34.9868464,
+   "lon": -71.2349175,
+   "tags": {
+    "addr:city": "Curicó",
+    "addr:housenumber": "30",
+    "addr:street": "Argomedo",
+    "building": "yes",
+    "name": "Diego de Almagro",
+    "source": "Kaart Ground Survey 2018",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 562765872,
+   "lat": -34.9862626,
+   "lon": -71.2332133,
+   "tags": {
+    "addr:city": "Curicó",
+    "addr:housenumber": "35",
+    "addr:postcode": "3340000",
+    "addr:street": "San Francisco",
+    "brand": "Radisson",
+    "brand:wikidata": "Q1751979",
+    "description": "Located off San Francisco street, Radisson Hotel Curicó is minutes from major vineyards and fruit producers in the Curicó Valley. The city’s name originally meant “Land of Black Water,” emphasizing how important its natural surroundings are to its culture",
+    "internet_access": "yes",
+    "name": "Radisson Hotel Curicó",
+    "phone": "+56 75-274-2850",
+    "tourism": "hotel",
+    "website": "https://www.radisson.com/curico-hotel-cl/chlcuch",
+    "wikidata": "Q111885805"
+   }
+  },
+  {
+   "type": "way",
+   "id": 562881427,
+   "lat": -34.9833986,
+   "lon": -71.2392375,
+   "tags": {
+    "addr:housenumber": "727",
+    "addr:street": "Carmen",
+    "building": "yes",
+    "name": "Hotel Boutique Raíces",
+    "source": "Kaart Ground Survey 2018",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 564451886,
+   "lat": -34.9833127,
+   "lon": -71.2402369,
+   "tags": {
+    "addr:street": "Yungay",
+    "building": "yes",
+    "name": "Hotel Comercio",
+    "source": "Kaart Ground Survey 2018",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 564729364,
+   "lat": -34.9774223,
+   "lon": -71.2414429,
+   "tags": {
+    "addr:street": "Yungay",
+    "building": "yes",
+    "name": "Hostal Charlotte",
+    "source": "Kaart Ground Survey 2018",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 589128493,
+   "lat": -34.9255101,
+   "lon": -71.3156902,
+   "tags": {
+    "building": "yes",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "way",
+   "id": 628671134,
+   "lat": -34.7950162,
+   "lon": -72.0567597,
+   "tags": {
+    "addr:city": "Vichuquén",
+    "addr:street": "Cruce J-80 (Torca) - Punta El Barco",
+    "building": "yes",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 676216853,
+   "lat": -34.9592763,
+   "lon": -72.185809,
+   "tags": {
+    "name": "Camping Sueño de Verano",
+    "phone": "+56 9 9153 6798",
+    "tourism": "camp_site",
+    "website": "https://campingsuenodeverano.wordpress.com"
+   }
+  },
+  {
+   "type": "way",
+   "id": 676216854,
+   "lat": -34.9193791,
+   "lon": -72.1812108,
+   "tags": {
+    "name": "Camping la Puntilla",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "type": "way",
+   "id": 685376632,
+   "lat": -34.9739926,
+   "lon": -71.2003885,
+   "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 685737989,
+   "lat": -34.9178585,
+   "lon": -71.3050083,
+   "tags": {
+    "name": "Copas Cabañas",
+    "tourism": "motel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 693868761,
+   "lat": -34.765762,
+   "lon": -72.0767709,
+   "tags": {
+    "building": "yes",
+    "name": "Pensión Chile",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 705526769,
+   "lat": -34.9835207,
+   "lon": -71.7897221,
+   "tags": {
+    "building": "yes",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "way",
+   "id": 705526770,
+   "lat": -34.983508,
+   "lon": -71.7898165,
+   "tags": {
+    "building": "yes",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "way",
+   "id": 705526771,
+   "lat": -34.9835042,
+   "lon": -71.7899188,
+   "tags": {
+    "building": "yes",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "way",
+   "id": 705582489,
+   "lat": -34.9835327,
+   "lon": -71.7898512,
+   "tags": {
+    "name": "Cabañas San-Pedro",
+    "tourism": "motel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 705758890,
+   "lat": -34.9836305,
+   "lon": -71.7898986,
+   "tags": {
+    "building": "yes",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "way",
+   "id": 705758891,
+   "lat": -34.9836309,
+   "lon": -71.789823,
+   "tags": {
+    "building": "yes",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "type": "way",
+   "id": 705758892,
+   "lat": -34.9836347,
+   "lon": -71.7897316,
+   "tags": {
+    "building": "yes",
+    "tourism": "chalet"
+   }
+  }
+ ],
+ "fuente": "OpenStreetMap vía Overpass API (https://overpass-api.de)",
+ "licencia": "ODbL 1.0 © colaboradores de OpenStreetMap"
+}

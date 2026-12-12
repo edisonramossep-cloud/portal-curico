@@ -6,10 +6,15 @@
     const b = JSON.parse(sessionStorage.getItem("cur-comercio"));
     if (b) { st.rubro = b.rubro || ""; st.q = b.q || ""; sessionStorage.removeItem("cur-comercio"); }
   } catch { /* nada */ }
+  const url = new URLSearchParams(location.search);
+  if (RUBROS[url.get("rubro")]) st.rubro = url.get("rubro");
 
   $("#bComuna").insertAdjacentHTML("beforeend", comunaOptions());
   $("#fComuna").innerHTML = comunaOptions();
-  $("#fRubro").innerHTML = Object.values(RUBROS).map(r => `<option>${esc(r.nombre)}</option>`).join("");
+  $("#fRubro").innerHTML = Object.values(RUBROS).map(r => `<option>${esc(r.nombre)}</option>`).join("") + "<option>Otro</option>";
+  const SOL = { ficha: "Publicar o completar mi negocio", destacar: "Destacar mi negocio (plan pagado)", evento: "Promocionar un evento", empleo: "Publicar una oferta de empleo" };
+  $("#fTipo").innerHTML = Object.entries(SOL).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("");
+  if (SOL[url.get("solicitud")]) $("#fTipo").value = url.get("solicitud");
   $("#bq").value = st.q;
   const fecha = NEGOCIOS_FECHA.split("-").reverse().join("-");
   $("#bSource").innerHTML = `Fuente: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© colaboradores de OpenStreetMap</a> (licencia ODbL), datos del ${esc(fecha)}. Es información colaborativa: algunos negocios pueden haber cerrado o cambiado. La comuna se asigna según la ubicación.`;
@@ -47,15 +52,23 @@
         <a class="small ghost" href="${mapsLink(n.lat, n.lng)}" target="_blank" rel="noopener">Cómo llegar</a>
         ${n.web ? `<a class="small ghost" href="${esc(n.web)}" target="_blank" rel="noopener">Web</a>` : ""}
       </div>
+      <a class="claim" href="#publica" data-claim="${esc(n.id)}">¿Es tu negocio? ${n.telefono && n.direccion ? "Destácalo" : "Completa tu ficha"}</a>
     </article>`;
   };
 
-  /* Espacio destacado: se vende a los negocios. Mientras no haya avisadores, invita a publicar. */
+  /* Espacio destacado: se vende a los negocios. Mientras no haya avisadores, muestra un aviso de EJEMPLO (no es un negocio real). */
   const renderPromo = () => {
-    const r = st.rubro ? RUBROS[st.rubro].nombre.toLowerCase() : "la provincia";
-    $("#promo").innerHTML = `<div class="promo-card"><span class="kicker">Espacio destacado</span>
-      <div><b>Tu negocio puede aparecer aquí</b><p>Destaca entre los negocios de ${esc(r)}${st.comuna ? " en " + esc(st.comuna) : ""}.</p></div>
-      <a class="btn" href="#publica">Quiero destacar mi negocio</a></div>`;
+    const r = st.rubro ? RUBROS[st.rubro] : null;
+    const donde = (r ? r.nombre.toLowerCase() : "su rubro") + (st.comuna ? " en " + st.comuna : "");
+    $("#promo").innerHTML = `<article class="promo-card" style="--c:${r ? r.color : "var(--wine)"}" aria-label="Ejemplo de aviso destacado">
+      <div class="promo-art">${typeof SCENE === "function" ? SCENE(st.rubro === "alojamiento" ? "costa" : "pueblo", "promo") : ""}</div>
+      <div class="promo-body">
+        <span class="kicker">Destacado</span> <span class="tag ej">Ejemplo</span>
+        <h3>Así se vería tu negocio</h3>
+        <p>Primero en ${esc(donde)}, con foto, descripción, horario y botón de WhatsApp. Este aviso es un ejemplo: no corresponde a un negocio real.</p>
+        <div class="acts"><span class="small fake" aria-hidden="true">WhatsApp</span><span class="small ghost fake" aria-hidden="true">Cómo llegar</span>
+          <a class="small gold" href="#publica" data-sol="destacar">Quiero destacar mi negocio</a></div>
+      </div></article>`;
   };
 
   /* Mapa */
@@ -105,12 +118,34 @@
     setTimeout(() => { map.invalidateSize(); map.setView([n.lat, n.lng], 16); markers[n.id]?.openPopup(); }, 300);
   });
 
+  /* "¿Es tu negocio?" y botones de destacar: llenan el formulario */
+  document.addEventListener("click", e => {
+    const c = e.target.closest("[data-claim]"), d = e.target.closest("[data-sol]");
+    if (c) {
+      const n = NEGOCIOS.find(x => x.id === c.dataset.claim), f = $("#bForm");
+      f.nombre.value = n.nombre; f.direccion.value = n.direccion; f.telefono.value = n.telefono;
+      $("#fRubro").value = RUBROS[n.rubro].nombre; $("#fComuna").value = n.comuna;
+      $("#fTipo").value = n.telefono && n.direccion ? "destacar" : "ficha";
+    }
+    if (d) $("#fTipo").value = d.dataset.sol;
+  });
+
+  /* Envío: por WhatsApp o correo del portal si están configurados (CONTACTO en js/data.js); si no, queda en este navegador. */
   $("#bForm").addEventListener("submit", e => {
     e.preventDefault();
     const data = Object.fromEntries(new FormData(e.target));
-    store.set("cur-solicitudes", [...store.get("cur-solicitudes", []), { ...data, fecha: new Date().toLocaleString("es-CL") }]);
+    const texto = `Hola Somos Curicó. Solicitud: ${SOL[data.tipo]}.\nNombre: ${data.nombre}\nRubro: ${data.rubro}\nComuna: ${data.comuna}\nTeléfono: ${data.telefono}\nDirección: ${data.direccion}\nMensaje: ${data.mensaje}`;
+    if (CONTACTO.whatsapp) {
+      window.open(`https://wa.me/${CONTACTO.whatsapp}?text=${encodeURIComponent(texto)}`, "_blank", "noopener");
+      $("#fMsg").textContent = "Se abrió WhatsApp con tu solicitud. Envía el mensaje para completarla.";
+    } else if (CONTACTO.correo) {
+      location.href = `mailto:${CONTACTO.correo}?subject=${encodeURIComponent("Solicitud: " + SOL[data.tipo])}&body=${encodeURIComponent(texto)}`;
+      $("#fMsg").textContent = "Se abrió tu correo con la solicitud. Envíalo para completarla.";
+    } else {
+      store.set("cur-solicitudes", [...store.get("cur-solicitudes", []), { ...data, fecha: new Date().toLocaleString("es-CL") }]);
+      $("#fMsg").textContent = `Prototipo: la solicitud de "${data.nombre}" quedó guardada solo en este navegador, porque el portal aún no tiene WhatsApp ni correo de contacto configurado.`;
+    }
     e.target.reset();
-    $("#fMsg").textContent = `Solicitud de "${data.nombre}" guardada en este navegador. En la versión final llegará al equipo de Somos Curicó.`;
   });
 
   renderTipos();

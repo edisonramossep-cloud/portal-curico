@@ -72,12 +72,16 @@
     if (a) { e.preventDefault(); irAServicios("", a.dataset.cat); }
   });
 
+  /* ---------- Comercio local: accesos por rubro ---------- */
+  $("#homeRubros").innerHTML = Object.entries(RUBROS).map(([k, r]) =>
+    `<a class="rubro" href="comercio.html?rubro=${k}" style="--c:${r.color}"><b>${esc(r.nombre)}</b><span>${esc(r.desc)}</span></a>`).join("");
+
   /* ---------- Destacados ---------- */
   const prox = EVENTOS.map(ev => ({ ...ev, d1: parseDate(ev.inicio), d2: parseDate(ev.fin) }))
     .filter(ev => ev.d2 >= today).sort((a, b) => a.d1 - b.d1).slice(0, 3);
   $("#homeEvents").innerHTML = prox.map(ev => `<li>
       <div class="date">${ev.d1.getDate()}<small>${esc(ev.d1.toLocaleDateString("es-CL", { month: "short" }))}</small></div>
-      <div><h3>${esc(ev.nombre)}</h3><p>${esc(ev.lugar)}, ${esc(ev.comuna)}${ev.ejemplo ? ' · <span class="tag ej">Simulado</span>' : ev.porConfirmar ? ' · <span class="tag ref">Por confirmar</span>' : ""}</p></div>
+      <div><h3>${esc(ev.nombre)}</h3><p>${esc(ev.lugar)}, ${esc(ev.comuna)}${ev.recurrente ? ' · <span class="tag ref">Fecha 2027 por confirmar</span>' : ""}</p></div>
     </li>`).join("") || "<li>No hay eventos próximos.</li>";
 
   $("#homeTur").innerHTML = TURISMO.slice(0, 3).map((t, i) => `

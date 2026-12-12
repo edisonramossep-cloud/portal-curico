@@ -67,7 +67,7 @@ function crearMapa(id, centro, zoom) {
   document.body.insertAdjacentHTML("beforeend", `
     <footer class="foot">
       <nav class="foot-nav" aria-label="Pie">${nav}</nav>
-      <p>Somos Curicó · Provincia de Curicó, Región del Maule, Chile. Fuentes: Registro de Prestadores Acreditados (Superintendencia de Salud), OpenStreetMap (ODbL), Open-Meteo, SII y chile.travel. Los datos referenciales deben confirmarse y los marcados como "Simulado" no son reales.</p>
+      <p>Somos Curicó · Provincia de Curicó, Región del Maule, Chile. Fuentes: Registro de Prestadores Acreditados (Superintendencia de Salud), OpenStreetMap (ODbL), Open-Meteo, SII y chile.travel. Los datos referenciales deben confirmarse y los avisos marcados como "Ejemplo" no son reales.</p>
     </footer>
     <button type="button" class="sos-fab" id="sosBtn" aria-haspopup="dialog">Emergencias</button>
     <dialog id="sosDlg" aria-labelledby="sosTitle">

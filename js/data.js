@@ -123,12 +123,6 @@ const SERVICIOS = [
     ofrece: ["Enoturismo", "Restaurante", "Tienda"],
     lat: -35.0100, lng: -71.2550, verificado: false, fuente: "" },
 
-  /* ---------- CULTURA ---------- */
-  { id: "ej-biblioteca", nombre: "Biblioteca Pública de Molina", categoria: "cultura", tipo: "Público", ejemplo: true,
-    comuna: "Molina", direccion: "Molina", telefono: "",
-    descripcion: "Dato simulado: reemplazar con los datos reales de la biblioteca.",
-    ofrece: ["Préstamo de libros", "Talleres", "Internet gratuito"],
-    lat: -35.1150, lng: -71.2810, verificado: false, fuente: "" }
 ];
 
 const TURISMO = [
@@ -156,38 +150,72 @@ const TURISMO = [
 ];
 
 const EVENTOS = [
-  { nombre: "Fiesta de la Vendimia de Curicó 2026", inicio: "2026-03-20", fin: "2026-03-22",
-    lugar: "Parque La Granja", comuna: "Curicó",
-    descripcion: "Celebración de la cultura del vino con música en vivo, gastronomía local, catas guiadas y tradiciones campesinas.",
+  /* Eventos reales, revisados el 12-12-2026 en las fuentes enlazadas. "recurrente": fiesta anual cuya fecha 2027 aún no se publica;
+     se muestra la última edición como referencia. */
+  { nombre: "Maratón del Mataquito (2.ª edición)", inicio: "2026-12-13", fin: "2026-12-13",
+    lugar: "Salida: Escuela José Cánepa (42K y 21K) y Escuela Orilla de Navarro (11K)", comuna: "Sagrada Familia, Hualañé y Rauco",
+    descripcion: "Carrera por el valle del río Mataquito en 42, 21 y 11 km. Inscripción entre $30.000 y $40.000 según categoría, en maratondelmataquito.cl. Organiza Maule Maratones.",
+    fuente: "https://chileestuyo.cl/eventos/maraton-del-mataquito/" },
+  { nombre: "Expo Pesebres 2026", inicio: "2026-12-14", fin: "2026-12-26",
+    lugar: "Plaza de Armas", comuna: "Curicó",
+    descripcion: "Muestra de pesebres de colegios, juntas de vecinos, clubes y empresas. Organizan la Corporación Cultural, DAEM, Centro Pastoral y Municipalidad de Curicó.",
+    fuente: "https://musicaynoticias.cl/region-del-maule/provincia-de-curico/curico/conciertos-navidenos-y-tradicional-expo-pesebre-marcaran-la-programacion-cultural-de-diciembre-en-curico/" },
+  { nombre: "Concierto lírico coral de Navidad", inicio: "2026-12-16", fin: "2026-12-16",
+    lugar: "Iglesia Matriz, 20:00 horas", comuna: "Curicó",
+    descripcion: "Cuatro coros locales y dos solistas líricos. Organiza la Corporación Cultural de Curicó.",
+    fuente: "https://musicaynoticias.cl/region-del-maule/provincia-de-curico/curico/conciertos-navidenos-y-tradicional-expo-pesebre-marcaran-la-programacion-cultural-de-diciembre-en-curico/" },
+  { nombre: "Concierto navideño de orquesta y coro", inicio: "2026-12-21", fin: "2026-12-21",
+    lugar: "Teatro Provincial", comuna: "Curicó",
+    descripcion: "Orquesta de adultos y un coro de Talca. Entrada liberada.",
+    fuente: "https://musicaynoticias.cl/region-del-maule/provincia-de-curico/curico/conciertos-navidenos-y-tradicional-expo-pesebre-marcaran-la-programacion-cultural-de-diciembre-en-curico/" },
+  { nombre: "Festival Folclórico de la Vendimia de Molina", inicio: "2027-03-05", fin: "2027-03-07", recurrente: "Edición 2026: 6 al 8 de marzo",
+    lugar: "Estadio Municipal de Molina", comuna: "Molina",
+    descripcion: "Competencia folclórica, pisada de uva, carrera de garzones, gastronomía y viñas locales. Organiza la Municipalidad de Molina. La fecha 2027 aún no se publica.",
+    fuente: "https://www.enoturismochile.cl/eventos/xlviii-festival-folclorico-de-la-vendimia-de-molina/" },
+  { nombre: "Fiesta de la Vendimia de Curicó", inicio: "2027-03-19", fin: "2027-03-21", recurrente: "Edición 2026: 20 al 22 de marzo",
+    lugar: "Edición 2026 en Parque La Granja", comuna: "Curicó",
+    descripcion: "Música en vivo, gastronomía local y catas guiadas de las viñas del valle. La fecha 2027 aún no se publica; revisar curico.cl.",
     fuente: "https://chile.travel/eventos/fiesta-de-la-vendimia-curico-2026/" },
-  { nombre: "Fiesta de la Vendimia de Curicó 2027", inicio: "2027-03-19", fin: "2027-03-21", porConfirmar: true,
-    lugar: "Por confirmar", comuna: "Curicó",
-    descripcion: "Fecha estimada: la Vendimia se realiza cada año en marzo. Revisar el anuncio oficial en curico.cl.",
-    fuente: "https://www.curico.cl" },
-  { nombre: "Concierto navideño en la plaza", inicio: "2026-12-20", fin: "2026-12-20", ejemplo: true,
-    lugar: "Plaza de Armas", comuna: "Curicó", descripcion: "Evento simulado, no es real." },
-  { nombre: "Feria costumbrista de verano", inicio: "2027-01-24", fin: "2027-01-26", ejemplo: true,
-    lugar: "Costanera", comuna: "Licantén", descripcion: "Evento simulado, no es real." },
-  { nombre: "Campeonato de rodeo", inicio: "2027-02-13", fin: "2027-02-14", ejemplo: true,
-    lugar: "Medialuna", comuna: "Teno", descripcion: "Evento simulado, no es real." },
-  { nombre: "Fiestas Patrias", inicio: "2027-09-17", fin: "2027-09-19",
-    lugar: "Todas las comunas", comuna: "Provincia",
-    descripcion: "Fondas, ramadas y desfiles en cada comuna. Programación en cada municipio." }
+  { nombre: "Fiesta de la Cultura e Identidad Curicana 2026", inicio: "2026-12-04", fin: "2026-12-06",
+    lugar: "Plaza de Armas", comuna: "Curicó",
+    descripcion: "Tres días de circo, teatro, música, artesanía, artes visuales y cine curicano.",
+    fuente: "https://www.curico.cl/home/curico-inicio-la-fiesta-de-la-cultura-e-identidad-curicana-2026/" },
+  { nombre: "El verano 2027 comienza en Llico", inicio: "2026-12-11", fin: "2026-12-11",
+    lugar: "Costanera de Llico", comuna: "Vichuquén",
+    descripcion: "Lanzamiento regional de la temporada de verano con música, gastronomía y actividades familiares. Organizan Sernatur Maule y la Municipalidad de Vichuquén.",
+    fuente: "https://chileestuyo.cl/eventos/el-verano-2027-comienza-en-llico/" },
+  { nombre: "Costa Viva: entre ostras, botes y flamencos", inicio: "2026-11-28", fin: "2026-11-28",
+    lugar: "Sector El Médano, desembocadura del Mataquito", comuna: "Licantén",
+    descripcion: "Gastronomía local, paseos en bote, avistamiento de flamencos y feria artesanal.",
+    fuente: "https://musicaynoticias.cl/region-del-maule/provincia-de-curico/licanten/licanten-adelantara-la-temporada-estival-con-fiesta-gastronomica-paseos-en-bote-y-avistamiento-de-flamencos/" },
+  { nombre: "Fiesta Costumbrista de Licantén «A comer me llaman»", inicio: "2026-10-31", fin: "2026-10-31",
+    lugar: "Paseo peatonal junto al Estadio Licantén", comuna: "Licantén",
+    descripcion: "12.ª edición: comida típica, artesanía, folclor y baile. Entrada liberada.",
+    fuente: "https://chileestuyo.cl/eventos/fiesta-costumbrista-de-licanten/" }
 ];
 
 const EMPLEOS = [
-  { cargo: "Temporero/a de cosecha de uva", empresa: "Viña del valle", comuna: "Molina", jornada: "Temporada", publicado: "2026-12-01", ejemplo: true },
-  { cargo: "Técnico en enfermería (TENS)", empresa: "Centro de salud", comuna: "Curicó", jornada: "Completa", publicado: "2026-11-28", ejemplo: true },
-  { cargo: "Vendedor/a de tienda", empresa: "Comercio del centro", comuna: "Curicó", jornada: "Part-time", publicado: "2026-12-03", ejemplo: true },
-  { cargo: "Operador/a de packing", empresa: "Exportadora frutícola", comuna: "Teno", jornada: "Temporada", publicado: "2026-11-30", ejemplo: true },
-  { cargo: "Garzón/a temporada verano", empresa: "Restaurante costero", comuna: "Vichuquén", jornada: "Temporada", publicado: "2026-12-02", ejemplo: true },
-  { cargo: "Profesor/a de Matemática", empresa: "Colegio particular subvencionado", comuna: "Romeral", jornada: "Completa", publicado: "2026-11-25", ejemplo: true }
+  /* Concursos reales publicados por la Municipalidad de Curicó (revisados el 12-12-2026). La página no indica plazos:
+     antes de postular hay que revisar las bases enlazadas. */
+  { cargo: "Psicólogo/a, terapeuta ocupacional y 4 asistentes de cuidado", empresa: "Municipalidad de Curicó · Programa Red Local de Apoyos y Cuidados", comuna: "Curicó", jornada: "Ver bases",
+    url: "https://www.curico.cl/home/llamado-a-concurso-programa-red-local-de-apoyos-y-cuidados/" },
+  { cargo: "Técnico PRODESAL (honorarios)", empresa: "Municipalidad de Curicó · Programa de Desarrollo Local", comuna: "Curicó", jornada: "Ver bases",
+    url: "https://www.curico.cl/home/concursoprodesal/" },
+  { cargo: "Directores/as de establecimientos educacionales", empresa: "Municipalidad de Curicó · DAEM", comuna: "Curicó", jornada: "Ver bases",
+    url: "https://www.curico.cl/home/concurso-publico-de-directores-de-establecimientos/" },
+  { cargo: "Supervisora externa", empresa: "Municipalidad de Curicó", comuna: "Curicó", jornada: "Ver bases",
+    url: "https://www.curico.cl/home/concursosupervisora/" },
+  { cargo: "Equipo del Centro de Atención Especializada en Violencia de Género", empresa: "Municipalidad de Curicó", comuna: "Curicó", jornada: "Ver bases",
+    url: "https://www.curico.cl/home/concurso-publico-centro-de-atencion-especializada-en-violencia-de-genero/" },
+  { cargo: "Equipo Albergue Protege 2026", empresa: "Municipalidad de Curicó", comuna: "Curicó", jornada: "Ver bases",
+    url: "https://www.curico.cl/home/llamado-a-concurso-albergue-protege-2026/" }
 ];
 
 const PORTALES_EMPLEO = [
   { nombre: "Bolsa Nacional de Empleo", url: "https://www.bne.cl", desc: "Portal público del Ministerio del Trabajo." },
-  { nombre: "Empleos Públicos", url: "https://www.empleospublicos.cl", desc: "Concursos del Estado, incluidos servicios en la provincia." },
-  { nombre: "OMIL Curicó", url: "https://www.curico.cl", desc: "Oficina Municipal de Intermediación Laboral." }
+  { nombre: "Empleos Públicos", url: "https://www.empleospublicos.cl", desc: "Concursos del Estado. Filtra por Región del Maule y comuna (por ejemplo, Hospital San Juan de Dios de Curicó)." },
+  { nombre: "Concursos Municipalidad de Curicó", url: "https://www.curico.cl/home/category/concursos/", desc: "Todos los llamados a concurso del municipio." },
+  { nombre: "Chiletrabajos: Curicó", url: "https://www.chiletrabajos.cl/ciudad/curico.html", desc: "Ofertas privadas publicadas por empresas de la zona, incluida la temporada agrícola." }
 ];
 
 const EMERGENCIAS = [
@@ -201,20 +229,19 @@ const EMERGENCIAS = [
 
 /* Novedades del carrusel de la portada. "pagina" es el enlace del botón. */
 const NOVEDADES = [
-  { titulo: "Se viene la Fiesta de la Vendimia 2027", texto: "Cada marzo Curicó celebra la cosecha con vinos del valle, gastronomía y música. Fecha por confirmar.",
-    escena: "vendimia", boton: "Ver eventos", pagina: "eventos.html", etiqueta: "Eventos" },
-  { titulo: "Nuevo: el comercio de toda la provincia", texto: "Restaurantes, bares, carnicerías, panaderías, tiendas de ropa y más de 570 negocios de las nueve comunas, con mapa.",
+  { titulo: "Todo el comercio de la provincia", texto: "Restaurantes, bares, carnicerías, panaderías, tiendas, alojamiento y más de 660 negocios de las nueve comunas, con mapa.",
     escena: "pueblo", boton: "Ver comercio local", pagina: "comercio.html", etiqueta: "Comercio" },
-  { titulo: "Verano en la costa curicana", texto: "Iloca, Duao y el lago Vichuquén esperan con playas, caletas y deportes náuticos.",
-    escena: "costa", boton: "Planear mi visita", pagina: "turismo.html", etiqueta: "Turismo" },
+  { titulo: "¿Dónde dormir este verano?", texto: "Cabañas, campings, hostales y hoteles en Iloca, el lago Vichuquén, Radal Siete Tazas y la ciudad.",
+    escena: "costa", boton: "Ver alojamiento", pagina: "comercio.html?rubro=alojamiento", etiqueta: "Alojamiento" },
+  { titulo: "Navidad en Curicó", texto: "Expo Pesebres en la Plaza de Armas del 14 al 26 de diciembre y conciertos navideños gratuitos.",
+    escena: "vendimia", boton: "Ver eventos", pagina: "eventos.html", etiqueta: "Eventos" },
   { titulo: "Radal Siete Tazas, la joya de la cordillera", texto: "Siete pozones de agua turquesa tallados en roca, a pasos de senderos de bosque nativo.",
-    escena: "cascada", boton: "Conocer más", pagina: "turismo.html", etiqueta: "Naturaleza" },
-  { titulo: "Temporada de cosecha: hay trabajo", texto: "Viñas, packings y huertos buscan personas para la temporada. Revisa ofertas y dónde postular.",
-    escena: "cosecha", boton: "Ver empleos", pagina: "empleos.html", etiqueta: "Empleos" }
+    escena: "cascada", boton: "Conocer más", pagina: "turismo.html", etiqueta: "Naturaleza" }
 ];
 
 /* Rubros del comercio local (página Comercio). Los negocios vienen de js/datos-negocios.js (OpenStreetMap). */
 const RUBROS = {
+  alojamiento: { nombre: "Dónde dormir", color: "#0e7c86", desc: "Hoteles, cabañas, hostales y campings" },
   gastronomia: { nombre: "Gastronomía", color: "#b5651d", desc: "Restaurantes, picadas, comida rápida, cafés y heladerías" },
   bohemia:     { nombre: "Bohemia y vida nocturna", color: "#6c4aa5", desc: "Bares, pubs y discotecas" },
   vinos:       { nombre: "Vinos y botillerías", color: "#7a1f3d", desc: "Viñas, salas de venta y botillerías" },
@@ -237,3 +264,8 @@ const LUGARES = [
   { nombre: "Radal Siete Tazas", detalle: "Parque nacional, Molina", lat: -35.4600, lng: -71.0000 },
   { nombre: "Teno", detalle: "Ciudad", lat: -34.8706, lng: -71.1625 }
 ];
+
+/* Contacto del portal para solicitudes de negocios y eventos.
+   PENDIENTE: completar con el WhatsApp (solo números, con 56, ej. "56912345678") o el correo de Somos Curicó.
+   Mientras estén vacíos, el formulario guarda la solicitud solo en este navegador y lo avisa. */
+const CONTACTO = { whatsapp: "", correo: "" };

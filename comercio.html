@@ -6,13 +6,13 @@
 <title>Comercio local · Somos Curicó</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="css/styles.css?v=20261212c">
+<link rel="stylesheet" href="css/styles.css?v=20261212d">
 </head>
 <body data-page="comercio">
 <main id="contenido">
   <section class="page-head">
     <h1>Comercio local</h1>
-    <p>Dónde comer, salir de noche y comprar en las nueve comunas: restaurantes, bares, carnicerías, panaderías, ropa, calzado, ferreterías, fotocopias y mucho más.</p>
+    <p>Dónde comer, dormir, salir de noche y comprar en las nueve comunas: restaurantes, cabañas, bares, carnicerías, panaderías, ropa, calzado, ferreterías, fotocopias y mucho más.</p>
   </section>
 
   <section class="band tight">
@@ -47,8 +47,8 @@
   <section class="band alt" id="publica">
     <div class="split">
       <div>
-        <h2>¿Tienes un negocio en la provincia?</h2>
-        <p>Aparece gratis con tu ficha básica, o destácate para que te encuentren primero.</p>
+        <h2>¿Tienes un negocio o un evento en la provincia?</h2>
+        <p>Aparece gratis con tu ficha básica, o destácate para que te encuentren primero. También puedes promocionar eventos y publicar ofertas de empleo.</p>
         <div class="plans">
           <div class="plan">
             <h3>Ficha básica</h3>
@@ -64,24 +64,24 @@
       </div>
       <form class="suggest" id="bForm">
         <h3 class="full">Solicitar publicación</h3>
-        <label>Nombre del negocio<input name="nombre" required></label>
+        <label class="full">¿Qué necesitas?<select name="tipo" id="fTipo"></select></label>
+        <label>Nombre del negocio u organización<input name="nombre" required></label>
         <label>Rubro<select name="rubro" id="fRubro"></select></label>
         <label>Comuna<select name="comuna" id="fComuna"></select></label>
         <label>Teléfono o WhatsApp<input name="telefono" inputmode="tel"></label>
         <label class="full">Dirección<input name="direccion"></label>
-        <label class="full">Plan
-          <select name="plan"><option>Ficha básica (gratis)</option><option>Negocio destacado</option></select>
-        </label>
+        <label class="full">Mensaje (opcional)<textarea name="mensaje" rows="2" placeholder="Horario, qué ofreces, fecha del evento…"></textarea></label>
         <button type="submit">Enviar solicitud</button>
-        <p class="note full" id="fMsg" aria-live="polite">Prototipo: la solicitud se guarda en este navegador; aún no se envía a un servidor.</p>
+        <p class="note full" id="fMsg" aria-live="polite">Te contactaremos para publicar o mejorar tu aviso.</p>
       </form>
     </div>
   </section>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script src="js/data.js?v=20261212c"></script>
-<script src="js/datos-negocios.js?v=20261212c"></script>
-<script src="js/common.js?v=20261212c"></script>
-<script src="js/comercio.js?v=20261212c"></script>
+<script src="js/data.js?v=20261212d"></script>
+<script src="js/datos-negocios.js?v=20261212d"></script>
+<script src="js/scenes.js?v=20261212d"></script>
+<script src="js/common.js?v=20261212d"></script>
+<script src="js/comercio.js?v=20261212d"></script>
 </body>
 </html>

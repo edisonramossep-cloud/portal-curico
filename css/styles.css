@@ -288,10 +288,6 @@ dialog::backdrop{background:rgba(20,5,10,.6)}
 .biz .meta{margin:0;font-size:14px;color:var(--mute)}
 .biz .acts{margin-top:8px}
 .promo{margin-bottom:12px}
-.promo-card{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:16px 18px;border-radius:12px;border:2px dashed var(--gold);background:light-dark(#fff8e8,#2b2214)}
-.promo-card .kicker{margin:0}
-.promo-card div{flex:1 1 220px}
-.promo-card p{margin:2px 0 0;font-size:14px;color:var(--mute)}
 .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
 .plan{padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .plan.featured{border:2px solid var(--gold);box-shadow:0 6px 20px rgb(0 0 0 / .08)}
@@ -320,3 +316,30 @@ dialog::backdrop{background:rgba(20,5,10,.6)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:10px}
 .legend .note{flex-basis:100%;margin:4px 0 0}
 @media (max-width:640px){.plans{grid-template-columns:minmax(0,1fr)}}
+
+/* Aviso destacado (ejemplo), reclamar ficha y llamadas a la acción */
+.promo-card{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0;border-radius:12px;border:2px solid var(--gold);background:light-dark(#fff8e8,#2b2214);overflow:hidden}
+.promo-art{position:relative;min-height:150px}
+.promo-art svg{position:absolute;inset:0;width:100%;height:100%}
+.promo-body{padding:14px 16px}
+.promo-body .kicker{margin:0}
+.promo-body h3{margin:6px 0 2px}
+.promo-body p{margin:0;font-size:14px;color:var(--mute)}
+.small.gold{background:var(--gold);color:#2a0d18}
+.fake{opacity:.55;cursor:default;pointer-events:none}
+.claim{display:inline-block;margin-top:8px;font-size:13px;font-weight:600}
+.cta-band{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.cta-band h2{margin:0 0 4px}
+.cta-band p{margin:0}
+@media (max-width:640px){
+  .promo-card{grid-template-columns:minmax(0,1fr)}
+  .promo-art{min-height:110px}
+  .rubros{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin-inline:-16px;padding-inline:16px}
+  .rubro{flex:0 0 auto;min-height:0;scroll-snap-align:start}
+  .rubro span{display:none}
+  .sos-fab{padding:6px 14px;min-height:36px;font-size:14px;right:10px;bottom:10px;opacity:.92}
+}
+a.rubro{display:flex;text-decoration:none;border-radius:10px}
+a.rubro:hover{border-color:var(--c)}
+.promo-strip{margin-top:14px;padding:14px 18px;border:2px dashed var(--gold);border-radius:12px;background:light-dark(#fff8e8,#2b2214)}
+.promo-strip p{margin:2px 0 0}

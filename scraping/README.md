@@ -44,3 +44,11 @@ Observaciones de la revisión:
 3. `procesar_negocios.py` clasifica cada tipo en un rubro, descarta nombres genéricos y duplicados, asigna la comuna (por `addr:city` o la localidad más cercana) y traduce los horarios. Resultado: 579 negocios en `datos/negocios_curico.csv`, `datos/negocios_curico.json` y `js/datos-negocios.js`.
 4. No se guardan datos personales: solo nombre comercial, dirección, teléfono, web y horario publicados por el propio negocio en OpenStreetMap. Cada registro enlaza a su ficha en openstreetmap.org.
 5. Limitación: es información colaborativa; algunos negocios pueden haber cerrado o faltar. El portal lo indica bajo el listado.
+
+## Alojamiento (OpenStreetMap)
+
+Segunda consulta a Overpass (12-12-2026) por `tourism` = hotel, motel, hostal, residencial, cabañas, camping y refugio dentro de la provincia (`osm_alojamiento_bruto.json`, 103 registros). `procesar_negocios.py` descarta los que no tienen nombre y los agrega al rubro "Dónde dormir": 88 alojamientos.
+
+## Eventos y empleos
+
+No se hizo scraping: se revisaron a mano las páginas públicas enlazadas en cada registro de `js/data.js` (municipios, Chile es Tuyo, chile.travel, Enoturismo Chile y prensa local). El portal Empleos Públicos restringe en su robots.txt el acceso automático a su buscador, por eso no se extrajeron sus ofertas: el portal enlaza a su búsqueda.
