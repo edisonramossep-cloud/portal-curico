@@ -4,15 +4,15 @@
   const slides = $("#slides"), dots = $("#dots");
   slides.innerHTML = NOVEDADES.map((n, i) => `
     <article class="slide" id="slide-${i}" aria-roledescription="diapositiva" aria-label="${i + 1} de ${NOVEDADES.length}">
-      <div class="slide-art">${SCENE(n.escena, "n" + i)}</div>
       <div class="slide-text">
         <span class="kicker">${esc(n.etiqueta)}</span>
-        <h2>${esc(n.titulo)}</h2>
+        <h2>${esc(n.titulo)}${n.acento ? ` <strong class="hl">${esc(n.acento)}</strong>` : ""}</h2>
         <p>${esc(n.texto)}</p>
         <a class="btn" href="${esc(n.pagina)}">${esc(n.boton)}</a>
       </div>
+      <div class="slide-art"><div class="blob">${SCENE(n.escena, "n" + i)}</div><span class="deco" aria-hidden="true"></span></div>
     </article>`).join("");
-  dots.innerHTML = NOVEDADES.map((n, i) => `<button type="button" class="dot" data-i="${i}" aria-label="Ir a: ${esc(n.titulo)}"></button>`).join("");
+  dots.innerHTML = NOVEDADES.map((n, i) => `<button type="button" class="dot" data-i="${i}" aria-label="Ir a: ${esc(n.titulo + (n.acento ? " " + n.acento : ""))}"></button>`).join("");
 
   let actual = 0;
   const ir = i => {
@@ -45,14 +45,15 @@
   };
   $("#homeSearch").addEventListener("submit", e => { e.preventDefault(); irAServicios($("#homeQ").value.trim(), ""); });
 
+  /* Íconos de línea (trazo 2.2, sin relleno) */
   const ICON = {
-    salud: '<path d="M18 6h12v12h12v12H30v12H18V30H6V18h12z"/>',
-    educacion: '<path d="M24 8 2 19l22 11 18-9v13h4V19z"/><path d="M12 27v9c6 6 18 6 24 0v-9l-12 6z"/>',
-    municipal: '<path d="M24 4 4 14v4h40v-4z"/><path d="M8 20h5v16H8zm9 0h5v16h-5zm9 0h5v16h-5zm9 0h5v16h-5zM4 38h40v6H4z"/>',
-    turismo: '<path d="M4 40 18 16l8 12 6-8 12 20z"/><circle cx="34" cy="10" r="5"/>',
-    eventos: '<path d="M8 10h32v32H8z" fill="none" stroke="currentColor" stroke-width="4"/><path d="M8 10h32v8H8zM15 4h4v10h-4zm14 0h4v10h-4z"/><circle cx="24" cy="30" r="5"/>',
-    comercio: '<path d="M6 8h36l-3 12H9z"/><path d="M9 22h30v20H9z" fill="none" stroke="currentColor" stroke-width="4"/><path d="M20 30h8v12h-8z"/>',
-    empleos: '<path d="M18 8h12v6H18z" fill="none" stroke="currentColor" stroke-width="4"/><path d="M4 14h40v26H4z"/>'
+    salud: '<circle cx="24" cy="24" r="18"/><path d="M24 15v18M15 24h18"/>',
+    educacion: '<path d="M4 18 24 9l20 9-20 9z"/><path d="M12 22v9c4 4 20 4 24 0v-9M44 18v10"/>',
+    municipal: '<path d="M6 17 24 7l18 10M8 17h32M11 21v14M19 21v14M29 21v14M37 21v14M6 39h36"/>',
+    comercio: '<path d="M8 10h32l3 9a5 5 0 0 1-9 3 5 5 0 0 1-10 0 5 5 0 0 1-10 0 5 5 0 0 1-9-3z"/><path d="M9 24v16h30V24M20 40v-9h8v9"/>',
+    turismo: '<path d="M4 38 17 18l8 11 6-8 13 17z"/><circle cx="34" cy="11" r="4"/>',
+    eventos: '<rect x="7" y="10" width="34" height="30" rx="3"/><path d="M7 18h34M16 6v8M32 6v8"/>',
+    empleos: '<rect x="6" y="14" width="36" height="26" rx="3"/><path d="M18 14v-4h12v4M6 25h36"/>'
   };
   const tiles = [
     { k: "salud", t: "Salud", d: "Hospitales y CESFAM", cat: "salud" },
@@ -64,13 +65,15 @@
   ];
   $("#tiles").innerHTML = tiles.map(x => `
     <a class="tile" href="${x.href || "servicios.html"}" ${x.cat ? `data-cat="${x.cat}"` : ""}>
-      <svg viewBox="0 0 48 48" aria-hidden="true">${ICON[x.k]}</svg>
+      <svg viewBox="0 0 48 48" aria-hidden="true" class="ico">${ICON[x.k]}</svg>
       <b>${esc(x.t)}</b><span>${esc(x.d)}</span>
     </a>`).join("");
   $("#tiles").addEventListener("click", e => {
     const a = e.target.closest("[data-cat]");
     if (a) { e.preventDefault(); irAServicios("", a.dataset.cat); }
   });
+
+  $("#statEv").textContent = EVENTOS.length;
 
   /* ---------- Comercio local: accesos por rubro ---------- */
   $("#homeRubros").innerHTML = Object.entries(RUBROS).map(([k, r]) =>

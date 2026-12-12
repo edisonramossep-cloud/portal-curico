@@ -476,3 +476,101 @@ a.rubro{border-radius:999px;color:var(--ink)}
   .dot::after{background:light-dark(#c9cfcd,#4a5356);box-shadow:none}
 }
 .foot .copy{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);color:var(--ink);font-weight:500}
+
+/* =====================================================================
+   Estilo v3: limpio y luminoso (titulares en dos pesos, botones píldora,
+   franja de color con cifras, íconos de línea). Dos paletas.
+   ===================================================================== */
+:root,:root[data-paleta=valle]{
+  --wine:light-dark(#0b7173,#6fd0cc);      /* acento para texto y enlaces */
+  --wineBg:light-dark(#0e8a8c,#13797b);    /* acento para fondos y botones */
+  --wineHover:light-dark(#0b7173,#18908f);
+  --soft:light-dark(#e3f4f3,#173133);
+  --band:#f6b93b; --bandInk:#2a2208;       /* franja amarilla */
+  --gold:light-dark(#f2d48a,#5d5340); --sand:light-dark(#fff8e6,#26231d); --sandInk:light-dark(#5b4a12,#e2d3b0);
+}
+:root[data-paleta=cordillera]{
+  --wine:light-dark(#22548f,#8db8ec);
+  --wineBg:light-dark(#2a63a6,#2a5d99);
+  --wineHover:light-dark(#22548f,#3570b5);
+  --soft:light-dark(#e6eff9,#1a2636);
+  --band:#ef8f5a; --bandInk:#2b1408;
+  --gold:light-dark(#f5c7a6,#5d4536); --sand:light-dark(#fff4ec,#2a211b); --sandInk:light-dark(#6a3415,#ecc9b0);
+}
+body{font-weight:400}
+h1,h2,h3{font-weight:700;letter-spacing:-.015em}
+button,.btn,.small{border-radius:999px;padding-inline:22px}
+.small{padding-inline:16px}
+button:hover,.btn:hover,.small:hover{background:var(--wineHover)}
+.ghost{border-radius:999px}
+.lnk{border-radius:0;padding:0}
+.rubro,.chip{border-radius:999px}
+.car-btn{border-radius:50%;padding:0}
+.dot{border-radius:0;padding:0}
+.menu-btn{border-radius:999px}
+
+/* Carrusel: dividido, texto a la izquierda y "foto" recortada a la derecha */
+.carousel{background:var(--card)}
+.slide{height:auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:clamp(16px,4vw,56px);padding:clamp(28px,5vw,64px) max(6vw,20px) clamp(56px,6vw,72px);max-width:1340px;margin-inline:auto}
+.slides{max-width:none}
+.slide-text{position:static;max-width:560px;padding:0;background:none;box-shadow:none;backdrop-filter:none;color:var(--ink)}
+.slide-text h2{font-weight:300;font-size:clamp(32px,4.4vw,56px);line-height:1.08;color:var(--ink);margin-bottom:16px}
+.slide-text h2 .hl{display:block;font-weight:800;color:var(--wine);letter-spacing:-.02em}
+.slide-text p{color:var(--mute);font-size:17px;max-width:46ch;margin:0 0 22px}
+.kicker{background:var(--soft);color:var(--wine);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:12px;padding:5px 12px}
+.slide-art{position:relative;inset:auto;height:clamp(240px,34vw,400px);width:100%}
+.slide-art .blob{position:absolute;inset:0 4% 0 10%;border-radius:46% 54% 42% 58% / 52% 44% 56% 48%;overflow:hidden;z-index:1;box-shadow:0 24px 48px -28px rgb(0 0 0 / .35)}
+.slide-art .blob svg{position:absolute;inset:0;width:100%;height:100%;filter:saturate(.8)}
+.slide-art .deco{position:absolute;right:0;top:8%;width:30%;height:70%;border-radius:18px;background:radial-gradient(circle,var(--band) 2.2px,transparent 2.6px) 0 0/14px 14px;opacity:.9;z-index:0}
+.car-btn{top:auto;bottom:14px;transform:none;width:40px;height:40px;font-size:22px;background:var(--card);border:1px solid var(--line);box-shadow:none;color:var(--ink)}
+.prev{left:auto;right:calc(max(6vw,20px) + 48px)}.next{right:max(6vw,20px)}
+.dots{left:max(6vw,20px);right:auto;bottom:20px;justify-content:flex-start}
+.dot::after{background:var(--line);box-shadow:none}
+.dot[aria-current=true]::after{background:var(--wineBg)}
+
+/* Franja de color con cifras */
+.stat-band{background:var(--band);color:var(--bandInk);padding:22px max(6vw,20px)}
+.stat-in{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px}
+.stat-lead{margin:0;font-size:clamp(20px,2.2vw,26px);font-weight:400}
+.stat-lead b{font-weight:800}
+.stats{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px}
+.stats b{font-size:22px;font-weight:800;margin-right:4px}
+
+/* Clima: franja blanca discreta */
+.today{background:var(--card)}
+
+/* Buscador y accesos con íconos de línea */
+.find h1{font-weight:300;font-size:clamp(28px,3.4vw,40px)}
+.find h1::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--band);margin:14px auto 0}
+.hero-search input{border-radius:999px;padding-inline:22px}
+.tiles{gap:8px}
+.tile{align-items:center;text-align:center;border:0;background:none;padding:16px 10px;border-radius:18px}
+.tile:hover{background:var(--soft);box-shadow:none}
+.tile svg.ico{width:52px;height:52px;fill:none;stroke:var(--wine);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px}
+.tile b{font-size:16px}
+.tile span{font-size:13.5px}
+
+/* Encabezados de páginas internas */
+.page-head{background:var(--card);border-bottom:0;padding-top:clamp(32px,5vw,56px)}
+.page-head h1{font-weight:300;font-size:clamp(32px,4vw,48px)}
+.page-head h1::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--band);margin-top:14px}
+.sec-head h2::after{content:"";display:block;width:36px;height:3px;border-radius:2px;background:var(--band);margin-top:8px}
+
+/* Tarjetas un poco más redondeadas */
+.biz,.row-card,.events li,.jobs li,.place,.card,.mini,.plan,.promo-card,.promo-strip{border-radius:18px}
+.promo-strip{background:var(--sand);border-color:var(--gold)}
+.events .date,.events.compact .date{color:var(--wine);font-weight:800}
+
+@media (max-width:760px){
+  .slide{grid-template-columns:minmax(0,1fr);padding:20px 18px 64px;gap:18px}
+  .slide-art{order:-1;height:190px}
+  .slide-art .blob{inset:0 8% 0 0}
+  .slide-text h2{font-size:30px}
+  .car-btn{bottom:12px}
+  .prev{right:66px}.next{right:18px}
+  .dots{left:14px;bottom:16px}
+  .stats{gap:6px 18px}
+}
+.slide-art{filter:none}
+@media (max-width:760px){.car-btn{display:none}.slide-text{margin:0}.slide{display:grid}}
+input[type=search]{border-radius:999px;padding-inline:18px}select{border-radius:12px}

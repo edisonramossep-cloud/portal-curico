@@ -229,13 +229,13 @@ const EMERGENCIAS = [
 
 /* Novedades del carrusel de la portada. "pagina" es el enlace del botón. */
 const NOVEDADES = [
-  { titulo: "Todo el comercio de la provincia", texto: "Restaurantes, bares, carnicerías, panaderías, tiendas, alojamiento y más de 660 negocios de las nueve comunas, con mapa.",
+  { titulo: "Todo el comercio", acento: "de la provincia", texto: "Restaurantes, bares, carnicerías, panaderías, tiendas, alojamiento y más de 660 negocios de las nueve comunas, con mapa.",
     escena: "pueblo", boton: "Ver comercio local", pagina: "comercio.html", etiqueta: "Comercio" },
-  { titulo: "¿Dónde dormir este verano?", texto: "Cabañas, campings, hostales y hoteles en Iloca, el lago Vichuquén, Radal Siete Tazas y la ciudad.",
+  { titulo: "¿Dónde dormir", acento: "este verano?", texto: "Cabañas, campings, hostales y hoteles en Iloca, el lago Vichuquén, Radal Siete Tazas y la ciudad.",
     escena: "costa", boton: "Ver alojamiento", pagina: "comercio.html?rubro=alojamiento", etiqueta: "Alojamiento" },
-  { titulo: "Navidad en Curicó", texto: "Expo Pesebres en la Plaza de Armas del 14 al 26 de diciembre y conciertos navideños gratuitos.",
+  { titulo: "Navidad en", acento: "Curicó", texto: "Expo Pesebres en la Plaza de Armas del 14 al 26 de diciembre y conciertos navideños gratuitos.",
     escena: "vendimia", boton: "Ver eventos", pagina: "eventos.html", etiqueta: "Eventos" },
-  { titulo: "Radal Siete Tazas, la joya de la cordillera", texto: "Siete pozones de agua turquesa tallados en roca, a pasos de senderos de bosque nativo.",
+  { titulo: "Radal Siete Tazas,", acento: "joya de la cordillera", texto: "Siete pozones de agua turquesa tallados en roca, a pasos de senderos de bosque nativo.",
     escena: "cascada", boton: "Conocer más", pagina: "turismo.html", etiqueta: "Naturaleza" }
 ];
 
