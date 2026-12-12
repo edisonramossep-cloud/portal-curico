@@ -36,7 +36,7 @@ const WMO = c => c === 0 ? "Despejado" : c <= 2 ? "Parcialmente nublado" : c ===
   : c <= 57 ? "Llovizna" : c <= 67 ? "Lluvia" : c <= 77 ? "Nieve" : c <= 82 ? "Chubascos" : c <= 86 ? "Chubascos de nieve" : "Tormenta";
 
 const fmtHora = d => d.toLocaleString("es-CL", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
-const fmtCLP = v => "$" + v.toLocaleString("es-CL", { maximumFractionDigits: v < 100 ? 2 : 0 });
+const fmtCLP = v => "$" + v.toLocaleString("es-CL", { minimumFractionDigits: Number.isInteger(v) ? 0 : 2, maximumFractionDigits: 2 });
 
 /* Mensaje de estado: en vivo, copia guardada o error con botón para reintentar */
 function estadoAPI(el, res, fuente, reintentar) {
@@ -50,6 +50,6 @@ function estadoAPI(el, res, fuente, reintentar) {
     el.querySelector("button").onclick = reintentar;
   } else {
     el.className = "status ok";
-    el.textContent = `Datos en vivo de ${fuente}, consultados el ${fmtHora(res.consultado)}.`;
+    el.textContent = `Datos en vivo de ${fuente}, consultados el ${fmtHora(res.consultado)}`;
   }
 }
