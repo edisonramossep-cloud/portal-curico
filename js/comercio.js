@@ -21,9 +21,9 @@
 
   const conteo = k => NEGOCIOS.filter(n => n.rubro === k).length;
   const renderRubros = () => {
-    $("#rubros").innerHTML = `<button type="button" class="rubro" data-r="" aria-pressed="${st.rubro === ""}"><b>Todo</b><span>${NEGOCIOS.length} negocios</span></button>` +
-      Object.entries(RUBROS).map(([k, r]) => `<button type="button" class="rubro" data-r="${k}" aria-pressed="${st.rubro === k}" style="--c:${r.color}">
-        <b>${esc(r.nombre)}</b><span>${conteo(k)} · ${esc(r.desc)}</span></button>`).join("");
+    $("#rubros").innerHTML = `<button type="button" class="rubro" data-r="" aria-pressed="${st.rubro === ""}"><b>Todo</b><span>${NEGOCIOS.length}</span></button>` +
+      Object.entries(RUBROS).map(([k, r]) => `<button type="button" class="rubro" data-r="${k}" aria-pressed="${st.rubro === k}" style="--c:${r.color}" title="${esc(r.desc)}">
+        <b>${esc(r.nombre)}</b><span>${conteo(k)}</span></button>`).join("");
   };
   const renderTipos = () => {
     const tipos = [...new Set(NEGOCIOS.filter(n => !st.rubro || n.rubro === st.rubro).map(n => n.tipo))].sort();
@@ -47,10 +47,10 @@
       ${n.direccion ? `<p class="meta">${esc(n.direccion)}</p>` : ""}
       ${n.telefono ? `<p class="meta">Tel: <a href="tel:${esc(n.telefono.replace(/[^\d+]/g, ""))}">${esc(n.telefono)}</a></p>` : ""}
       ${n.horario ? `<p class="meta">Horario: ${esc(n.horario)}</p>` : ""}
-      <div class="acts">
-        <button type="button" class="small" data-map="${esc(n.id)}">Ver en mapa</button>
-        <a class="small ghost" href="${mapsLink(n.lat, n.lng)}" target="_blank" rel="noopener">Cómo llegar</a>
-        ${n.web ? `<a class="small ghost" href="${esc(n.web)}" target="_blank" rel="noopener">Web</a>` : ""}
+      <div class="links">
+        <button type="button" class="lnk" data-map="${esc(n.id)}">Ver en mapa</button>
+        <a href="${mapsLink(n.lat, n.lng)}" target="_blank" rel="noopener">Cómo llegar</a>
+        ${n.web ? `<a href="${esc(n.web)}" target="_blank" rel="noopener">Sitio web</a>` : ""}
       </div>
       <a class="claim" href="#publica" data-claim="${esc(n.id)}">¿Es tu negocio? ${n.telefono && n.direccion ? "Destácalo" : "Completa tu ficha"}</a>
     </article>`;

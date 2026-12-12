@@ -21,14 +21,14 @@ const COMUNAS = [
 ];
 
 const CATEGORIAS = {
-  salud:      { nombre: "Salud",               color: "#c0392b" },
-  educacion:  { nombre: "Educación",           color: "#2c6fb7" },
-  municipal:  { nombre: "Municipios y trámites", color: "#7a1f3d" },
-  seguridad:  { nombre: "Seguridad",           color: "#34495e" },
-  transporte: { nombre: "Transporte",          color: "#8e6c1f" },
-  recreacion: { nombre: "Recreación y deporte", color: "#3f7d3a" },
-  comercio:   { nombre: "Comercio y empresas", color: "#b5651d" },
-  cultura:    { nombre: "Cultura",             color: "#6c4aa5" }
+  salud:      { nombre: "Salud",               color: "#b5574b" },
+  educacion:  { nombre: "Educación",           color: "#4a6f96" },
+  municipal:  { nombre: "Municipios y trámites", color: "#6f5a7e" },
+  seguridad:  { nombre: "Seguridad",           color: "#56636b" },
+  transporte: { nombre: "Transporte",          color: "#8a7550" },
+  recreacion: { nombre: "Recreación y deporte", color: "#5a7d55" },
+  comercio:   { nombre: "Comercio y empresas", color: "#a06b45" },
+  cultura:    { nombre: "Cultura",             color: "#7a6a96" }
 };
 
 const FUENTE_SIS = "https://www.superdesalud.gob.cl/registro/";
@@ -241,18 +241,18 @@ const NOVEDADES = [
 
 /* Rubros del comercio local (página Comercio). Los negocios vienen de js/datos-negocios.js (OpenStreetMap). */
 const RUBROS = {
-  alojamiento: { nombre: "Dónde dormir", color: "#0e7c86", desc: "Hoteles, cabañas, hostales y campings" },
-  gastronomia: { nombre: "Gastronomía", color: "#b5651d", desc: "Restaurantes, picadas, comida rápida, cafés y heladerías" },
-  bohemia:     { nombre: "Bohemia y vida nocturna", color: "#6c4aa5", desc: "Bares, pubs y discotecas" },
-  vinos:       { nombre: "Vinos y botillerías", color: "#7a1f3d", desc: "Viñas, salas de venta y botillerías" },
-  almacenes:   { nombre: "Supermercados y almacenes", color: "#3f7d3a", desc: "Supermercados, minimarkets, verdulerías y pescaderías" },
-  carnicerias: { nombre: "Carnicerías", color: "#c0392b", desc: "Carnicerías y avícolas" },
-  panaderias:  { nombre: "Panaderías y pastelerías", color: "#c58a1a", desc: "Pan, pasteles y dulces" },
-  ropa:        { nombre: "Ropa, calzado y tiendas", color: "#2c6fb7", desc: "Vestuario, zapaterías, joyerías, bazares y centros comerciales" },
-  farmacias:   { nombre: "Farmacias y bienestar", color: "#1f8a9a", desc: "Farmacias, ópticas, perfumerías y masajes" },
-  hogar:       { nombre: "Ferretería y hogar", color: "#8e6c1f", desc: "Ferreterías, construcción, muebles, pinturas y viveros" },
-  vehiculos:   { nombre: "Vehículos y bicicletas", color: "#34495e", desc: "Talleres, repuestos, neumáticos, automotoras y bicicleterías" },
-  servicios:   { nombre: "Servicios varios", color: "#5e5054", desc: "Fotocopias, peluquerías, lavanderías, telefonía, técnicos y mascotas" }
+  alojamiento: { nombre: "Dónde dormir", color: "#3f7d82", desc: "Hoteles, cabañas, hostales y campings" },
+  gastronomia: { nombre: "Gastronomía", color: "#b07a4f", desc: "Restaurantes, picadas, comida rápida, cafés y heladerías" },
+  bohemia:     { nombre: "Bohemia y vida nocturna", color: "#7a6a96", desc: "Bares, pubs y discotecas" },
+  vinos:       { nombre: "Vinos y botillerías", color: "#8a4f5c", desc: "Viñas, salas de venta y botillerías" },
+  almacenes:   { nombre: "Supermercados y almacenes", color: "#5a7d55", desc: "Supermercados, minimarkets, verdulerías y pescaderías" },
+  carnicerias: { nombre: "Carnicerías", color: "#b5574b", desc: "Carnicerías y avícolas" },
+  panaderias:  { nombre: "Panaderías y pastelerías", color: "#b8913f", desc: "Pan, pasteles y dulces" },
+  ropa:        { nombre: "Ropa, calzado y tiendas", color: "#4a6f96", desc: "Vestuario, zapaterías, joyerías, bazares y centros comerciales" },
+  farmacias:   { nombre: "Farmacias y bienestar", color: "#3f8a88", desc: "Farmacias, ópticas, perfumerías y masajes" },
+  hogar:       { nombre: "Ferretería y hogar", color: "#8a7550", desc: "Ferreterías, construcción, muebles, pinturas y viveros" },
+  vehiculos:   { nombre: "Vehículos y bicicletas", color: "#56636b", desc: "Talleres, repuestos, neumáticos, automotoras y bicicleterías" },
+  servicios:   { nombre: "Servicios varios", color: "#7d7a74", desc: "Fotocopias, peluquerías, lavanderías, telefonía, técnicos y mascotas" }
 };
 
 /* Lugares de interés para la temperatura en vivo (Clima y portada) */

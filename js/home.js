@@ -74,7 +74,7 @@
 
   /* ---------- Comercio local: accesos por rubro ---------- */
   $("#homeRubros").innerHTML = Object.entries(RUBROS).map(([k, r]) =>
-    `<a class="rubro" href="comercio.html?rubro=${k}" style="--c:${r.color}"><b>${esc(r.nombre)}</b><span>${esc(r.desc)}</span></a>`).join("");
+    `<a class="rubro" href="comercio.html?rubro=${k}" style="--c:${r.color}" title="${esc(r.desc)}"><b>${esc(r.nombre)}</b></a>`).join("");
 
   /* ---------- Destacados ---------- */
   const prox = EVENTOS.map(ev => ({ ...ev, d1: parseDate(ev.inicio), d2: parseDate(ev.fin) }))
