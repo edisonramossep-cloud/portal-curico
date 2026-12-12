@@ -68,6 +68,7 @@ function crearMapa(id, centro, zoom) {
     <footer class="foot">
       <nav class="foot-nav" aria-label="Pie">${nav}</nav>
       <p>Somos Curicó · Provincia de Curicó, Región del Maule, Chile. Fuentes: Registro de Prestadores Acreditados (Superintendencia de Salud), OpenStreetMap (ODbL), Open-Meteo, SII y chile.travel. Los datos referenciales deben confirmarse y los avisos marcados como "Ejemplo" no son reales.</p>
+      <p class="copy">© ${new Date().getFullYear()} Somos Curicó. Todos los derechos reservados. Los datos de terceros (OpenStreetMap, Open-Meteo, Superintendencia de Salud y otras fuentes citadas) mantienen sus propias licencias.</p>
     </footer>
     <button type="button" class="sos-fab" id="sosBtn" aria-haspopup="dialog">Emergencias</button>
     <dialog id="sosDlg" aria-labelledby="sosTitle">

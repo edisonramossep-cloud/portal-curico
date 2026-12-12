@@ -475,3 +475,4 @@ a.rubro{border-radius:999px;color:var(--ink)}
   .dots{bottom:8px}
   .dot::after{background:light-dark(#c9cfcd,#4a5356);box-shadow:none}
 }
+.foot .copy{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);color:var(--ink);font-weight:500}
