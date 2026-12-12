@@ -22,15 +22,17 @@ const PAGINAS = [
   { href: "clima.html", id: "clima", nombre: "Clima y economía" }
 ];
 
-/* Mapas base: CARTO y Esri aceptan páginas abiertas con doble clic (file://). Si uno falla se usa el siguiente. */
+/* Mapas base: OpenStreetMap cuando el sitio se abre desde internet (GitHub Pages);
+   Esri cuando se abre con doble clic (file://), porque OpenStreetMap rechaza peticiones sin "Referer".
+   Si el primero falla se usa el otro. (CARTO se descartó: sin clave muestra mosaicos "API KEY REQUIRED"). */
 function crearMapa(id, centro, zoom) {
   if (!window.L) return null;
   const map = L.map(id, { scrollWheelZoom: false }).setView(centro, zoom);
-  const BASES = [
-    { url: "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", opt: { subdomains: "abcd", maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>' } },
-    { url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", opt: { maxZoom: 19, attribution: "Tiles &copy; Esri" } }
-  ];
+  const OSM = { url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png", opt: { maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' } };
+  const ESRI = { url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", opt: { maxZoom: 19,
+    attribution: "Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap" } };
+  const BASES = location.protocol === "file:" ? [ESRI, OSM] : [OSM, ESRI];
   let idx = 0, err = 0, ok = 0, capa = null;
   const usar = i => {
     if (capa) map.removeLayer(capa);
